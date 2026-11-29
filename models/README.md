@@ -73,6 +73,25 @@ the weights to Google LLC.
 | `st_mbv2_a35_r224_i8.tflite` | TFLite | uint8 / float32 I/O, int8 inside | The model both frameworks run on the H753 |
 | `st_mbv2_tflite_i8.h` | C array | as above | `st_mbv2_a35_r224_i8.tflite` for the TFLM harness |
 
+## Wake Vision MobileNetV2 0.25 (person detection)
+
+Fetched by `prepare_wv_mbv2.py` from the Wake Vision repository at a pinned
+commit and checked by SHA-256. Apache-2.0.
+
+- **Input**: [1, 224, 224, 3], NHWC uint8 (scale 1, zero point 0)
+- **Output**: [1, 2], uint8 softmax over non-person and person (scale 1/256,
+  zero point 0)
+- **Architecture**: MobileNetV2 backbone at alpha 0.25 (35 CONV_2D,
+  17 DEPTHWISE_CONV_2D, 11 inverted-residual ADD, 4 PAD), global average pool,
+  FC(2), SOFTMAX, with QUANTIZE at both ends
+- **Weights**: 251,376 B of weights and biases, trained on Wake Vision
+- **Largest activation**: 1x113x113x48 int8, 612,912 B
+
+| File | Format | dtype | Notes |
+|------|--------|-------|-------|
+| `wv_mbv2_a25_r224_i8.tflite` | TFLite | uint8 I/O, int8 inside | The model both frameworks run on the H753 and TiGrIS runs on the RP2350 |
+| `wv_mbv2_tflite_i8.h` | C array | as above | `wv_mbv2_a25_r224_i8.tflite` for the TFLM harness |
+
 ## Regeneration
 
 ```bash
@@ -81,4 +100,5 @@ pip install tigris-ml
 python prepare.py
 python prepare_mobilenetv2.py   # downloads the ImageNet backbone weights once
 python prepare_st_mbv2.py       # downloads the trained MobileNetV2 once
+python prepare_wv_mbv2.py       # downloads the Wake Vision person detector once
 ```

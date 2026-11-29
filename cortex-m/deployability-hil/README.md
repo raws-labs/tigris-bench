@@ -171,6 +171,28 @@ tiled, 30 of them in chains). It is measured on the H753 only.
   TiGrIS for all 9 inputs (`h753_st_mbv2_tflm_export`).
 - The TiGrIS firmware fills 1856 KB of the 2 MB flash.
 
+## Trained person detection (Wake Vision)
+
+Wake Vision's reference person detector: a MobileNetV2 (alpha 0.25, 224x224,
+INT8) trained on the Wake Vision dataset, with a uint8 input and a two-class
+uint8 output. Its naive activation peak is the same 735 KB, with 245 KB of
+weights. TiGrIS tiles it at a 32 KB fast budget to a 278.7 KB working set
+(32.0 KB fast + 245.0 KB slow-pool spill + 1.7 KB scratch/runtime metadata; 41
+of its 47 stages tiled, 35 of them in chains), with bit-exact output across
+boards.
+
+| Board (SRAM) | TiGrIS (tiled) | TFLM (no tiling) |
+|---|---|---|
+| H753ZI (512 KB) | runs, 0.30 s, 278.7 KB | OOM at AllocateTensors |
+| RP2350 (520 KB) | runs, 1.53 s, 278.7 KB | n/a (no M33 lib) |
+
+- Stock TFLM with the same 480 KB arena fails `AllocateTensors` with
+  `ARENA_TOO_SMALL`; `tigris export` estimates its arena at 1.16 MB.
+- Rewritten by `tigris export`, the model runs on stock TFLM on the H753:
+  `arena_used` is 372.2 KB, and the output is identical to TiGrIS for all 9
+  inputs (`h753_wv_mbv2_tflm_export`).
+- The F446 is not run: the 278.7 KB working set exceeds its 128 KB SRAM.
+
 ## Reproduce
 
 `SRIG_API_KEY=... ./scripts/run_all.sh` builds every cell, flashes and captures
