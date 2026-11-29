@@ -232,7 +232,7 @@
     }
   ],
   "artifact_repository": {
-    "revision": "7fbff04bd386c10eb22aac1593563b55c0104370",
+    "revision": "ee5a6139da721a5e736e0e413a4cff5b3b1f262e",
     "basis": "commit_containing_byte_identical_artifact_and_tools"
   },
   "execution_provenance": {
