@@ -23,10 +23,11 @@ PLAN_SPECS = {
     "ts": ("ts_i8.tflite", "2K"),
     "mbv2": ("mbv2_a35_r224_i8.tflite", "128K"),
     "st_mbv2": ("st_mbv2_a35_r224_i8.tflite", "48K"),
+    "wv_mbv2": ("wv_mbv2_a25_r224_i8.tflite", "32K"),
 }
 # `tigris export` writes no model for ds_cnn, ad and ts: no rewrite lowers
 # their TFLM arena.
-EXPORT_MODELS = ("mbv2", "st_mbv2")
+EXPORT_MODELS = ("mbv2", "st_mbv2", "wv_mbv2")
 
 
 def write_c_header(model: pathlib.Path, header: pathlib.Path, symbol: str) -> None:

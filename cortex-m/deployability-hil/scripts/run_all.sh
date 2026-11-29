@@ -7,7 +7,7 @@
 # .uf2 via picotool) and the serial console.
 #
 # Usage:   ./run_all.sh [board ...]                 # default: h753 f446 rp2350
-#   env:   BENCH_MODELS="ds_cnn ad ts mbv2 st_mbv2" # subset of models
+#   env:   BENCH_MODELS="ds_cnn ad ts mbv2 st_mbv2 wv_mbv2"  # subset of models
 #          BENCH_CONFIGS="cmsis_nn s8_ref tflm tflm_export"  # subset of configs
 #          SRIG_API_KEY=...                         # required (rig auth)
 #          TIGRIS_ALLOW_UNPINNED_CORE=1             # start off the pinned core
@@ -87,7 +87,7 @@ if [ "$#" -eq 0 ] \
     CANONICAL_RUN=1
 fi
 BOARDS=("$@"); [ "${#BOARDS[@]}" -eq 0 ] && BOARDS=(h753 f446 rp2350)
-read -r -a MODELS  <<< "${BENCH_MODELS:-ds_cnn ad ts mbv2 st_mbv2}"
+read -r -a MODELS  <<< "${BENCH_MODELS:-ds_cnn ad ts mbv2 st_mbv2 wv_mbv2}"
 read -r -a CONFIGS <<< "${BENCH_CONFIGS:-cmsis_nn s8_ref tflm tflm_export}"
 
 declare -A RIG=( [h753]=stm32-h753 [f446]=stm32-f446 [rp2350]=rp2350 )
@@ -120,14 +120,15 @@ command_string() { printf -v REPLY '%q ' "$@"; REPLY="${REPLY% }"; }
 
 build_cell() {   # board model config
     local board=$1 model=$2 cfg=$3
-    # The two MobileNetV2 models: untrained mbv2 and the trained st_mbv2.
+    # The MobileNetV2 models: untrained mbv2, trained st_mbv2 and wv_mbv2.
     local large=0; [[ "$model" = *mbv2 ]] && large=1
     # Combinations that don't exist:
     [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && return 0                    # no prebuilt M33 TFLM lib
     [ "$large" = 1 ] && [ "$cfg" = s8_ref ] && return 0                          # MobileNetV2 reference is impractically slow
     [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && [ "$board" != h753 ] && return 0 # OOM demo only needs the 512 KB board
     [ "$cfg" = tflm_export ] && [ "$large" = 0 ] && return 0                     # export rewrites only MobileNetV2
-    [ "$model" = st_mbv2 ] && [ "$board" != h753 ] && return 0                   # the trained model runs on the H753 only
+    [ "$model" = st_mbv2 ] && [ "$board" != h753 ] && return 0                   # the ImageNet model runs on the H753 only
+    [ "$model" = wv_mbv2 ] && [ "$board" = f446 ] && return 0                    # its 277 KiB of arenas exceed the F446 SRAM
 
     local bd="$HERE/build/${board}_${model}_${cfg}"
     local to=180; [ "$cfg" = s8_ref ] && to=300; [ "$large" = 1 ] && to=600

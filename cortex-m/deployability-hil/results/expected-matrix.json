@@ -171,6 +171,27 @@
       "expected_status": "ok"
     },
     {
+      "board": "nucleo_h753zi",
+      "model": "wv_mbv2",
+      "framework": "tigris",
+      "kernel": "cmsis_nn",
+      "expected_status": "ok"
+    },
+    {
+      "board": "nucleo_h753zi",
+      "model": "wv_mbv2",
+      "framework": "tflm",
+      "kernel": "cmsis_nn",
+      "expected_status": "ARENA_TOO_SMALL"
+    },
+    {
+      "board": "nucleo_h753zi",
+      "model": "wv_mbv2_export",
+      "framework": "tflm",
+      "kernel": "cmsis_nn",
+      "expected_status": "ok"
+    },
+    {
       "board": "pico2_rp2350",
       "model": "ad",
       "framework": "tigris",
@@ -217,6 +238,13 @@
       "model": "ts",
       "framework": "tigris",
       "kernel": "s8_ref",
+      "expected_status": "ok"
+    },
+    {
+      "board": "pico2_rp2350",
+      "model": "wv_mbv2",
+      "framework": "tigris",
+      "kernel": "cmsis_nn",
       "expected_status": "ok"
     }
   ]
