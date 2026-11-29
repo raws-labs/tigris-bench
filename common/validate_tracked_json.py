@@ -598,6 +598,8 @@ def expected_readme_result_rows(
             ("nucleo_h753zi", "mbv2", "H753ZI (512 KB)", "OOM at AllocateTensors"),
             ("pico2_rp2350", "mbv2", "RP2350 (520 KB)", "n/a (no M33 lib)"),
             ("nucleo_h753zi", "st_mbv2", "H753ZI (512 KB)", "OOM at AllocateTensors"),
+            ("nucleo_h753zi", "wv_mbv2", "H753ZI (512 KB)", "OOM at AllocateTensors"),
+            ("pico2_rp2350", "wv_mbv2", "RP2350 (520 KB)", "n/a (no M33 lib)"),
         ):
             cell = _result_cell(
                 document, board, model,
