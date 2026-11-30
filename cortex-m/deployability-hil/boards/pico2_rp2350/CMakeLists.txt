@@ -1,4 +1,4 @@
-# Pico 2 (RP2350, Cortex-M33) build of the TiGrIS benchmark.
+# Pico 2 (RP2350, Cortex-M33) build of the TiGrIS benchmark and its TFLM baseline.
 #
 # Unlike the STM32 boards (driven by the top-level clean-CMake + CMSIS BSPs), the
 # RP2350 needs the pico-sdk for its boot/XIP/USB-CDC, so it is a SEPARATE pico-sdk
@@ -9,6 +9,8 @@
 #     -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool \
 #     -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=<abs path to .tgrs>
 #   cmake --build build/pico_ts_cmsis -j      # -> tigris_pico_bench.uf2
+# TFLM baseline: -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=<name> instead of the plan
+# (-> tflm_pico_bench.uf2); it links the cortex-m33 microlite lib (BUILD.md).
 
 cmake_minimum_required(VERSION 3.13)
 set(PICO_BOARD pico2)   # RP2350; pico2_w would pull the cyw43 submodule (no wifi used)
@@ -30,6 +32,7 @@ set(TIGRIS_CORTEX_M_ROOT "${BENCH_ROOT}/../../../tigris-cortex-m"
 set(RT_DIR     ${TIGRIS_RUNTIME_ROOT})
 set(NN_DIR     ${BENCH_ROOT}/third_party/CMSIS-NN)
 
+set(BENCH_FRAMEWORK "tigris" CACHE STRING "framework under test: tigris | tflm")
 set(BENCH_KERNEL "cmsis_nn" CACHE STRING "TiGrIS backend: cmsis_nn | s8_ref")
 set(TIGRIS_PLAN  "" CACHE FILEPATH "the .tgrs plan embedded in flash")
 set(BENCH_MODEL  "" CACHE STRING "benchmark model name the cell reports")
@@ -39,6 +42,60 @@ set(TIGRIS_CODEGEN "${BENCH_ROOT}/../../tigris/.venv/bin/tigris"
     CACHE FILEPATH "TiGrIS codegen executable")
 set(WARMUP_RUNS "3" CACHE STRING "warmup runs (reduce for slow tiled models)")
 set(BENCH_RUNS "30" CACHE STRING "timed runs (reduce for slow tiled models)")
+
+if(BENCH_FRAMEWORK STREQUAL "tflm")
+    # ===================== TFLite Micro baseline ========================
+    # Links the prebuilt cortex-m33 microlite lib, built with the pico-sdk's
+    # -mfloat-abi=softfp (TFLM's cortex-m33 default is hard, which does not
+    # link here). Same harness and op resolver as the STM32 TFLM cells.
+    set(TFLM_MODEL "" CACHE STRING "TFLM model; expects <name>_tflite_i8.h in TFLM_MODEL_DIR")
+    set(TFLM_MODEL_DIR "${BENCH_ROOT}/../../models/output"
+        CACHE PATH "directory holding <TFLM_MODEL>_tflite_i8.h")
+    set(TFLM_ARENA_BYTES "131072" CACHE STRING "TFLM tensor arena size")
+    set(TFLM_BUILD_TYPE "release_with_logs" CACHE STRING "TFLM microlite build type (matches gen/ path)")
+    if(NOT TFLM_MODEL)
+        message(FATAL_ERROR "set -DTFLM_MODEL=<name>")
+    endif()
+    set(TFLM_DIR ${BENCH_ROOT}/third_party/tflite-micro)
+    set(TFLM_LIB ${TFLM_DIR}/gen/cortex_m_generic_cortex-m33_${TFLM_BUILD_TYPE}_cmsis_nn_gcc/lib/libtensorflow-microlite.a)
+    set(TFLM_DL  ${TFLM_DIR}/tensorflow/lite/micro/tools/make/downloads)
+    if(NOT EXISTS ${TFLM_LIB})
+        message(FATAL_ERROR "TFLM lib not found: ${TFLM_LIB}\nBuild it (see BUILD.md): "
+                "make ... TARGET_ARCH=cortex-m33 FLOAT=softfp BUILD_TYPE=${TFLM_BUILD_TYPE} ... microlite")
+    endif()
+    add_executable(tflm_pico_bench
+        ${BENCH_ROOT}/tflm/main.cc
+        ${TIGRIS_CORTEX_M_ROOT}/src/hal/platform/pico2/tigris_hal_pico2.c)
+    set_target_properties(tflm_pico_bench PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON)
+    target_compile_options(tflm_pico_bench PRIVATE
+        $<$<COMPILE_LANGUAGE:CXX>:-fno-rtti -fno-exceptions -fno-threadsafe-statics>)
+    target_compile_definitions(tflm_pico_bench PRIVATE
+        TF_LITE_STATIC_MEMORY TFLM_ARENA_BYTES=${TFLM_ARENA_BYTES}
+        TFLM_MODEL_HEADER="${TFLM_MODEL}_tflite_i8.h"
+        TFLM_MODEL_SYM=${TFLM_MODEL}_tflite_i8
+        TFLM_MODEL_NAME="${TFLM_MODEL}"
+        WARMUP_RUNS=${WARMUP_RUNS}
+        BENCH_RUNS=${BENCH_RUNS})
+    target_include_directories(tflm_pico_bench SYSTEM PRIVATE
+        ${TFLM_DIR}
+        ${TFLM_DL}/flatbuffers/include
+        ${TFLM_DL}/gemmlowp
+        ${TFLM_DL}/ruy)
+    target_include_directories(tflm_pico_bench PRIVATE
+        ${BENCH_ROOT}/tflm
+        ${BENCH_ROOT}/harness
+        ${TFLM_MODEL_DIR}
+        ${TIGRIS_CORTEX_M_ROOT}/include)
+    target_link_libraries(tflm_pico_bench ${TFLM_LIB} pico_stdlib)
+    # run_all.sh records the linked library's hash and compilers per capture.
+    file(WRITE ${CMAKE_BINARY_DIR}/tflm_lib.path "${TFLM_LIB}")
+    pico_enable_stdio_usb(tflm_pico_bench 1)
+    pico_enable_stdio_uart(tflm_pico_bench 0)
+    pico_add_extra_outputs(tflm_pico_bench)
+    return()
+elseif(NOT BENCH_FRAMEWORK STREQUAL "tigris")
+    message(FATAL_ERROR "BENCH_FRAMEWORK must be tigris or tflm")
+endif()
 
 if(NOT TIGRIS_PLAN OR NOT BENCH_MODEL)
     message(FATAL_ERROR "set -DTIGRIS_PLAN=<abs path to a .tgrs> and -DBENCH_MODEL=<name>")
