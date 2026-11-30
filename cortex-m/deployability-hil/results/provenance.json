@@ -12,7 +12,7 @@
       },
       "validator": {
         "path": "cortex-m/deployability-hil/scripts/validate_accuracy.py",
-        "sha256": "29283550dbbab3a8fac7c9a0d9b7be96975eb6bf493bbf2c30bb23670c7300a7"
+        "sha256": "c43f3405441437162bc312e6824ba8bc60b535822966d6b64ed72fd223d551ab"
       },
       "source_capture_root": "cortex-m/deployability-hil/results/raw",
       "source_tracking": "gitignored_not_shipped",
