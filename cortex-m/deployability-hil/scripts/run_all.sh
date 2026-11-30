@@ -8,10 +8,11 @@
 #
 # Usage:   ./run_all.sh [board ...]                 # default: h753 f446 rp2350
 #   env:   BENCH_MODELS="ds_cnn ad ts mbv2 st_mbv2 wv_mbv2"  # subset of models
+#                                                   # (mbv2_48k: mbv2 planned at 48K)
 #          BENCH_CONFIGS="cmsis_nn s8_ref tflm tflm_export"  # subset of configs
 #          Cells outside the tracked matrix (TFLM on the RP2350, MobileNetV2 TFLM
-#          on the F446, st_mbv2 off the H753) build only when the boards,
-#          BENCH_MODELS and BENCH_CONFIGS all name them.
+#          on the F446, st_mbv2 off the H753, mbv2_48k) build only when the
+#          boards, BENCH_MODELS and BENCH_CONFIGS all name them.
 #          SRIG_API_KEY=...                         # required (rig auth)
 #          TIGRIS_ALLOW_UNPINNED_CORE=1             # start off the pinned core
 # Output:  results/raw/<board>_<model>_<config>.log -> results/summary.json
@@ -127,12 +128,14 @@ command_string() { printf -v REPLY '%q ' "$@"; REPLY="${REPLY% }"; }
 
 build_cell() {   # board model config
     local board=$1 model=$2 cfg=$3
-    # The MobileNetV2 models: untrained mbv2, trained st_mbv2 and wv_mbv2.
-    local large=0; [[ "$model" = *mbv2 ]] && large=1
+    # The MobileNetV2 models: untrained mbv2 (also planned at 48K as mbv2_48k),
+    # trained st_mbv2 and wv_mbv2.
+    local large=0; [[ "$model" = *mbv2* ]] && large=1
     # Combinations that don't exist:
     [ "$large" = 1 ] && [ "$cfg" = s8_ref ] && return 0                          # MobileNetV2 reference is impractically slow
     [ "$cfg" = tflm_export ] && [ "$large" = 0 ] && return 0                     # export rewrites only MobileNetV2
     [ "$model" = wv_mbv2 ] && [ "$board" = f446 ] && return 0                    # its 277 KiB of arenas exceed the F446 SRAM
+    [ "$model" = mbv2_48k ] && [[ "$cfg" = tflm* ]] && return 0                  # a plan budget; TFLM runs the file as mbv2
     # Outside the tracked matrix, built only when every dimension is named. Only
     # these cells report a link overflow or an oversized image as their result;
     # a tracked cell that fails to build aborts the run.
@@ -140,6 +143,7 @@ build_cell() {   # board model config
     [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && extra=1
     [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && [ "$board" != h753 ] && extra=1  # OOM demo only needs the 512 KB board
     [ "$model" = st_mbv2 ] && [ "$board" != h753 ] && extra=1                    # the ImageNet model runs on the H753 only
+    [ "$model" = mbv2_48k ] && extra=1
     [ "$extra" = 1 ] && [ "$EXPLICIT_CELLS" -eq 0 ] && return 0
 
     local bd="$HERE/build/${board}_${model}_${cfg}"
