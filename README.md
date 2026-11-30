@@ -1,7 +1,7 @@
 # tigris-bench
 
 Reproducible benchmarks for **TiGrIS**, a tiling ahead-of-time compiler plus INT8 runtime for
-embedded devices, against **TFLite Micro**, across MCU targets. Every number below comes from a
+embedded devices, against **TFLite Micro**, across embedded targets. Every number below comes from a
 pinned on-device run recorded in this repo.
 
 > Looking for the *story* behind the numbers? Read the [TiGrIS blog and docs](https://tigris-ml.dev).
@@ -11,24 +11,29 @@ pinned on-device run recorded in this repo.
 
 ### Cortex-M: deployability (does it fit and run?)
 
-NUCLEO-H753ZI (Cortex-M7, on-chip SRAM only), INT8, CMSIS-NN. Same weights on both sides: TiGrIS
+NUCLEO-H753ZI (Cortex-M7, on-chip SRAM only), INT8, CMSIS-NN. Same weights in every column: TiGrIS
 compiles its plan from the TFLite file TFLM runs. SRAM is the measured peak from
 `cortex-m/deployability-hil/results/summary.json`, in KB of 1000 bytes.
 
-| Model | TFLite Micro | TiGrIS |
-|---|---|---|
-| **MobileNetV2** (alpha 0.35, 224x224) | **OOM**, `AllocateTensors` -> `ARENA_TOO_SMALL` | **runs**, tiled to 307 KB SRAM, 0.37 s |
-| DS-CNN (keyword spotting) | 22.7 KB SRAM, 12.8 ms | 16.4 KB, 11.1 ms |
-| Anomaly detection | 15.8 KB SRAM, 1.2 ms | 1.0 KB, 1.2 ms |
-| Time-series forecast | 3.0 KB SRAM, 0.3 ms | 1.5 KB, 0.3 ms |
+| Model | TFLite Micro | TFLite Micro after `tigris export` | TiGrIS runtime |
+|---|---|---|---|
+| **Wake Vision person detection** (MobileNetV2 alpha 0.25, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 0.32 s | **runs**, 285 KB SRAM, 0.30 s |
+| **ImageNet MobileNetV2** (alpha 0.35, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 225 KB SRAM, 0.38 s |
+| **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 307 KB SRAM, 0.38 s |
+| DS-CNN (keyword spotting) | 22.7 KB SRAM, 12.8 ms | | 16.4 KB, 11.1 ms |
+| Anomaly detection | 15.8 KB SRAM, 1.2 ms | | 1.0 KB, 1.2 ms |
+| Time-series forecast | 3.0 KB SRAM, 0.3 ms | | 1.5 KB, 0.3 ms |
 
-TiGrIS tiles activations so the working set fits on-chip SRAM. TFLM's single contiguous arena
-can't, so **MobileNetV2 does not run at all**. Tiling turns "won't fit" into "runs."
-`tigris export` rewrites the same MobileNetV2 so that stock TFLM runs it on the H753 in 424 KB,
-with output identical to TiGrIS.
+TFLM's single contiguous arena cannot hold any of the three MobileNetV2 models, so stock TFLM
+fails `AllocateTensors`. `tigris export` rewrites the same TFLite file in row bands, and stock
+TFLM then runs each of them on the H753 with output identical to TiGrIS. The TiGrIS runtime
+tiles further, so the same models run in 25 to 47 percent less SRAM; that count includes the
+slow-pool spill, which on the H753 sits in the same on-chip SRAM. For the three small models
+export finds no smaller arena and writes an unchanged copy, so they have no export cell.
 
-Both MobileNetV2 cells, recorded on a NUCLEO-H753ZI with the binaries this suite builds at the
-pinned releases; each page plays back the board's serial output and lists the firmware hash:
+The untrained MobileNetV2 cells for stock TFLM and the TiGrIS runtime, recorded on a
+NUCLEO-H753ZI with the binaries this suite builds at the pinned releases, in a run separate
+from the table; each page plays back the board's serial output and lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_56ae7e9325b750ac2282d359)
   TFLite Micro: `AllocateTensors` fails, `ARENA_TOO_SMALL`
