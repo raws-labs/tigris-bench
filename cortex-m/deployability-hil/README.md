@@ -142,10 +142,13 @@ bit-exact output across boards.
   no required size: the harness registers no TFLM debug-log callback, so the
   allocator's message is dropped. TiGrIS runs the identical model on the same
   board.
-- Rewritten by `tigris export`, the same model runs on stock TFLM on the H753:
-  `arena_used` is 413.8 KB, and the output is identical to TiGrIS
-  (`h753_mbv2_tflm_export`). Export finds no rewrite that lowers the arena of
-  the other three models.
+- Rewritten by `tigris export`, the same model runs on stock TFLM on the H753
+  and the RP2350: `arena_used` is 413.8 KB on both, and the output is identical
+  to TiGrIS (`h753_mbv2_tflm_export`, `rp2350_mbv2_tflm_export`). Export finds
+  no rewrite that lowers the arena of the other three models.
+- Compiled at a 48 KB fast budget (`h753_mbv2_48k_cmsis_nn`), the same model
+  runs on the H753 in 219.3 KB at 0.38 s, with output identical to the 128 KB
+  plan.
 - The F446 cannot hold MobileNetV2: the firmware with its 477 KB plan exceeds
   the 512 KB flash, and the 300 KB tiled working set exceeds its 128 KB SRAM.
 - RP2350 is ~4.8x slower than the H753 on this model (XIP-bound: 413 KB of
@@ -159,18 +162,20 @@ with a uint8 input and a float32 softmax output. Its 1654 KB of weights and
 biases are mostly the 1000-class classifier; its naive activation peak is the
 same 735 KB. TiGrIS tiles it to a 219.4 KB working set (45.9 KB fast +
 171.5 KB slow-pool spill + 2.0 KB scratch/runtime metadata; 35 of its 41 stages
-tiled, 30 of them in chains). It is measured on the H753 only.
+tiled, 30 of them in chains).
 
 | Board (SRAM) | TiGrIS (tiled) | TFLM (no tiling) |
 |---|---|---|
 | H753ZI (512 KB) | runs, 0.38 s, 219.4 KB | OOM at AllocateTensors |
+| RP2350 (520 KB) | runs, 2.14 s, 219.4 KB | OOM at AllocateTensors |
 
 - Stock TFLM with the same 480 KB arena fails `AllocateTensors` with
   `ARENA_TOO_SMALL`.
-- Rewritten by `tigris export`, the model runs on stock TFLM on the H753:
-  `arena_used` is 413.9 KB, and the 1000 float32 scores are byte-identical to
-  TiGrIS for all 9 inputs (`h753_st_mbv2_tflm_export`).
-- The TiGrIS firmware fills 1856 KB of the 2 MB flash.
+- Rewritten by `tigris export`, the model runs on stock TFLM on the H753 and
+  the RP2350: `arena_used` is 413.9 KB on both, and the 1000 float32 scores are
+  byte-identical to TiGrIS for all 9 inputs (`h753_st_mbv2_tflm_export`,
+  `rp2350_st_mbv2_tflm_export`).
+- The TiGrIS firmware fills 1856 KB of the H753's 2 MB flash.
 
 ## Trained person detection (Wake Vision)
 
@@ -189,9 +194,10 @@ boards.
 
 - Stock TFLM with the same 480 KB arena fails `AllocateTensors` with
   `ARENA_TOO_SMALL`; `tigris export` estimates its arena at 1.16 MB.
-- Rewritten by `tigris export`, the model runs on stock TFLM on the H753:
-  `arena_used` is 372.2 KB, and the output is identical to TiGrIS for all 9
-  inputs (`h753_wv_mbv2_tflm_export`).
+- Rewritten by `tigris export`, the model runs on stock TFLM on the H753 and
+  the RP2350: `arena_used` is 372.2 KB on both, and the output is identical to
+  TiGrIS for all 9 inputs (`h753_wv_mbv2_tflm_export`,
+  `rp2350_wv_mbv2_tflm_export`).
 - The F446 is not run: the 278.7 KB working set exceeds its 128 KB SRAM.
 
 ## Reproduce
