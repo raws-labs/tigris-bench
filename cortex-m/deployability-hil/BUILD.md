@@ -40,10 +40,10 @@ BENCH_MODELS=ds_cnn BENCH_CONFIGS="cmsis_nn tflm" scripts/run_all.sh f446   # on
 
 The parity gate needs both cells of a pair in the same run: a subset with no complete pair fails it.
 
-Cells outside the tracked matrix (TFLM on the RP2350, MobileNetV2 TFLM on the
-F446, st_mbv2 off the H753, mbv2_48k) build only when the boards, `BENCH_MODELS` and
-`BENCH_CONFIGS` all name them, for example
-`BENCH_MODELS=mbv2 BENCH_CONFIGS="cmsis_nn tflm tflm_export" scripts/run_all.sh rp2350`.
+Cells outside the tracked matrix (DS-CNN, AD and TS TFLM on the RP2350,
+MobileNetV2 TFLM and st_mbv2 on the F446, mbv2_48k off the H753) build only when
+the boards, `BENCH_MODELS` and `BENCH_CONFIGS` all name them, for example
+`BENCH_MODELS=ds_cnn BENCH_CONFIGS="cmsis_nn tflm" scripts/run_all.sh rp2350`.
 Such a TFLM cell that overflows flash or RAM at the link is reported as a barrier
 with the overflow sizes and is not flashed, and such an RP2350 image over the
 4 MiB upload limit is skipped.
@@ -137,7 +137,7 @@ cat /dev/ttyACM0 > results/raw/pico_ts_cmsis.log   # stop at BENCH_DONE
 The TFLM baseline is the same project with `-DBENCH_FRAMEWORK=tflm
 -DTFLM_MODEL=<model> [-DTFLM_MODEL_DIR=<dir>] -DTFLM_ARENA_BYTES=<bytes>` in place of
 the plan (-> `tflm_pico_bench.uf2`). SiliconRig takes at most 4 MiB per image, and a
-UF2 is about twice its binary, so `run_all.sh` skips a larger one.
+UF2 is about twice its binary.
 
 ## Knobs
 

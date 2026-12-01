@@ -103,8 +103,9 @@ Output is byte-identical to the H753 (same weights, two architectures). The
 ## Raspberry Pi Pico 2 W / RP2350 (Cortex-M33 @ 150 MHz)
 
 A separate pico-sdk build (UF2 flash, `time_us` timing), same runtime and
-compiler, no TFLM baseline (TFLM ships no prebuilt M33 CMSIS-NN lib). Output is
-byte-identical to the H753 and F446. Weights are read from QSPI flash via XIP.
+compiler. TFLM runs here only on the MobileNetV2 models below, so this table has
+no TFLM column. Output is byte-identical to the H753 and F446. Weights are read
+from QSPI flash via XIP.
 
 | Model | TiGrIS cmsis | TiGrIS s8 | RAM |
 |---|---|---|---|
@@ -129,7 +130,7 @@ bit-exact output across boards.
 | Board (SRAM) | TiGrIS (tiled) | TFLM (no tiling) |
 |---|---|---|
 | H753ZI (512 KB) | runs, 0.38 s, 299.8 KB | OOM at AllocateTensors |
-| RP2350 (520 KB) | runs, 1.83 s, 299.8 KB | n/a (no M33 lib) |
+| RP2350 (520 KB) | runs, 1.83 s, 299.8 KB | OOM at AllocateTensors |
 | F446RE (128 KB) | does not fit | does not fit |
 
 - On the H753, TFLM given a 480 KB arena (491,520 B of the 512 KB AXI SRAM)
@@ -184,7 +185,7 @@ boards.
 | Board (SRAM) | TiGrIS (tiled) | TFLM (no tiling) |
 |---|---|---|
 | H753ZI (512 KB) | runs, 0.30 s, 278.7 KB | OOM at AllocateTensors |
-| RP2350 (520 KB) | runs, 1.53 s, 278.7 KB | n/a (no M33 lib) |
+| RP2350 (520 KB) | runs, 1.53 s, 278.7 KB | OOM at AllocateTensors |
 
 - Stock TFLM with the same 480 KB arena fails `AllocateTensors` with
   `ARENA_TOO_SMALL`; `tigris export` estimates its arena at 1.16 MB.

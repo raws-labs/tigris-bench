@@ -7,12 +7,13 @@
 # .uf2 via picotool) and the serial console.
 #
 # Usage:   ./run_all.sh [board ...]                 # default: h753 f446 rp2350
-#   env:   BENCH_MODELS="ds_cnn ad ts mbv2 st_mbv2 wv_mbv2"  # subset of models
+#   env:   BENCH_MODELS="ds_cnn ad ts mbv2 mbv2_48k st_mbv2 wv_mbv2"  # subset
 #                                                   # (mbv2_48k: mbv2 planned at 48K)
 #          BENCH_CONFIGS="cmsis_nn s8_ref tflm tflm_export"  # subset of configs
-#          Cells outside the tracked matrix (TFLM on the RP2350, MobileNetV2 TFLM
-#          on the F446, st_mbv2 off the H753, mbv2_48k) build only when the
-#          boards, BENCH_MODELS and BENCH_CONFIGS all name them.
+#          Cells outside the tracked matrix (DS-CNN, AD and TS TFLM on the
+#          RP2350, MobileNetV2 TFLM and st_mbv2 on the F446, mbv2_48k off the
+#          H753) build only when the boards, BENCH_MODELS and BENCH_CONFIGS all
+#          name them.
 #          SRIG_API_KEY=...                         # required (rig auth)
 #          TIGRIS_ALLOW_UNPINNED_CORE=1             # start off the pinned core
 # Output:  results/raw/<board>_<model>_<config>.log -> results/summary.json
@@ -95,7 +96,7 @@ if [ "$#" -gt 0 ] && [ -n "${BENCH_MODELS:-}" ] && [ -n "${BENCH_CONFIGS:-}" ]; 
     EXPLICIT_CELLS=1
 fi
 BOARDS=("$@"); [ "${#BOARDS[@]}" -eq 0 ] && BOARDS=(h753 f446 rp2350)
-read -r -a MODELS  <<< "${BENCH_MODELS:-ds_cnn ad ts mbv2 st_mbv2 wv_mbv2}"
+read -r -a MODELS  <<< "${BENCH_MODELS:-ds_cnn ad ts mbv2 mbv2_48k st_mbv2 wv_mbv2}"
 read -r -a CONFIGS <<< "${BENCH_CONFIGS:-cmsis_nn s8_ref tflm tflm_export}"
 
 declare -A RIG=( [h753]=stm32-h753 [f446]=stm32-f446 [rp2350]=rp2350 )
@@ -140,10 +141,10 @@ build_cell() {   # board model config
     # these cells report a link overflow or an oversized image as their result;
     # a tracked cell that fails to build aborts the run.
     local extra=0
-    [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && extra=1
-    [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && [ "$board" != h753 ] && extra=1  # OOM demo only needs the 512 KB board
-    [ "$model" = st_mbv2 ] && [ "$board" != h753 ] && extra=1                    # the ImageNet model runs on the H753 only
-    [ "$model" = mbv2_48k ] && extra=1
+    [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && [ "$large" = 0 ] && extra=1
+    [ "$board" = f446 ] && [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && extra=1
+    [ "$board" = f446 ] && [ "$model" = st_mbv2 ] && extra=1
+    [ "$board" != h753 ] && [ "$model" = mbv2_48k ] && extra=1
     [ "$extra" = 1 ] && [ "$EXPLICIT_CELLS" -eq 0 ] && return 0
 
     local bd="$HERE/build/${board}_${model}_${cfg}"
@@ -165,9 +166,13 @@ build_cell() {   # board model config
             -DTIGRIS_CORTEX_M_ROOT="$TIGRIS_CORTEX_M_ROOT" \
             -DTFLM_ARENA_BYTES=$arena)
         command_string "${configure[@]}"; local configure_command="$REPLY"
-        PICO_SDK_PATH="$PICO_SDK" build_or_barrier "$board" "$model" "$cfg" "$bd" \
-            "${configure[@]}" || return 0
-        upload_fits "$bd/tflm_pico_bench.uf2" || return 0
+        if [ "$extra" = 0 ]; then
+            PICO_SDK_PATH="$PICO_SDK" "${configure[@]}" >/dev/null
+            PICO_SDK_PATH="$PICO_SDK" cmake --build "$bd" -j"$NPROC" >/dev/null
+        elif ! PICO_SDK_PATH="$PICO_SDK" build_or_barrier "$board" "$model" "$cfg" "$bd" \
+                "${configure[@]}" || ! upload_fits "$bd/tflm_pico_bench.uf2"; then
+            return 0
+        fi
         emit "${RIG[$board]}" "$bd/tflm_pico_bench.uf2" \
              "${board}_${model}_${cfg}" "$to" \
              "$tflm_dir/${tflm_model}_tflite_i8.h" "$configure_command" \
