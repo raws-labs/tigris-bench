@@ -137,9 +137,9 @@ build_cell() {   # board model config
     [ "$cfg" = tflm_export ] && [ "$large" = 0 ] && return 0                     # export rewrites only MobileNetV2
     [ "$model" = wv_mbv2 ] && [ "$board" = f446 ] && return 0                    # its 277 KiB of arenas exceed the F446 SRAM
     [ "$model" = mbv2_48k ] && [[ "$cfg" = tflm* ]] && return 0                  # a plan budget; TFLM runs the file as mbv2
-    # Outside the tracked matrix, built only when every dimension is named. Only
-    # these cells report a link overflow or an oversized image as their result;
-    # a tracked cell that fails to build aborts the run.
+    # Outside the tracked matrix, built only when every dimension is named. These
+    # cells report a link overflow or an oversized image as their result; a
+    # tracked TFLM or RP2350 cell that fails to build aborts the run.
     local extra=0
     [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && [ "$large" = 0 ] && extra=1
     [ "$board" = f446 ] && [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && extra=1
