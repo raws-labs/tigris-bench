@@ -5,7 +5,7 @@
     {
       "path": "cortex-m/deployability-hil/results/summary.json",
       "kind": "device_result_summary",
-      "sha256": "b50c44f474eac8a208d6c07bab451d2db80d5c74e7a8f79d0076bf9657e96212",
+      "sha256": "a375050534c5711f4ddb20477c939ad0724892791254f167ddccea6f73686873",
       "collector": {
         "path": "cortex-m/deployability-hil/scripts/results.py",
         "sha256": "850de551fd19fa06fae04b5ef71d4a0628ffded5f2dd2095d7834dc70533ed5b"
@@ -20,143 +20,175 @@
       "source_captures": [
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ad_cmsis_nn.log",
-          "sha256": "e85a201c5c3ad3535d69cc07da582e519f45ae5c0e5acd0ebc4ea0e4c3051472"
+          "sha256": "707d5fe30366c42686d50cb1c55ecab2894a105931a9932b53baba43c1863459"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ad_s8_ref.log",
-          "sha256": "2a8c9d8433db0843b0a1e889c530886477ccfcb1d8aa41e21b162882a469959a"
+          "sha256": "deada515ee3463931bf598847c8df74d3c2fb613e4b3319d4ad2d9237b837003"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ad_tflm.log",
-          "sha256": "d1e0167666e35c7914ac1d559ee3ecffb679615093bc01e40bf339d57e4edda2"
+          "sha256": "be1bc1fb75c1e7e6a7ed30895c739cbf427ecc673eda0cd9dee3be01d9f976c6"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ds_cnn_cmsis_nn.log",
-          "sha256": "93ade2a1bab7db2277c2fe6826bca61456d28aebe0f33883d9c52e0db222dc84"
+          "sha256": "6afa00f57d841d12342661b545f895e994c89c738eeaa9d4f304364b22546e95"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ds_cnn_s8_ref.log",
-          "sha256": "8fec7cb44ec85328c7170008242cc0d23d7227054c4baa56d0cd82193b457904"
+          "sha256": "3a17a05df370670b471b5ff679633e25df5efcae6b0e3b4b3778539a03283411"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ds_cnn_tflm.log",
-          "sha256": "2416aa3a559f7f36209aa803b35f15d47fadadf70b55a5ccd93dca45089d631e"
+          "sha256": "ebbdfb20dd8389d2ff0cf95724da3c6c83acb942429a98b328401ff1f42d7a4c"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ts_cmsis_nn.log",
-          "sha256": "84082672e57ebd33c2ecf1c891fb804eb4001d10e3bad17fc15f9a5028ef2a21"
+          "sha256": "28b6336847d3a949f703a29d29602bee96cfe167fb8a969d99dff808117bd3f9"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ts_s8_ref.log",
-          "sha256": "5103dfa362486343e90a65d331e9dd8bcaac7f179ae77a1ba55de3ac0108066e"
+          "sha256": "99942d9b09b9ac902e5e0d6df42811379d303df312e46f8e9b12908ee1dc9292"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ts_tflm.log",
-          "sha256": "8d5a6d2857661ab5be10e184257764d8c89bf36dde6ea4e014d08bbb3d625a52"
+          "sha256": "94a451605d1408292904c1d64299cdb855211ffb3b7c4be7b8e4bab1f123319b"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ad_cmsis_nn.log",
-          "sha256": "ee09b222846c45bffdce126cf043fd8d2e6a7742c480d37ebcd280f5da52b3db"
+          "sha256": "ee0a7c0c86f621adee3c37d3d044b8fb3a8b07782e0d5355da2d859d44662bc1"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ad_s8_ref.log",
-          "sha256": "52ac84979047d5c0acfd92be9d1defff407cccfe98b0535909cf284194ac6696"
+          "sha256": "d9a0bbe6aa87ce467915817e8d50c79d42136244eb91b45c17ee3f785dc489f5"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ad_tflm.log",
-          "sha256": "d971afdb9dbcfab693177432119c59f6094ee4f2c0b74145f9b55b7d82fcd514"
+          "sha256": "a33f2322939d66f19b4a711b77327fb5622782c633f75cfde569be6690a4140b"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ds_cnn_cmsis_nn.log",
-          "sha256": "541544afaece1fde344ecb51f7b32717f8d4e124079fe1c3f78faefbb0bd1a56"
+          "sha256": "c486aac2bc0eabc22689126a7fe06f6c67edb7eaca1d237451d096628c68b836"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ds_cnn_s8_ref.log",
-          "sha256": "3780c9c0c69780ec9257108e912b1e6c725ce5d47e9fce132ef3b177a59f24ce"
+          "sha256": "701cb2eccb00c51311856f4f4660c241545cf775586e29ff1a6bf3c87ab579ba"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ds_cnn_tflm.log",
-          "sha256": "72627ca55c181412b1b945429d9c3dd4b7886c988d459b470fe3188f2b13803c"
+          "sha256": "8c5b4ab4bae5d85b5eb02fc12cf69f5d19e82a63c96bf1979fcdaa95a5227a93"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_48k_cmsis_nn.log",
+          "sha256": "55c5d3cfa1238eb449c11da3787058c4cc9cd54cee3f5076006919b248c6f78f"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_cmsis_nn.log",
-          "sha256": "ca272c7e33531a155b0a41d9ad7d737737453ce4bccb76e56f95f6434955dd7e"
+          "sha256": "51839c5ec0d7feb51750ed5089af75c70269ea68803a5a115a875bf7a98b05ea"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_tflm.log",
-          "sha256": "95557bbc9fb09b8998ce67ff80ed7889c4b5de0fdfde2d5b2cdb684fcd911fb8"
+          "sha256": "39544637ce12c2c02f50e91f21e32cd36b946cd652f479a530c090ac60c112ce"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_tflm_export.log",
-          "sha256": "dfb5bfaee9a9e14c74f0bb8e2bc2ac2a75809d0c22e13671028d07f61881ad58"
+          "sha256": "6cd45db0e6e80a3519e1e4a221527ae6998d835950624678f745f664de180eca"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_st_mbv2_cmsis_nn.log",
-          "sha256": "48a42aa4d5d1e53344c9ed519cabc29b3708efcaa68927981a5a2bff608aedd9"
+          "sha256": "dee4989754a40a98b4f726e874dc36c90520052fd07c19e9fd282248c4630257"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_st_mbv2_tflm.log",
-          "sha256": "ae4270a9d9aa543f0a483b7ce05710084e9f5f6331d0f80e306ad4caade0d06b"
+          "sha256": "2aaf640a9e02280ffa0b5c5e50b3eb7d54bdf5b5907982adfc88b68563049dbc"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_st_mbv2_tflm_export.log",
-          "sha256": "77afcc67513dfa9b3bcb0a63cf3f21450e21479e8da5e900b10a2fc64edda93d"
+          "sha256": "d3d4908b8f5c7010e27ee9be7879586a026cfd8c36f46a2ceb31cf6ba60e9452"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ts_cmsis_nn.log",
-          "sha256": "6e9b6c151e8c026b9e7e0a76b12146e2cda25ba27f93c158af886536c8972305"
+          "sha256": "83d1b9c64ed7ccb48f21e0e24c1d1e3b50cc731a23aa2a7732578c48394a8a44"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ts_s8_ref.log",
-          "sha256": "4ed001262dd99c127e9311ea39a9b98e376e35a86efab89186fc33024aafcb4b"
+          "sha256": "3399d15c6fa1b1dc253f0c603e4c245472067b6a8c19e4d65bf34c5d6d0cbadf"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ts_tflm.log",
-          "sha256": "1cc62651df2aed73bcb63faea90f7e1225add58d54938819a950f24de2467ca3"
+          "sha256": "7c3f879c216c4eb1657844e74d785a06d0964220eddd814ae75f781739881cb5"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_wv_mbv2_cmsis_nn.log",
-          "sha256": "b39399a63d5799e199ac28fb75d21b6b8d4f362946f82c465060327410207681"
+          "sha256": "d74b3f3807a380e7d8c771324867ae24ed8744e6bdccd1cf38bdb30ec67ca608"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_wv_mbv2_tflm.log",
-          "sha256": "326f8d8e09789c7b330c245c89789dfd7b63d74533cebbe5105f13ac06f720cb"
+          "sha256": "9b9d932d4acb00c098d3e24279a1c43987e8e2a95cd275295f5071ab347d0308"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_wv_mbv2_tflm_export.log",
-          "sha256": "65bf8bafff6e1abffec3d2348519d260749832689f6583671e05f3911c0a88b4"
+          "sha256": "8c0a2608de02c981e36fdc981cd4ec360e0873d2305c32e39f14d6d3112cb501"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ad_cmsis_nn.log",
-          "sha256": "7e688afbeae4c6df0a7d4ad241b12d27d4d180b4bcd9200259dd0126121c7a07"
+          "sha256": "97756aae018592973419996b25960b073ecee558fa5aa577dd8d810e61856001"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ad_s8_ref.log",
-          "sha256": "0e205da0cec96fbee55fac7f515af7870c75a2f7a1d4980057e35bc13bb434d8"
+          "sha256": "fe9329ca29caf22563ee2c4d61f6143c13f31d820e13b44660db354ab3ea2760"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ds_cnn_cmsis_nn.log",
-          "sha256": "64e68a2c344187e1f5bbf34e659b7866757bd63d8825690fd0eeb79edc0a5207"
+          "sha256": "7b05fbb9b497eb36969ed9ce4a998851ca457dd5e492141de78398f399365e60"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ds_cnn_s8_ref.log",
-          "sha256": "e16df49b1442f66c8cad08fe5beccbc12321ee847f078403baec7c6601837639"
+          "sha256": "192fdd7d5c66e734b65d41528559e45995ac341ecce0dbdb817a0665d0623673"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_mbv2_cmsis_nn.log",
-          "sha256": "8b2c2ac243b15411f1edca39da8771f8a7ec5154a6da7192de1bf3cbc78d5939"
+          "sha256": "7c0b2dae285fd3f5bdc2e42e0d0d15c80ad4dfa894ff28a391d8380379beecf3"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/rp2350_mbv2_tflm.log",
+          "sha256": "2c27e0e688b723283a64d9f55ea1cfd5f68080e501fc6818b11935b80968cbd5"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/rp2350_mbv2_tflm_export.log",
+          "sha256": "d6e01842abdf204362d9788025f6b7d96856d7137b7cefabca28d55613c7730f"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/rp2350_st_mbv2_cmsis_nn.log",
+          "sha256": "67e77461b82604d062c37dfbfbdbba39aebd05ef6172eb2fce7e8e4831c8fdba"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/rp2350_st_mbv2_tflm.log",
+          "sha256": "33933ea6c18fce8f911fa0e71035fb1f78d4f8b31e4eca3760916226992352e6"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/rp2350_st_mbv2_tflm_export.log",
+          "sha256": "b7f01fafe4b6eca24ae815f0f54ef2c419d1f957c47ab273614869f7ffc0eb7f"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ts_cmsis_nn.log",
-          "sha256": "87319387661ff26c88e5069cc3adff17c7d33836720c065172a62711dbb17f6e"
+          "sha256": "3d5a11dcf9239f5f88f991eff62123ac44f83ee71d00836783f30d73f58327b9"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ts_s8_ref.log",
-          "sha256": "02db6e155bef58df0698821147073c871f155e3ac2455ea8f9a1ccc156e6c75f"
+          "sha256": "339a067b9ccf05c2c7104a14938db82ad32da51afd5ba47f3c7550be4a5907c0"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_wv_mbv2_cmsis_nn.log",
-          "sha256": "f3ca3f161f84059fb9e5d9ddad510bf92ebbd0dacb5630782ba3c7f3bdd073a4"
+          "sha256": "c3b5984c9b0b49680eb1d50bc9209011f721595679aa677025867f864ab97f51"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/rp2350_wv_mbv2_tflm.log",
+          "sha256": "738d0d8ca29ce20a74801affeeba3b2d292a900f1a3a80ec713ca341319421e3"
+        },
+        {
+          "path": "cortex-m/deployability-hil/results/raw/rp2350_wv_mbv2_tflm_export.log",
+          "sha256": "e92260184c21addb12b99510ebe66440b4d03c50717a15a52d50764cfeed3fd2"
         }
       ]
     },
