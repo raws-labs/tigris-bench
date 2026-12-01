@@ -31,6 +31,6 @@ Reproducible benchmarks of TiGrIS (tiling ahead-of-time compiler plus INT8 runti
 - Capture the host Python path before sourcing ESP-IDF `export.sh`; ESP-IDF's private Python lacks the benchmark and SiliconRig packages.
 - The device resets after `idf.py flash`; open the serial port right away and read until `BENCH_DONE`.
 - TFLM baseline libraries are built with `BUILD_TYPE=release_with_logs`; the `default` build keeps debug asserts on and slows TFLM by 5-10%.
-- The stock TFLM MobileNet cells are required to report `ARENA_TOO_SMALL`; that status is the expected result, not a broken run. The H753 `tflm_export` cell runs the `tigris export` rewrite of the same model and must report `ok`.
+- The stock TFLM MobileNet cells are required to report `ARENA_TOO_SMALL`; that status is the expected result, not a broken run. The `tflm_export` cells run the `tigris export` rewrite of the same model and must report `ok`.
 - QEMU's Cortex-M55 is functional, not cycle-accurate: correctness and memory-fit only, never latency claims.
 - Cortex-M boards must run at their rated clock; `results.py` has a clock guard that rejects captures otherwise.

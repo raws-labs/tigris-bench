@@ -123,6 +123,13 @@
     },
     {
       "board": "nucleo_h753zi",
+      "model": "mbv2_48k",
+      "framework": "tigris",
+      "kernel": "cmsis_nn",
+      "expected_status": "ok"
+    },
+    {
+      "board": "nucleo_h753zi",
       "model": "mbv2_export",
       "framework": "tflm",
       "kernel": "cmsis_nn",
@@ -228,6 +235,41 @@
     },
     {
       "board": "pico2_rp2350",
+      "model": "mbv2",
+      "framework": "tflm",
+      "kernel": "cmsis_nn",
+      "expected_status": "ARENA_TOO_SMALL"
+    },
+    {
+      "board": "pico2_rp2350",
+      "model": "mbv2_export",
+      "framework": "tflm",
+      "kernel": "cmsis_nn",
+      "expected_status": "ok"
+    },
+    {
+      "board": "pico2_rp2350",
+      "model": "st_mbv2",
+      "framework": "tigris",
+      "kernel": "cmsis_nn",
+      "expected_status": "ok"
+    },
+    {
+      "board": "pico2_rp2350",
+      "model": "st_mbv2",
+      "framework": "tflm",
+      "kernel": "cmsis_nn",
+      "expected_status": "ARENA_TOO_SMALL"
+    },
+    {
+      "board": "pico2_rp2350",
+      "model": "st_mbv2_export",
+      "framework": "tflm",
+      "kernel": "cmsis_nn",
+      "expected_status": "ok"
+    },
+    {
+      "board": "pico2_rp2350",
       "model": "ts",
       "framework": "tigris",
       "kernel": "cmsis_nn",
@@ -244,6 +286,20 @@
       "board": "pico2_rp2350",
       "model": "wv_mbv2",
       "framework": "tigris",
+      "kernel": "cmsis_nn",
+      "expected_status": "ok"
+    },
+    {
+      "board": "pico2_rp2350",
+      "model": "wv_mbv2",
+      "framework": "tflm",
+      "kernel": "cmsis_nn",
+      "expected_status": "ARENA_TOO_SMALL"
+    },
+    {
+      "board": "pico2_rp2350",
+      "model": "wv_mbv2_export",
+      "framework": "tflm",
       "kernel": "cmsis_nn",
       "expected_status": "ok"
     }
