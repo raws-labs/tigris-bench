@@ -22,6 +22,9 @@ PLAN_SPECS = {
     "ad": ("ad_i8.tflite", "2K"),
     "ts": ("ts_i8.tflite", "2K"),
     "mbv2": ("mbv2_a35_r224_i8.tflite", "128K"),
+    # The same .tflite at a 48K budget: more tiling, less RAM. Its plan names
+    # the same source model as mbv2's, so the parity gate requires equal outputs.
+    "mbv2_48k": ("mbv2_a35_r224_i8.tflite", "48K"),
     "st_mbv2": ("st_mbv2_a35_r224_i8.tflite", "48K"),
     "wv_mbv2": ("wv_mbv2_a25_r224_i8.tflite", "32K"),
 }

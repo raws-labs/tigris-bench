@@ -7,8 +7,13 @@
 # .uf2 via picotool) and the serial console.
 #
 # Usage:   ./run_all.sh [board ...]                 # default: h753 f446 rp2350
-#   env:   BENCH_MODELS="ds_cnn ad ts mbv2 st_mbv2 wv_mbv2"  # subset of models
+#   env:   BENCH_MODELS="ds_cnn ad ts mbv2 mbv2_48k st_mbv2 wv_mbv2"  # subset
+#                                                   # (mbv2_48k: mbv2 planned at 48K)
 #          BENCH_CONFIGS="cmsis_nn s8_ref tflm tflm_export"  # subset of configs
+#          Cells outside the tracked matrix (DS-CNN, AD and TS TFLM on the
+#          RP2350, MobileNetV2 TFLM and st_mbv2 on the F446, mbv2_48k off the
+#          H753) build only when the boards, BENCH_MODELS and BENCH_CONFIGS all
+#          name them.
 #          SRIG_API_KEY=...                         # required (rig auth)
 #          TIGRIS_ALLOW_UNPINNED_CORE=1             # start off the pinned core
 # Output:  results/raw/<board>_<model>_<config>.log -> results/summary.json
@@ -86,8 +91,12 @@ if [ "$#" -eq 0 ] \
         && [ -z "${BENCH_CONFIGS+x}" ]; then
     CANONICAL_RUN=1
 fi
+EXPLICIT_CELLS=0
+if [ "$#" -gt 0 ] && [ -n "${BENCH_MODELS:-}" ] && [ -n "${BENCH_CONFIGS:-}" ]; then
+    EXPLICIT_CELLS=1
+fi
 BOARDS=("$@"); [ "${#BOARDS[@]}" -eq 0 ] && BOARDS=(h753 f446 rp2350)
-read -r -a MODELS  <<< "${BENCH_MODELS:-ds_cnn ad ts mbv2 st_mbv2 wv_mbv2}"
+read -r -a MODELS  <<< "${BENCH_MODELS:-ds_cnn ad ts mbv2 mbv2_48k st_mbv2 wv_mbv2}"
 read -r -a CONFIGS <<< "${BENCH_CONFIGS:-cmsis_nn s8_ref tflm tflm_export}"
 
 declare -A RIG=( [h753]=stm32-h753 [f446]=stm32-f446 [rp2350]=rp2350 )
@@ -101,7 +110,7 @@ if [[ " ${BOARDS[*]} " == *" rp2350 "* ]]; then
     fi
 fi
 
-mkdir -p "$RAW"
+mkdir -p "$RAW" "$HERE/build"
 "$HERE/third_party/fetch.sh"          # vendor CMSIS-NN / CMSIS_6 / device headers if missing
 
 echo "Compiling current TiGrIS plans..."
@@ -120,15 +129,23 @@ command_string() { printf -v REPLY '%q ' "$@"; REPLY="${REPLY% }"; }
 
 build_cell() {   # board model config
     local board=$1 model=$2 cfg=$3
-    # The MobileNetV2 models: untrained mbv2, trained st_mbv2 and wv_mbv2.
-    local large=0; [[ "$model" = *mbv2 ]] && large=1
+    # The MobileNetV2 models: untrained mbv2 (also planned at 48K as mbv2_48k),
+    # trained st_mbv2 and wv_mbv2.
+    local large=0; [[ "$model" = *mbv2* ]] && large=1
     # Combinations that don't exist:
-    [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && return 0                    # no prebuilt M33 TFLM lib
     [ "$large" = 1 ] && [ "$cfg" = s8_ref ] && return 0                          # MobileNetV2 reference is impractically slow
-    [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && [ "$board" != h753 ] && return 0 # OOM demo only needs the 512 KB board
     [ "$cfg" = tflm_export ] && [ "$large" = 0 ] && return 0                     # export rewrites only MobileNetV2
-    [ "$model" = st_mbv2 ] && [ "$board" != h753 ] && return 0                   # the ImageNet model runs on the H753 only
     [ "$model" = wv_mbv2 ] && [ "$board" = f446 ] && return 0                    # its 277 KiB of arenas exceed the F446 SRAM
+    [ "$model" = mbv2_48k ] && [[ "$cfg" = tflm* ]] && return 0                  # a plan budget; TFLM runs the file as mbv2
+    # Outside the tracked matrix, built only when every dimension is named. These
+    # cells report a link overflow or an oversized image as their result; a
+    # tracked TFLM or RP2350 cell that fails to build aborts the run.
+    local extra=0
+    [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && [ "$large" = 0 ] && extra=1
+    [ "$board" = f446 ] && [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && extra=1
+    [ "$board" = f446 ] && [ "$model" = st_mbv2 ] && extra=1
+    [ "$board" != h753 ] && [ "$model" = mbv2_48k ] && extra=1
+    [ "$extra" = 1 ] && [ "$EXPLICIT_CELLS" -eq 0 ] && return 0
 
     local bd="$HERE/build/${board}_${model}_${cfg}"
     local to=180; [ "$cfg" = s8_ref ] && to=300; [ "$large" = 1 ] && to=600
@@ -137,6 +154,31 @@ build_cell() {   # board model config
     # the runtime; reported RAM uses measured high-water, not this capacity.
     local plan="$PLAN_DIR/${model}.tgrs" fast=65536 slow=8192
     [ "$large" = 1 ] && fast=163840 && slow=327680
+
+    if [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]]; then
+        # The H753 cells' arena for MobileNetV2: most of the 520 KB SRAM.
+        local tflm_model="$model" tflm_dir="$MODELS_DIR" arena=32768
+        [ "$large" = 1 ] && arena=491520
+        [ "$cfg" = tflm_export ] && tflm_model="${model}_export" && tflm_dir="$PLAN_DIR"
+        local -a configure=(cmake -S "$HERE/boards/pico2_rp2350" -B "$bd"
+            -Dpicotool_DIR="$PICOTOOL" -DBENCH_FRAMEWORK=tflm \
+            -DTFLM_MODEL="$tflm_model" -DTFLM_MODEL_DIR="$tflm_dir" \
+            -DTIGRIS_CORTEX_M_ROOT="$TIGRIS_CORTEX_M_ROOT" \
+            -DTFLM_ARENA_BYTES=$arena)
+        command_string "${configure[@]}"; local configure_command="$REPLY"
+        if [ "$extra" = 0 ]; then
+            PICO_SDK_PATH="$PICO_SDK" "${configure[@]}" >/dev/null
+            PICO_SDK_PATH="$PICO_SDK" cmake --build "$bd" -j"$NPROC" >/dev/null
+        elif ! PICO_SDK_PATH="$PICO_SDK" build_or_barrier "$board" "$model" "$cfg" "$bd" \
+                "${configure[@]}" || ! upload_fits "$bd/tflm_pico_bench.uf2"; then
+            return 0
+        fi
+        emit "${RIG[$board]}" "$bd/tflm_pico_bench.uf2" \
+             "${board}_${model}_${cfg}" "$to" \
+             "$tflm_dir/${tflm_model}_tflite_i8.h" "$configure_command" \
+             "$(cat "$bd/tflm_lib.path")"
+        return 0
+    fi
 
     if [ "$board" = rp2350 ]; then
         local -a configure=(cmake -S "$HERE/boards/pico2_rp2350" -B "$bd"
@@ -149,6 +191,9 @@ build_cell() {   # board model config
         command_string "${configure[@]}"; local configure_command="$REPLY"
         PICO_SDK_PATH="$PICO_SDK" "${configure[@]}" >/dev/null
         PICO_SDK_PATH="$PICO_SDK" cmake --build "$bd" -j"$NPROC" >/dev/null
+        if [ "$extra" = 1 ] && ! upload_fits "$bd/tigris_pico_bench.uf2"; then
+            return 0
+        fi
         emit "${RIG[$board]}" "$bd/tigris_pico_bench.uf2" \
              "${board}_${model}_${cfg}" "$to" "$plan" "$configure_command"
         return 0
@@ -160,15 +205,23 @@ build_cell() {   # board model config
                   -DTIGRIS_BOARD="${TB[$board]}")
     if [[ "$cfg" = tflm* ]]; then
         # ~480 KB for MobileNetV2: most of the H753 SRAM; the stock model still OOMs.
-        local arena=32768; [ "$large" = 1 ] && arena=491520
+        # On the F446, 96 KiB is what its 128 KB SRAM leaves after stack and heap.
+        local arena=32768
+        if [ "$large" = 1 ]; then
+            arena=491520; [ "$board" = f446 ] && arena=98304
+        fi
         local tflm_model="$model" tflm_dir="$MODELS_DIR"
         [ "$cfg" = tflm_export ] && tflm_model="${model}_export" && tflm_dir="$PLAN_DIR"
         local -a configure=(cmake "${common[@]}" -DBENCH_FRAMEWORK=tflm
                             -DTFLM_MODEL="$tflm_model" -DTFLM_MODEL_DIR="$tflm_dir"
                             -DTFLM_ARENA_BYTES=$arena)
         command_string "${configure[@]}"; local configure_command="$REPLY"
-        "${configure[@]}" >/dev/null
-        cmake --build "$bd" -j"$NPROC" >/dev/null
+        if [ "$extra" = 0 ]; then
+            "${configure[@]}" >/dev/null
+            cmake --build "$bd" -j"$NPROC" >/dev/null
+        elif ! build_or_barrier "$board" "$model" "$cfg" "$bd" "${configure[@]}"; then
+            return 0
+        fi
         emit "${RIG[$board]}" "$bd/tflm_bench.bin" \
              "${board}_${model}_${cfg}" "$to" \
              "$tflm_dir/${tflm_model}_tflite_i8.h" "$configure_command" \
@@ -190,6 +243,33 @@ build_cell() {   # board model config
             # result (the flash/RAM barrier), not flashed.
             echo "  BARRIER: ${board}/${model}/${cfg} does not fit (link overflow) - expected"
         fi
+    fi
+}
+
+# Configures and builds a TFLM cell outside the tracked matrix. A link overflow
+# is the cell's result (the flash/RAM barrier): reported, not flashed, return 1.
+# Any other failure is a broken build and aborts.
+build_or_barrier() {   # board model config build-dir configure-command...
+    local board=$1 model=$2 cfg=$3 bd=$4; shift 4
+    if "$@" > "$bd.build.log" 2>&1 \
+     && cmake --build "$bd" -j"$NPROC" >> "$bd.build.log" 2>&1; then
+        return 0
+    fi
+    if ! grep -q "region .* overflowed\|will not fit in region" "$bd.build.log"; then
+        echo "ERROR: ${board}/${model}/${cfg} failed to build (see $bd.build.log)" >&2
+        exit 1
+    fi
+    echo "  BARRIER: ${board}/${model}/${cfg} does not fit (link overflow):"
+    grep -o "region [^ ]* overflowed by [0-9]* bytes" "$bd.build.log" | sort -u | sed 's/^/    /'
+    return 1
+}
+
+# SiliconRig takes at most 4 MiB per uploaded image.
+upload_fits() {    # firmware
+    local size; size="$(stat -c %s "$1")"
+    if [ "$size" -gt 4194304 ]; then
+        echo "  SKIP: $1 is $size bytes, over the 4 MiB upload limit"
+        return 1
     fi
 }
 
@@ -423,9 +503,10 @@ echo "Collecting + validating..."
 python3 "$HERE/scripts/results.py" "$RUN_RAW" \
     -o "$COLLECTED_SUMMARY" --require-provenance
 
-# cmsis_nn is the common member of both parity pairs (vs tflm across frameworks,
-# vs s8_ref within TiGrIS), so it alone decides whether anything is comparable.
-# The validator reports a missing TFLM baseline as INCOMPLETE.
+# cmsis_nn is the common member of every parity pair (vs tflm and tflm_export
+# across frameworks, vs s8_ref within TiGrIS, vs the same model at its default
+# plan budget), so it alone decides whether anything is comparable. The
+# validator reports a missing partner as INCOMPLETE.
 if [[ " ${CONFIGS[*]} " == *" cmsis_nn "* ]]; then
     python3 "$HERE/scripts/validate_accuracy.py" "$COLLECTED_SUMMARY"
 else

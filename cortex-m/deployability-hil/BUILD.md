@@ -35,8 +35,18 @@ development run, whose captures are never promoted.
 export SRIG_API_KEY=...                    # SiliconRig auth
 scripts/run_all.sh                         # all 3 boards x all models x all configs
 scripts/run_all.sh h753                    # one board
-BENCH_MODELS=ds_cnn BENCH_CONFIGS=cmsis_nn scripts/run_all.sh f446   # one cell
+BENCH_MODELS=ds_cnn BENCH_CONFIGS="cmsis_nn tflm" scripts/run_all.sh f446   # one parity pair
 ```
+
+The parity gate needs both cells of a pair in the same run: a subset with no complete pair fails it.
+
+Cells outside the tracked matrix (DS-CNN, AD and TS TFLM on the RP2350,
+MobileNetV2 TFLM and st_mbv2 on the F446, mbv2_48k off the H753) build only when
+the boards, `BENCH_MODELS` and `BENCH_CONFIGS` all name them, for example
+`BENCH_MODELS=ds_cnn BENCH_CONFIGS="cmsis_nn tflm" scripts/run_all.sh rp2350`.
+Such a TFLM cell that overflows flash or RAM at the link is reported as a barrier
+with the overflow sizes and is not flashed, and such an RP2350 image over the
+4 MiB upload limit is skipped.
 
 This vendors CMSIS (first run), builds each (board, model, config), flashes +
 captures each on the SiliconRig remote lab until `BENCH_DONE`, writes
@@ -93,6 +103,9 @@ PATH="$PWD/tensorflow/lite/micro/tools/make/downloads/gcc_embedded/bin:$PATH" \
 # -> gen/cortex_m_generic_<arch>_release_with_logs_cmsis_nn_gcc/lib/libtensorflow-microlite.a
 ```
 
+For the RP2350 use `TARGET_ARCH=cortex-m33 FLOAT=softfp`: the pico-sdk builds with
+`-mfloat-abi=softfp`, and TFLM's cortex-m33 default (`hard`) does not link with it.
+
 The `PATH` line selects the toolchain TFLM's make downloads (pinned in
 `tensorflow/lite/micro/tools/make/arm_gcc_download.sh`), so the library's gcc
 can differ from the one that builds the firmware. `run_all.sh` records the
@@ -120,6 +133,11 @@ cmake --build build/pico_ts_cmsis -j            # -> tigris_pico_bench.uf2
 picotool load -f build/pico_ts_cmsis/tigris_pico_bench.uf2 && picotool reboot
 cat /dev/ttyACM0 > results/raw/pico_ts_cmsis.log   # stop at BENCH_DONE
 ```
+
+The TFLM baseline is the same project with `-DBENCH_FRAMEWORK=tflm
+-DTFLM_MODEL=<model> [-DTFLM_MODEL_DIR=<dir>] -DTFLM_ARENA_BYTES=<bytes>` in place of
+the plan (-> `tflm_pico_bench.uf2`). SiliconRig takes at most 4 MiB per image, and a
+UF2 is about twice its binary.
 
 ## Knobs
 
