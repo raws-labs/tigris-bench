@@ -103,9 +103,9 @@ Output is byte-identical to the H753 (same weights, two architectures). The
 ## Raspberry Pi Pico 2 W / RP2350 (Cortex-M33 @ 150 MHz)
 
 A separate pico-sdk build (UF2 flash, `time_us` timing), same runtime and
-compiler. TFLM runs here only on the MobileNetV2 models below, so this table has
-no TFLM column. Output is byte-identical to the H753 and F446. Weights are read
-from QSPI flash via XIP.
+compiler. The suite tracks TFLM on this board only for the MobileNetV2 models
+below, so this table has no TFLM column. Output is byte-identical to the H753
+and F446. Weights are read from QSPI flash via XIP.
 
 | Model | TiGrIS cmsis | TiGrIS s8 | RAM |
 |---|---|---|---|
