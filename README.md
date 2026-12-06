@@ -46,9 +46,9 @@ ESP32-S3, INT8. TiGrIS dispatches to ESP-NN; TFLM uses its optimized kernels.
 
 | Model | TFLite Micro | TiGrIS (ESP-NN) | TiGrIS (portable ref) |
 |---|---|---|---|
-| DS-CNN | 23.3 ms | **21.0 ms** | 535 ms |
+| DS-CNN | 23.3 ms | **20.1 ms** | 535 ms |
 
-The ESP-NN path is **25x faster** than TiGrIS's own portable reference kernel, and 1.11x faster
+The ESP-NN path is **27x faster** than TiGrIS's own portable reference kernel, and 1.16x faster
 than TFLM on DS-CNN.
 
 The three DS-CNN cells, recorded on an ESP32-S3 with the images behind this table; each page
@@ -56,10 +56,10 @@ plays back the board's serial output and lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_ed72e50dd34627e4a36b1d38)
   TFLite Micro: 23.31 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_b8a16a02789ad7e3e9c545c2)
-  TiGrIS (ESP-NN): 21.02 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_9047b005e94312530a871e36)
-  TiGrIS (portable reference): 535.11 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_dbf29a63ee68721892daa2ae)
+  TiGrIS (ESP-NN): 20.08 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_7704da2896a5763650c9553d)
+  TiGrIS (portable reference): 535.08 ms mean over 10 runs
 
 ### Emulated Cortex-M55: capability (functional)
 

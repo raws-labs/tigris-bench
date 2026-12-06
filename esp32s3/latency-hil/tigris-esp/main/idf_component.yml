@@ -1,4 +1,6 @@
 ## The runtime under test comes from the ESP Component Registry at the suite's
 ## pinned release in core-versions.json; check_core_versions.py keeps them equal.
 dependencies:
-  raws-labs/tigris-runtime: "==0.15.0"
+  raws-labs/tigris-runtime: "==0.15.4"
+  # The version tflm-esp locks, so both projects run the same ESP-NN kernels.
+  espressif/esp-nn: "==1.4.1"

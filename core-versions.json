@@ -7,7 +7,7 @@
       "tigris_cortex_m": "0.5.0"
     },
     "esp32s3/latency-hil": {
-      "tigris": "0.15.0"
+      "tigris": "0.15.4"
     }
   }
 }
