@@ -265,8 +265,10 @@ void app_main(void) {
         fast_size = avail_internal;
     }
 
-    void *fast_buf = heap_caps_malloc(fast_size,
-                                      MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);
+    /* The runtime skips to TIGRIS_TENSOR_ALIGN before the first tensor, so an
+     * unaligned arena loses up to that many bytes of the plan's budget. */
+    void *fast_buf = heap_caps_aligned_alloc(
+        TIGRIS_TENSOR_ALIGN, fast_size, MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);
     if (!fast_buf) {
         ESP_LOGE(TAG, "alloc fast_buf failed (%lu)", (unsigned long)fast_size);
         esp_partition_munmap(mmap_handle);
@@ -294,10 +296,11 @@ void app_main(void) {
         slow_size = 64 * 1024;
 
 #if CONFIG_SPIRAM
-    void *slow_buf = heap_caps_malloc(slow_size, MALLOC_CAP_SPIRAM);
+    void *slow_buf = heap_caps_aligned_alloc(TIGRIS_TENSOR_ALIGN, slow_size,
+                                             MALLOC_CAP_SPIRAM);
 #else
-    void *slow_buf = heap_caps_malloc(slow_size,
-                                      MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);
+    void *slow_buf = heap_caps_aligned_alloc(
+        TIGRIS_TENSOR_ALIGN, slow_size, MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);
 #endif
     if (!slow_buf) {
         ESP_LOGE(TAG, "alloc slow_buf failed (%lu)", (unsigned long)slow_size);
