@@ -195,7 +195,7 @@
     {
       "path": "esp32s3/latency-hil/results/summary.json",
       "kind": "device_result_summary",
-      "sha256": "f374097b0508045e70b1438cc79437134e050762470ab3eff53e7986728b3920",
+      "sha256": "3a3be42ca3b0d4eaf036cfb9991abb54d8a6a77991c9e1776fdc84fd29cec807",
       "collector": {
         "path": "esp32s3/latency-hil/scripts/results.py",
         "sha256": "4ae2e68d88d9f38b9cd86b991744d5722dbd2118d87f0135d332f2cd4e8ce724"
@@ -214,51 +214,51 @@
       "source_captures": [
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_f32.log",
-          "sha256": "4330047c55a4fb1403e97d1002645caaec9cf24f984c0cf21a03637ef44757b2"
+          "sha256": "839412801f2b62d3229372d31672cc660eaedc5428db18d2897a6949eab1ad1e"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_i8.log",
-          "sha256": "ef26caca6a17613d51f57bc21672f2d8509add9107630396e6af94a6f9d91ba9"
+          "sha256": "ff82baa5bdc8ff1124a0dcb4bc0d7d7826954d829ea0a8160f036677a3258355"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_mbv1_i8.log",
-          "sha256": "c522653b84b1042d327402899cda19cf1d98c8ec65f5ad3021bef6c7aca079b8"
+          "sha256": "d09fd1cdc3f3c75ab7ae9a897b2275d7ae679837219d0172d51bfed0eee57779"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_unet_i8.log",
-          "sha256": "013c686b6aa631f03fdd3f3676c7777940f42bf337c8cdff60e4093256a4fcb3"
+          "sha256": "dd9dc653cf785609e448539aee7fa5a93b353831b1f41108ed1ca0b2a3d8ee6e"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_f32_ref.log",
-          "sha256": "12d3cd174b3aae0ec2e121d2a817ff0ae05e5d7eb1145ff45dc7555d499661b6"
+          "sha256": "731e2cf47889e2e1d6fb7441a28f417f32226cf7eb7fcc2006f24ad8d0360367"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_i8_espnn.log",
-          "sha256": "5dead8e72e3a3e14168f61b347b77116d658b1c36a622b293bac39d1df70e264"
+          "sha256": "b891a1c173b31cdd5dd7e3cbc77c91bc29e8bf3c220d2f652ea851bea7e709c5"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_i8_ref.log",
-          "sha256": "c1f8c61797824da0a9a4abd5ffb658316cb76bee909dfa21def10566cf6d79a5"
+          "sha256": "7705546a37780ec8654c6f05496a643442116ed32a8883cc4fabb374e23dc418"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn.log",
-          "sha256": "4a7cfbd3daae4d58c54e088f5b03562798107e584a925544a8e966043168a9af"
+          "sha256": "a412874db7811c090b2d4150770cb4c7dccd91736c2ee6007dc0df557c4524b5"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn_128k.log",
-          "sha256": "af4641d64314d002f35c172daa30f7649a377d8170b30cfd2c0c3f998d0bc98e"
+          "sha256": "34c7a883cd67e6c58d76f47f1d27eaf05dc77b82a8b77be7ad9018134f16e663"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn_32k.log",
-          "sha256": "52709d5aeb38e993aedbce757702c7aa4d88cd9aec4ff00a8c5a64fef37b061a"
+          "sha256": "4fd80bbcb2cacd7d2edd6725f4d4c55e73eb8e6a891d01a08634e391ebbf8551"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn_64k.log",
-          "sha256": "fa333b15b52f65368ee5d2ae168a4112f84c90c466fcb26010b62f93d2529ae8"
+          "sha256": "663335b9b0142131845274ade06f43da403dc50eba02ba2ffa5ff58c31b8afef"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_unet_i8_espnn.log",
-          "sha256": "4823a481ee5443bc1491dcf4dc322dade26887869a1f06751ef15323ed9ba0eb"
+          "sha256": "1299cf731df2f3be6853eecab7ac9082986e6bc7e47391b978905dc233a0683b"
         }
       ]
     }
