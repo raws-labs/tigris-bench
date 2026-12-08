@@ -55,24 +55,6 @@ jobs:
           python -W error -m unittest discover
           -s common -p 'test_*.py' -v
 
-      - name: Run QDQ decoder-op reconstruction test
-        # Needs TensorFlow to build the test fixture; TensorFlow is not in
-        # requirements-host-validation.txt (kept light for this fast job), so
-        # pytest.importorskip in the test skips it here rather than erroring.
-        # A module skipped entirely at collection time is reported by pytest
-        # as exit code 5 (NO_TESTS_COLLECTED), not 0, so treat that one code
-        # as success too; any other nonzero code (a real failure) still fails
-        # the step. Capture the code with "|| rc=$?" so the shell's errexit
-        # does not abort on the (expected) nonzero pytest exit before the check.
-        shell: bash
-        run: |
-          rc=0
-          python -m pytest cortex-m/deployability-hil/tools/test_decoder_ops.py -v || rc=$?
-          if [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ]; then
-            exit 0
-          fi
-          exit "$rc"
-
       - name: Check benchmark shell syntax
         shell: bash
         run: |
@@ -198,3 +180,30 @@ jobs:
             --target host_cmsis_validate --parallel 2
           "$host_root/build/host_cmsis_validate" \
             "$host_root/host_cmsis_conv.tgrs"
+
+  decoder-ops:
+    # The decoder-op reconstruction test builds its fixture with TensorFlow, at
+    # the ESP32-S3 suite's pins.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: esp32s3/latency-hil/requirements.txt
+
+      - name: Install dependencies
+        run: >-
+          python -m pip install -r esp32s3/latency-hil/requirements.txt
+          tflite==2.18.0 pytest==9.0.2
+
+      - name: Run QDQ decoder-op reconstruction test
+        run: python -m pytest cortex-m/deployability-hil/tools/test_decoder_ops.py -v

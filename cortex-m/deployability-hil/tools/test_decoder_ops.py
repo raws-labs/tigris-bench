@@ -15,17 +15,10 @@ Run with the tigris venv python (tensorflow + onnx + onnxruntime + tflite):
     python test_decoder_ops.py
 or under pytest:
     pytest cortex-m/deployability-hil/tools/test_decoder_ops.py
-
-Building the test fixture requires TensorFlow. Environments that run the fast
-host-validation pytest pass without TensorFlow installed skip this module
-(via pytest.importorskip below) instead of erroring.
 """
 import os, sys, subprocess, tempfile
 os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "3")
 import numpy as np
-import pytest
-
-pytest.importorskip("tensorflow")
 
 TOOL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tflite_to_qdq_onnx.py")
 
