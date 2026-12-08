@@ -2,29 +2,34 @@
 """Acceptance test for the U-Net decoder op handlers in tflite_to_qdq_onnx.py.
 
 Builds a tiny INT8 .tflite containing TRANSPOSE_CONV, CONCATENATION, and
-RESIZE_NEAREST_NEIGHBOR, reconstructs it through the tool, and asserts:
+RESIZE_NEAREST_NEIGHBOR from seeded weights, reconstructs it through the tool,
+and asserts:
   1. onnx.checker.check_model passes on the reconstructed graph, and
-  2. onnxruntime on the reconstructed ONNX matches the tflite INT8 interpreter
-     within 1 LSB (per-element int8 abs diff <= 1).
+  2. every op, fed the int8 inputs TFLite's reference kernels (the kernels
+     TFLite Micro runs) give it, matches their int8 output within 1 LSB on
+     onnxruntime. The reconstruction computes in float and rounds once, TFLite
+     requantizes in fixed point, so a 1 LSB difference per op compounds over a
+     chain; the per-op bound is what the reconstruction guarantees.
 
 A second case asserts RESIZE_BILINEAR is rejected fail-loud: tflite's integer
 bilinear kernel is not bit-exactly reproducible with a float QDQ graph, so the
 tool must raise rather than emit a silently divergent model.
 
-Run with the tigris venv python (tensorflow + onnx + onnxruntime + tflite):
-    python test_decoder_ops.py
-or under pytest:
+Run with the ESP32-S3 suite's requirements plus tflite and pytest:
     pytest cortex-m/deployability-hil/tools/test_decoder_ops.py
 """
 import os, sys, subprocess, tempfile
+
+import pytest
 os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "3")
 import numpy as np
 
 TOOL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tflite_to_qdq_onnx.py")
 
 
-def _build_int8_tflite(path, resize_method):
+def _build_int8_tflite(path, resize_method, seed=0):
     import tensorflow as tf
+    tf.keras.utils.set_random_seed(seed)
     inp = tf.keras.Input(shape=(16, 16, 3))
     c1 = tf.keras.layers.Conv2D(6, 3, strides=1, padding="same", activation="relu")(inp)
     c2 = tf.keras.layers.Conv2D(6, 3, strides=2, padding="same", activation="relu")(c1)
@@ -55,53 +60,79 @@ def _reconstruct(tfl_path, onnx_path):
     subprocess.run([sys.executable, TOOL, tfl_path, onnx_path], check=True)
 
 
-def _run_and_compare(tfl_path, onnx_path):
+# TFLite ops that only build a static shape for the next op; the tool drops them.
+_SHAPE_OPS = {"SHAPE", "STRIDED_SLICE", "PACK"}
+
+
+def _per_op_worst(tfl_path, onnx_path):
+    """op index -> (op name, worst int8 difference) over 8 random inputs, each
+    reconstructed op fed the int8 inputs TFLite gives that op."""
     import tensorflow as tf
     import onnx
     import onnxruntime as ort
 
-    onnx.checker.check_model(onnx.load(onnx_path))
-
-    interp = tf.lite.Interpreter(model_path=tfl_path)
+    model = onnx.load(onnx_path)
+    onnx.checker.check_model(model)
+    interp = tf.lite.Interpreter(
+        model_path=tfl_path, experimental_preserve_all_tensors=True,
+        experimental_op_resolver_type=tf.lite.experimental.OpResolverType.BUILTIN_REF)
     interp.allocate_tensors()
+    ops = interp._get_ops_details()
     inp_d = interp.get_input_details()[0]
-    out_d = interp.get_output_details()[0]
-    in_scale, in_zp = inp_d["quantization"]
-    out_scale, out_zp = out_d["quantization"]
+    # The ONNX tensor that carries each tflite tensor, dequantized.
+    carried = {inp_d["index"]: "input_dq"}
+    for k, op in enumerate(ops):
+        carried[op["outputs"][0]] = f"l{k}_dq"
+    produced = {n.output[0] for n in model.graph.node}
+    details = {d["index"]: d for d in interp.get_tensor_details()}
 
-    sess = ort.InferenceSession(onnx_path, providers=["CPUExecutionProvider"])
-    in_name = sess.get_inputs()[0].name
+    worst = {}
+    sessions = {}
+    for k, op in enumerate(ops):
+        if op["op_name"] in _SHAPE_OPS:
+            continue
+        assert f"l{k}_q" in produced, f"op {k} {op['op_name']} is not reconstructed"
+        # Activation inputs; weights, biases and dropped shape ops carry none.
+        sources = [i for i in op["inputs"] if carried.get(i) in produced]
+        with tempfile.TemporaryDirectory() as d:
+            part = os.path.join(d, "op.onnx")
+            onnx.utils.extract_model(onnx_path, part, [carried[i] for i in sources], [f"l{k}_q"])
+            sessions[k] = (ort.InferenceSession(part, providers=["CPUExecutionProvider"]), sources)
+        worst[k] = (op["op_name"], 0)
 
     rng = np.random.default_rng(7)
-    worst = 0
     for _ in range(8):
-        x_i8 = rng.integers(-128, 128, size=inp_d["shape"], dtype=np.int8)
-
-        interp.set_tensor(inp_d["index"], x_i8)
+        interp.set_tensor(inp_d["index"], rng.integers(-128, 128, size=inp_d["shape"], dtype=np.int8))
         interp.invoke()
-        tfl_out = interp.get_tensor(out_d["index"]).astype(np.int32)  # NHWC int8
-
-        x_f = (x_i8.astype(np.float32) - in_zp) * in_scale            # dequant
-        x_nchw = np.transpose(x_f, (0, 3, 1, 2))                      # NHWC -> NCHW
-        ort_out = sess.run(None, {in_name: x_nchw})[0]               # NCHW float
-        ort_nhwc = np.transpose(ort_out, (0, 2, 3, 1))
-        ort_i8 = np.clip(np.round(ort_nhwc / out_scale) + out_zp, -128, 127).astype(np.int32)
-
-        worst = max(worst, int(np.abs(ort_i8 - tfl_out).max()))
+        for k, (sess, sources) in sessions.items():
+            feed = {}
+            for i in sources:
+                scale, zp = details[i]["quantization"]
+                x = (interp.get_tensor(i).astype(np.float32) - zp) * scale
+                feed[carried[i]] = np.transpose(x, (0, 3, 1, 2)) if x.ndim == 4 else x
+            ours = sess.run(None, feed)[0].astype(np.int32)
+            if ours.ndim == 4:
+                ours = np.transpose(ours, (0, 2, 3, 1))
+            theirs = interp.get_tensor(ops[k]["outputs"][0]).astype(np.int32)
+            worst[k] = (worst[k][0], max(worst[k][1], int(np.abs(ours - theirs).max())))
     return worst
 
 
-def test_transpose_conv_concat_resize_nearest():
-    """TransposeConv + Concat + ResizeNearestNeighbor reconstruct within 1 LSB."""
+@pytest.mark.parametrize("seed", [0, 3, 17])
+def test_transpose_conv_concat_resize_nearest(seed):
+    """Every op of TransposeConv + Concat + ResizeNearestNeighbor model
+    reconstructs within 1 LSB of TFLite's reference kernels."""
     import tensorflow as tf
     with tempfile.TemporaryDirectory() as d:
         tfl = os.path.join(d, "m.tflite")
         onx = os.path.join(d, "m.onnx")
-        _build_int8_tflite(tfl, tf.image.ResizeMethod.NEAREST_NEIGHBOR)
+        _build_int8_tflite(tfl, tf.image.ResizeMethod.NEAREST_NEIGHBOR, seed)
         _reconstruct(tfl, onx)
-        worst = _run_and_compare(tfl, onx)
-        print(f"[nearest] worst int8 abs diff vs tflite = {worst}")
-        assert worst <= 1, f"nearest reconstruction diverged by {worst} > 1 LSB"
+        worst = _per_op_worst(tfl, onx)
+    names = {name for name, _ in worst.values()}
+    assert {"TRANSPOSE_CONV", "CONCATENATION", "RESIZE_NEAREST_NEIGHBOR"} <= names
+    over = {k: v for k, v in worst.items() if v[1] > 1}
+    assert not over, f"ops beyond 1 LSB of TFLite's reference kernels: {over}"
 
 
 def test_resize_bilinear_is_rejected():
@@ -116,9 +147,3 @@ def test_resize_bilinear_is_rejected():
         assert r.returncode != 0, "expected the tool to reject RESIZE_BILINEAR"
         assert "RESIZE_BILINEAR" in r.stderr, r.stderr
         print("[bilinear] rejected fail-loud as expected")
-
-
-if __name__ == "__main__":
-    test_transpose_conv_concat_resize_nearest()
-    test_resize_bilinear_is_rejected()
-    print("PASS")

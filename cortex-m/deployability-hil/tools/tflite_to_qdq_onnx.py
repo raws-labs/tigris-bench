@@ -7,7 +7,9 @@ in NCHW layout, populated with the tflite's EXACT int8 weights + scales. This
 lets TiGrIS run the identical quantized model TFLite Micro runs, for a true
 weight-for-weight parity comparison.
 
-Verified faithful: ORT on the output matches the tflite interpreter bit-for-bit.
+Each op, given the same int8 input, matches TFLite's reference kernels within
+1 LSB: it computes in float and rounds once where TFLite requantizes in fixed
+point (tools/test_decoder_ops.py).
 Handles CONV_2D, DEPTHWISE_CONV_2D, MEAN (global-avg), FULLY_CONNECTED.
 
 Usage: python tflite_to_qdq_onnx.py model_i8.tflite out.onnx
