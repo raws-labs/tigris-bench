@@ -139,7 +139,7 @@ build_cell() {   # board model config
     [ "$model" = mbv2_48k ] && [[ "$cfg" = tflm* ]] && return 0                  # a plan budget; TFLM runs the file as mbv2
     # Outside the tracked matrix, built only when every dimension is named. These
     # cells report a link overflow or an oversized image as their result; a
-    # tracked TFLM or RP2350 cell that fails to build aborts the run.
+    # tracked cell that fails to build aborts the run.
     local extra=0
     [ "$board" = rp2350 ] && [[ "$cfg" = tflm* ]] && [ "$large" = 0 ] && extra=1
     [ "$board" = f446 ] && [ "$large" = 1 ] && [[ "$cfg" = tflm* ]] && extra=1
@@ -233,22 +233,23 @@ build_cell() {   # board model config
                             -DTIGRIS_FAST_ARENA_BYTES=$fast
                             -DTIGRIS_SLOW_ARENA_BYTES=$slow)
         command_string "${configure[@]}"; local configure_command="$REPLY"
-        if "${configure[@]}" >/dev/null 2>&1 \
-         && cmake --build "$bd" -j"$NPROC" >/dev/null 2>&1; then
-            emit "${RIG[$board]}" "$bd/tigris_bench.bin" \
-                 "${board}_${model}_${cfg}" "$to" "$plan" "$configure_command"
-        else
-            # mbv2 on F446: the firmware with its plan exceeds 512 KB flash, and the
-            # 300 KB working set exceeds 128 KB SRAM. The link overflow IS the
-            # result (the flash/RAM barrier), not flashed.
-            echo "  BARRIER: ${board}/${model}/${cfg} does not fit (link overflow) - expected"
+        # MobileNetV2 on the F446: the firmware with its plan exceeds 512 KB
+        # flash and the working set 128 KB SRAM, so its link overflow is the
+        # result. Any other cell that fails to build aborts the run.
+        if [ "$extra" = 0 ] && ! { [ "$board" = f446 ] && [ "$large" = 1 ]; }; then
+            "${configure[@]}" >/dev/null
+            cmake --build "$bd" -j"$NPROC" >/dev/null
+        elif ! build_or_barrier "$board" "$model" "$cfg" "$bd" "${configure[@]}"; then
+            return 0
         fi
+        emit "${RIG[$board]}" "$bd/tigris_bench.bin" \
+             "${board}_${model}_${cfg}" "$to" "$plan" "$configure_command"
     fi
 }
 
-# Configures and builds a TFLM cell outside the tracked matrix. A link overflow
-# is the cell's result (the flash/RAM barrier): reported, not flashed, return 1.
-# Any other failure is a broken build and aborts.
+# Configures and builds a cell whose link overflow is its result (the flash/RAM
+# barrier): reported, not flashed, return 1. Any other failure is a broken
+# build and aborts.
 build_or_barrier() {   # board model config build-dir configure-command...
     local board=$1 model=$2 cfg=$3 bd=$4; shift 4
     if "$@" > "$bd.build.log" 2>&1 \
