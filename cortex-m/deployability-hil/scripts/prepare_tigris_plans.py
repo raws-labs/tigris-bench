@@ -21,12 +21,14 @@ PLAN_SPECS = {
     "ds_cnn": ("ds_cnn_i8.tflite", "20K"),
     "ad": ("ad_i8.tflite", "2K"),
     "ts": ("ts_i8.tflite", "2K"),
-    "mbv2": ("mbv2_a35_r224_i8.tflite", "128K"),
-    # The same .tflite at a 48K budget: more tiling, less RAM. Its plan names
+    # One SRAM holds both pools, so these state the slow pool too: without a limit
+    # on it the planner picks the fastest plan, whatever slow memory that takes.
+    "mbv2": ("mbv2_a35_r224_i8.tflite", "128K+172K"),
+    # The same .tflite at a 48K fast budget: more tiling, less RAM. Its plan names
     # the same source model as mbv2's, so the parity gate requires equal outputs.
-    "mbv2_48k": ("mbv2_a35_r224_i8.tflite", "48K"),
-    "st_mbv2": ("st_mbv2_a35_r224_i8.tflite", "48K"),
-    "wv_mbv2": ("wv_mbv2_a25_r224_i8.tflite", "32K"),
+    "mbv2_48k": ("mbv2_a35_r224_i8.tflite", "48K+172K"),
+    "st_mbv2": ("st_mbv2_a35_r224_i8.tflite", "48K+172K"),
+    "wv_mbv2": ("wv_mbv2_a25_r224_i8.tflite", "48K+172K"),
 }
 # `tigris export` writes no model for ds_cnn, ad and ts: no rewrite lowers
 # their TFLM arena.
