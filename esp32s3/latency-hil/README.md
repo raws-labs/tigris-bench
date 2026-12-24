@@ -28,11 +28,11 @@ Model is close to the SRAM ceiling. Measures tiling overhead as the budget shrin
 
 | # | Config | Framework | Budget | Expected |
 |---|--------|-----------|--------|----------|
-| 6 | TiGrIS MBV1 i8 ESP-NN | TiGrIS | 232K | Runs, 1 normal + 7 chain stages |
+| 6 | TiGrIS MBV1 i8 ESP-NN | TiGrIS | 216K | Runs, 2 normal + 7 chain stages |
 | 7 | TFLM MBV1 i8 | TFLite Micro | 256K | Fails (arena too small) |
 | 8 | TiGrIS MBV1 i8 ESP-NN | TiGrIS | 128K | Runs, 1 normal + 1 tiled + 7 chain stages |
-| 9 | TiGrIS MBV1 i8 ESP-NN | TiGrIS | 64K | Runs, 1 normal + 12 chain stages |
-| 10 | TiGrIS MBV1 i8 ESP-NN | TiGrIS | 32K | Runs, 1 normal + 1 tiled + 23 chain stages |
+| 9 | TiGrIS MBV1 i8 ESP-NN | TiGrIS | 64K | Runs, 1 normal + 1 tiled + 11 chain stages |
+| 10 | TiGrIS MBV1 i8 ESP-NN | TiGrIS | 32K | Runs, 1 normal + 2 tiled + 22 chain stages |
 
 ### Segmentation deployability (U-Net 256x256x3 -> 256x256x8)
 
@@ -42,7 +42,7 @@ fit; TFLM cannot allocate its arena.
 
 | # | Config | Framework | Budget | Expected |
 |---|--------|-----------|--------|----------|
-| 11 | TiGrIS U-Net i8 ESP-NN | TiGrIS | 232K+6M | Runs, 1 normal + 4 tiled + 6 chain stages (fits internal SRAM + PSRAM) |
+| 11 | TiGrIS U-Net i8 ESP-NN | TiGrIS | 216K+6M | Runs, 1 normal + 4 tiled + 6 chain stages (fits internal SRAM + PSRAM) |
 | 12 | TFLM U-Net i8 | TFLite Micro | 256K | Fails (arena too small) |
 
 ## Hardware

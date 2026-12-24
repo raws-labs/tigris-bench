@@ -9,14 +9,14 @@
       "board": "nucleo_f446re",
       "cpu_mhz": 180,
       "status": "ok",
-      "latency_mean_ms": 5.094,
-      "latency_median_ms": 5.094,
-      "latency_min_ms": 5.094,
-      "latency_max_ms": 5.094,
+      "latency_mean_ms": 5.096,
+      "latency_median_ms": 5.096,
+      "latency_min_ms": 5.096,
+      "latency_max_ms": 5.096,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 916912,
-      "latency_min_cycles": 916912,
-      "latency_max_cycles": 916912,
+      "latency_median_cycles": 917219,
+      "latency_min_cycles": 917219,
+      "latency_max_cycles": 917219,
       "sram_peak_bytes": 971,
       "sram_act_peak_bytes": 768,
       "sram_fast_peak_bytes": 768,
@@ -29,7 +29,7 @@
       "sram_budget_kb": 2,
       "sram_provisioned_kb": 0,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 278,
+      "plan_flash_kb": 275,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -5829,14 +5829,14 @@
       "board": "nucleo_f446re",
       "cpu_mhz": 180,
       "status": "ok",
-      "latency_mean_ms": 14.999,
-      "latency_median_ms": 14.999,
-      "latency_min_ms": 14.999,
-      "latency_max_ms": 14.999,
+      "latency_mean_ms": 14.997,
+      "latency_median_ms": 14.997,
+      "latency_min_ms": 14.997,
+      "latency_max_ms": 14.997,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 2699853,
-      "latency_min_cycles": 2699853,
-      "latency_max_cycles": 2699853,
+      "latency_median_cycles": 2699549,
+      "latency_min_cycles": 2699549,
+      "latency_max_cycles": 2699549,
       "sram_peak_bytes": 971,
       "sram_act_peak_bytes": 768,
       "sram_fast_peak_bytes": 768,
@@ -5849,7 +5849,7 @@
       "sram_budget_kb": 2,
       "sram_provisioned_kb": 0,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 278,
+      "plan_flash_kb": 275,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -17451,14 +17451,14 @@
       "board": "nucleo_f446re",
       "cpu_mhz": 180,
       "status": "ok",
-      "latency_mean_ms": 63.403,
-      "latency_median_ms": 63.403,
-      "latency_min_ms": 63.403,
-      "latency_max_ms": 63.403,
+      "latency_mean_ms": 63.402,
+      "latency_median_ms": 63.402,
+      "latency_min_ms": 63.402,
+      "latency_max_ms": 63.402,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 11412579,
-      "latency_min_cycles": 11412579,
-      "latency_max_cycles": 11412579,
+      "latency_median_cycles": 11412411,
+      "latency_min_cycles": 11412411,
+      "latency_max_cycles": 11412411,
       "sram_peak_bytes": 16395,
       "sram_act_peak_bytes": 16000,
       "sram_fast_peak_bytes": 16000,
@@ -17471,7 +17471,7 @@
       "sram_budget_kb": 20,
       "sram_provisioned_kb": 15,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 30,
+      "plan_flash_kb": 28,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -17619,14 +17619,14 @@
       "board": "nucleo_f446re",
       "cpu_mhz": 180,
       "status": "ok",
-      "latency_mean_ms": 271.48,
-      "latency_median_ms": 271.48,
-      "latency_min_ms": 271.48,
-      "latency_max_ms": 271.48,
+      "latency_mean_ms": 271.523,
+      "latency_median_ms": 271.523,
+      "latency_min_ms": 271.523,
+      "latency_max_ms": 271.523,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 48866328,
-      "latency_min_cycles": 48866328,
-      "latency_max_cycles": 48866328,
+      "latency_median_cycles": 48874058,
+      "latency_min_cycles": 48874058,
+      "latency_max_cycles": 48874058,
       "sram_peak_bytes": 16235,
       "sram_act_peak_bytes": 16000,
       "sram_fast_peak_bytes": 16000,
@@ -17639,7 +17639,7 @@
       "sram_budget_kb": 20,
       "sram_provisioned_kb": 15,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 30,
+      "plan_flash_kb": 28,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -17937,14 +17937,14 @@
       "board": "nucleo_f446re",
       "cpu_mhz": 180,
       "status": "ok",
-      "latency_mean_ms": 1.642,
-      "latency_median_ms": 1.642,
-      "latency_min_ms": 1.642,
-      "latency_max_ms": 1.642,
+      "latency_mean_ms": 1.633,
+      "latency_median_ms": 1.633,
+      "latency_min_ms": 1.633,
+      "latency_max_ms": 1.633,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 295524,
-      "latency_min_cycles": 295524,
-      "latency_max_cycles": 295524,
+      "latency_median_cycles": 293968,
+      "latency_min_cycles": 293968,
+      "latency_max_cycles": 293968,
       "sram_peak_bytes": 1547,
       "sram_act_peak_bytes": 1024,
       "sram_fast_peak_bytes": 1024,
@@ -18087,14 +18087,14 @@
       "board": "nucleo_f446re",
       "cpu_mhz": 180,
       "status": "ok",
-      "latency_mean_ms": 5.52,
-      "latency_median_ms": 5.52,
-      "latency_min_ms": 5.52,
-      "latency_max_ms": 5.52,
+      "latency_mean_ms": 5.512,
+      "latency_median_ms": 5.512,
+      "latency_min_ms": 5.512,
+      "latency_max_ms": 5.512,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 993572,
-      "latency_min_cycles": 993572,
-      "latency_max_cycles": 993572,
+      "latency_median_cycles": 992145,
+      "latency_min_cycles": 992145,
+      "latency_max_cycles": 992145,
       "sram_peak_bytes": 1163,
       "sram_act_peak_bytes": 1024,
       "sram_fast_peak_bytes": 1024,
@@ -18369,14 +18369,14 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 1.218,
-      "latency_median_ms": 1.218,
-      "latency_min_ms": 1.217,
-      "latency_max_ms": 1.219,
+      "latency_mean_ms": 1.217,
+      "latency_median_ms": 1.217,
+      "latency_min_ms": 1.216,
+      "latency_max_ms": 1.218,
       "latency_stdev_ms": 0.001,
-      "latency_median_cycles": 584553,
-      "latency_min_cycles": 584079,
-      "latency_max_cycles": 585154,
+      "latency_median_cycles": 584301,
+      "latency_min_cycles": 583557,
+      "latency_max_cycles": 584679,
       "sram_peak_bytes": 971,
       "sram_act_peak_bytes": 768,
       "sram_fast_peak_bytes": 768,
@@ -18389,7 +18389,7 @@
       "sram_budget_kb": 2,
       "sram_provisioned_kb": 0,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 278,
+      "plan_flash_kb": 275,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -24189,14 +24189,14 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 2.737,
-      "latency_median_ms": 2.737,
-      "latency_min_ms": 2.736,
-      "latency_max_ms": 2.738,
-      "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 1313646,
-      "latency_min_cycles": 1313117,
-      "latency_max_cycles": 1314087,
+      "latency_mean_ms": 2.735,
+      "latency_median_ms": 2.735,
+      "latency_min_ms": 2.733,
+      "latency_max_ms": 2.736,
+      "latency_stdev_ms": 0.001,
+      "latency_median_cycles": 1312568,
+      "latency_min_cycles": 1311935,
+      "latency_max_cycles": 1313332,
       "sram_peak_bytes": 971,
       "sram_act_peak_bytes": 768,
       "sram_fast_peak_bytes": 768,
@@ -24209,7 +24209,7 @@
       "sram_budget_kb": 2,
       "sram_provisioned_kb": 0,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 278,
+      "plan_flash_kb": 275,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -35811,14 +35811,14 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 11.148,
-      "latency_median_ms": 11.148,
-      "latency_min_ms": 11.145,
-      "latency_max_ms": 11.15,
-      "latency_stdev_ms": 0.001,
-      "latency_median_cycles": 5350828,
-      "latency_min_cycles": 5349655,
-      "latency_max_cycles": 5352071,
+      "latency_mean_ms": 11.127,
+      "latency_median_ms": 11.127,
+      "latency_min_ms": 11.125,
+      "latency_max_ms": 11.131,
+      "latency_stdev_ms": 0.002,
+      "latency_median_cycles": 5341169,
+      "latency_min_cycles": 5339977,
+      "latency_max_cycles": 5342679,
       "sram_peak_bytes": 16395,
       "sram_act_peak_bytes": 16000,
       "sram_fast_peak_bytes": 16000,
@@ -35831,7 +35831,7 @@
       "sram_budget_kb": 20,
       "sram_provisioned_kb": 15,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 30,
+      "plan_flash_kb": 28,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -35979,14 +35979,14 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 43.635,
-      "latency_median_ms": 43.635,
-      "latency_min_ms": 43.631,
-      "latency_max_ms": 43.639,
-      "latency_stdev_ms": 0.002,
-      "latency_median_cycles": 20944840,
-      "latency_min_cycles": 20942809,
-      "latency_max_cycles": 20946680,
+      "latency_mean_ms": 43.632,
+      "latency_median_ms": 43.632,
+      "latency_min_ms": 43.624,
+      "latency_max_ms": 43.637,
+      "latency_stdev_ms": 0.004,
+      "latency_median_cycles": 20943560,
+      "latency_min_cycles": 20939595,
+      "latency_max_cycles": 20945607,
       "sram_peak_bytes": 16235,
       "sram_act_peak_bytes": 16000,
       "sram_fast_peak_bytes": 16000,
@@ -35999,7 +35999,7 @@
       "sram_budget_kb": 20,
       "sram_provisioned_kb": 15,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 30,
+      "plan_flash_kb": 28,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -36297,32 +36297,32 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 375.619,
-      "latency_median_ms": 375.621,
-      "latency_min_ms": 375.582,
-      "latency_max_ms": 375.656,
-      "latency_stdev_ms": 0.018,
-      "latency_median_cycles": 180297977,
-      "latency_min_cycles": 180279215,
-      "latency_max_cycles": 180315097,
-      "sram_peak_bytes": 224591,
+      "latency_mean_ms": 372.953,
+      "latency_median_ms": 372.954,
+      "latency_min_ms": 372.928,
+      "latency_max_ms": 372.967,
+      "latency_stdev_ms": 0.01,
+      "latency_median_cycles": 179018161,
+      "latency_min_cycles": 179005669,
+      "latency_max_cycles": 179024295,
+      "sram_peak_bytes": 224579,
       "sram_act_peak_bytes": 222656,
       "sram_fast_peak_bytes": 47040,
       "sram_slow_peak_bytes": 175616,
       "sram_scratch_bytes": 112,
-      "sram_meta_bytes": 1823,
-      "sram_executor_workspace_bytes": 1559,
+      "sram_meta_bytes": 1811,
+      "sram_executor_workspace_bytes": 1547,
       "plan_act_peak_bytes": 752640,
-      "plan_scheduled_peak_bytes": 47040,
+      "plan_scheduled_peak_bytes": 47072,
       "sram_budget_kb": 48,
       "sram_provisioned_kb": 46,
       "slow_peak_kb": 171,
       "plan_flash_kb": 477,
       "runs": 30,
       "stages_normal": 6,
-      "stages_tiled": 5,
-      "stages_chain": 30,
-      "total_tiles": 107,
+      "stages_tiled": 2,
+      "stages_chain": 42,
+      "total_tiles": 105,
       "output_values": {
         "i8": [
           -13,
@@ -36447,31 +36447,31 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 375.024,
-      "latency_median_ms": 375.024,
-      "latency_min_ms": 374.948,
-      "latency_max_ms": 375.099,
-      "latency_stdev_ms": 0.031,
-      "latency_median_cycles": 180011581,
-      "latency_min_cycles": 179975109,
-      "latency_max_cycles": 180047517,
-      "sram_peak_bytes": 307023,
-      "sram_act_peak_bytes": 305088,
-      "sram_fast_peak_bytes": 129472,
+      "latency_mean_ms": 372.263,
+      "latency_median_ms": 372.257,
+      "latency_min_ms": 372.212,
+      "latency_max_ms": 372.32,
+      "latency_stdev_ms": 0.026,
+      "latency_median_cycles": 178683413,
+      "latency_min_cycles": 178661839,
+      "latency_max_cycles": 178713399,
+      "sram_peak_bytes": 302979,
+      "sram_act_peak_bytes": 301056,
+      "sram_fast_peak_bytes": 125440,
       "sram_slow_peak_bytes": 175616,
       "sram_scratch_bytes": 112,
-      "sram_meta_bytes": 1823,
-      "sram_executor_workspace_bytes": 1559,
+      "sram_meta_bytes": 1811,
+      "sram_executor_workspace_bytes": 1547,
       "plan_act_peak_bytes": 752640,
-      "plan_scheduled_peak_bytes": 129472,
+      "plan_scheduled_peak_bytes": 125440,
       "sram_budget_kb": 128,
-      "sram_provisioned_kb": 126,
+      "sram_provisioned_kb": 122,
       "slow_peak_kb": 171,
       "plan_flash_kb": 476,
       "runs": 30,
       "stages_normal": 2,
-      "stages_tiled": 2,
-      "stages_chain": 13,
+      "stages_tiled": 0,
+      "stages_chain": 19,
       "total_tiles": 24,
       "output_values": {
         "i8": [
@@ -36607,12 +36607,12 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 395.723,
-      "latency_median_ms": 395.723,
-      "latency_min_ms": 395.706,
-      "latency_max_ms": 395.738,
-      "latency_stdev_ms": 0.009,
-      "latency_median_cycles": 189946875,
+      "latency_mean_ms": 395.707,
+      "latency_median_ms": 395.707,
+      "latency_min_ms": 395.683,
+      "latency_max_ms": 395.726,
+      "latency_stdev_ms": 0.011,
+      "latency_median_cycles": 189939233,
       "sram_peak_bytes": 423684,
       "arena_kb": 413,
       "plan_flash_kb": 626,
@@ -36740,32 +36740,32 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 381.844,
-      "latency_median_ms": 381.85,
-      "latency_min_ms": 381.8,
-      "latency_max_ms": 381.877,
-      "latency_stdev_ms": 0.019,
-      "latency_median_cycles": 183288112,
-      "latency_min_cycles": 183263860,
-      "latency_max_cycles": 183301033,
-      "sram_peak_bytes": 224671,
+      "latency_mean_ms": 379.372,
+      "latency_median_ms": 379.37,
+      "latency_min_ms": 379.354,
+      "latency_max_ms": 379.396,
+      "latency_stdev_ms": 0.011,
+      "latency_median_cycles": 182097770,
+      "latency_min_cycles": 182090130,
+      "latency_max_cycles": 182109948,
+      "sram_peak_bytes": 224659,
       "sram_act_peak_bytes": 222656,
       "sram_fast_peak_bytes": 47040,
       "sram_slow_peak_bytes": 175616,
       "sram_scratch_bytes": 112,
-      "sram_meta_bytes": 1903,
-      "sram_executor_workspace_bytes": 1619,
+      "sram_meta_bytes": 1891,
+      "sram_executor_workspace_bytes": 1607,
       "plan_act_peak_bytes": 752640,
-      "plan_scheduled_peak_bytes": 47040,
+      "plan_scheduled_peak_bytes": 47072,
       "sram_budget_kb": 48,
       "sram_provisioned_kb": 46,
       "slow_peak_kb": 171,
       "plan_flash_kb": 1719,
       "runs": 30,
       "stages_normal": 6,
-      "stages_tiled": 5,
-      "stages_chain": 30,
-      "total_tiles": 107,
+      "stages_tiled": 2,
+      "stages_chain": 42,
+      "total_tiles": 105,
       "output_values": {
         "i8": [
           0,
@@ -72810,15 +72810,15 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 402.848,
-      "latency_median_ms": 402.85,
-      "latency_min_ms": 402.815,
-      "latency_max_ms": 402.885,
+      "latency_mean_ms": 402.846,
+      "latency_median_ms": 402.847,
+      "latency_min_ms": 402.813,
+      "latency_max_ms": 402.864,
       "latency_stdev_ms": 0.013,
-      "latency_median_cycles": 193367762,
+      "latency_median_cycles": 193366676,
       "sram_peak_bytes": 423856,
       "arena_kb": 413,
-      "plan_flash_kb": 1874,
+      "plan_flash_kb": 1875,
       "runs": 30,
       "output_values": {
         "i8": [
@@ -108853,14 +108853,14 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 0.321,
-      "latency_median_ms": 0.321,
-      "latency_min_ms": 0.32,
-      "latency_max_ms": 0.322,
+      "latency_mean_ms": 0.322,
+      "latency_median_ms": 0.322,
+      "latency_min_ms": 0.321,
+      "latency_max_ms": 0.323,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 153859,
-      "latency_min_cycles": 153628,
-      "latency_max_cycles": 154369,
+      "latency_median_cycles": 154698,
+      "latency_min_cycles": 154301,
+      "latency_max_cycles": 155045,
       "sram_peak_bytes": 1547,
       "sram_act_peak_bytes": 1024,
       "sram_fast_peak_bytes": 1024,
@@ -109003,14 +109003,14 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 0.927,
-      "latency_median_ms": 0.927,
-      "latency_min_ms": 0.926,
-      "latency_max_ms": 0.927,
+      "latency_mean_ms": 0.925,
+      "latency_median_ms": 0.925,
+      "latency_min_ms": 0.925,
+      "latency_max_ms": 0.926,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 444770,
-      "latency_min_cycles": 444505,
-      "latency_max_cycles": 445067,
+      "latency_median_cycles": 444184,
+      "latency_min_cycles": 443909,
+      "latency_max_cycles": 444415,
       "sram_peak_bytes": 1163,
       "sram_act_peak_bytes": 1024,
       "sram_fast_peak_bytes": 1024,
@@ -109155,9 +109155,9 @@
       "latency_mean_ms": 0.347,
       "latency_median_ms": 0.347,
       "latency_min_ms": 0.346,
-      "latency_max_ms": 0.348,
+      "latency_max_ms": 0.349,
       "latency_stdev_ms": 0.0,
-      "latency_median_cycles": 166580,
+      "latency_median_cycles": 166615,
       "sram_peak_bytes": 2980,
       "arena_kb": 2,
       "plan_flash_kb": 10,
@@ -109285,32 +109285,32 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 300.638,
-      "latency_median_ms": 300.639,
-      "latency_min_ms": 300.611,
-      "latency_max_ms": 300.66,
-      "latency_stdev_ms": 0.012,
-      "latency_median_cycles": 144306905,
-      "latency_min_cycles": 144293038,
-      "latency_max_cycles": 144316620,
-      "sram_peak_bytes": 285423,
-      "sram_act_peak_bytes": 283632,
-      "sram_fast_peak_bytes": 32752,
-      "sram_slow_peak_bytes": 250880,
+      "latency_mean_ms": 297.706,
+      "latency_median_ms": 297.706,
+      "latency_min_ms": 297.686,
+      "latency_max_ms": 297.726,
+      "latency_stdev_ms": 0.008,
+      "latency_median_cycles": 142898874,
+      "latency_min_cycles": 142889126,
+      "latency_max_cycles": 142908511,
+      "sram_peak_bytes": 224607,
+      "sram_act_peak_bytes": 222656,
+      "sram_fast_peak_bytes": 47040,
+      "sram_slow_peak_bytes": 175616,
       "sram_scratch_bytes": 112,
-      "sram_meta_bytes": 1679,
-      "sram_executor_workspace_bytes": 1391,
+      "sram_meta_bytes": 1839,
+      "sram_executor_workspace_bytes": 1551,
       "plan_act_peak_bytes": 752640,
-      "plan_scheduled_peak_bytes": 32768,
-      "sram_budget_kb": 32,
-      "sram_provisioned_kb": 32,
-      "slow_peak_kb": 245,
-      "plan_flash_kb": 297,
+      "plan_scheduled_peak_bytes": 47072,
+      "sram_budget_kb": 48,
+      "sram_provisioned_kb": 46,
+      "slow_peak_kb": 171,
+      "plan_flash_kb": 296,
       "runs": 30,
-      "stages_normal": 6,
-      "stages_tiled": 6,
-      "stages_chain": 35,
-      "total_tiles": 143,
+      "stages_normal": 5,
+      "stages_tiled": 2,
+      "stages_chain": 24,
+      "total_tiles": 85,
       "output_values": {
         "i8": [
           -34,
@@ -109373,12 +109373,12 @@
       "board": "nucleo_h753zi",
       "cpu_mhz": 480,
       "status": "ok",
-      "latency_mean_ms": 324.494,
-      "latency_median_ms": 324.495,
-      "latency_min_ms": 324.462,
-      "latency_max_ms": 324.523,
+      "latency_mean_ms": 324.499,
+      "latency_median_ms": 324.498,
+      "latency_min_ms": 324.475,
+      "latency_max_ms": 324.527,
       "latency_stdev_ms": 0.012,
-      "latency_median_cycles": 155757564,
+      "latency_median_cycles": 155759126,
       "sram_peak_bytes": 381124,
       "arena_kb": 372,
       "plan_flash_kb": 425,
@@ -109434,14 +109434,14 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 35.644,
-      "latency_median_ms": 35.652,
-      "latency_min_ms": 35.564,
-      "latency_max_ms": 35.691,
-      "latency_stdev_ms": 0.031,
-      "latency_median_cycles": 5347800,
-      "latency_min_cycles": 5334600,
-      "latency_max_cycles": 5353650,
+      "latency_mean_ms": 35.716,
+      "latency_median_ms": 35.727,
+      "latency_min_ms": 35.584,
+      "latency_max_ms": 35.838,
+      "latency_stdev_ms": 0.058,
+      "latency_median_cycles": 5359050,
+      "latency_min_cycles": 5337600,
+      "latency_max_cycles": 5375700,
       "sram_peak_bytes": 971,
       "sram_act_peak_bytes": 768,
       "sram_fast_peak_bytes": 768,
@@ -109454,7 +109454,7 @@
       "sram_budget_kb": 2,
       "sram_provisioned_kb": 0,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 278,
+      "plan_flash_kb": 275,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -115254,14 +115254,14 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 28.978,
-      "latency_median_ms": 28.983,
-      "latency_min_ms": 28.913,
-      "latency_max_ms": 29.055,
-      "latency_stdev_ms": 0.033,
-      "latency_median_cycles": 4347450,
-      "latency_min_cycles": 4336950,
-      "latency_max_cycles": 4358250,
+      "latency_mean_ms": 28.852,
+      "latency_median_ms": 28.862,
+      "latency_min_ms": 28.732,
+      "latency_max_ms": 28.905,
+      "latency_stdev_ms": 0.042,
+      "latency_median_cycles": 4329300,
+      "latency_min_cycles": 4309800,
+      "latency_max_cycles": 4335750,
       "sram_peak_bytes": 971,
       "sram_act_peak_bytes": 768,
       "sram_fast_peak_bytes": 768,
@@ -115274,7 +115274,7 @@
       "sram_budget_kb": 2,
       "sram_provisioned_kb": 0,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 278,
+      "plan_flash_kb": 275,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -121074,14 +121074,14 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 64.785,
-      "latency_median_ms": 64.776,
-      "latency_min_ms": 64.67,
-      "latency_max_ms": 64.919,
-      "latency_stdev_ms": 0.055,
-      "latency_median_cycles": 9716400,
-      "latency_min_cycles": 9700500,
-      "latency_max_cycles": 9737850,
+      "latency_mean_ms": 63.634,
+      "latency_median_ms": 63.622,
+      "latency_min_ms": 63.518,
+      "latency_max_ms": 63.76,
+      "latency_stdev_ms": 0.063,
+      "latency_median_cycles": 9543300,
+      "latency_min_cycles": 9527700,
+      "latency_max_cycles": 9564000,
       "sram_peak_bytes": 16395,
       "sram_act_peak_bytes": 16000,
       "sram_fast_peak_bytes": 16000,
@@ -121094,7 +121094,7 @@
       "sram_budget_kb": 20,
       "sram_provisioned_kb": 15,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 30,
+      "plan_flash_kb": 28,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -121242,14 +121242,14 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 244.589,
-      "latency_median_ms": 244.592,
-      "latency_min_ms": 244.445,
-      "latency_max_ms": 244.673,
-      "latency_stdev_ms": 0.054,
-      "latency_median_cycles": 36688875,
-      "latency_min_cycles": 36666750,
-      "latency_max_cycles": 36700950,
+      "latency_mean_ms": 250.374,
+      "latency_median_ms": 250.393,
+      "latency_min_ms": 250.171,
+      "latency_max_ms": 250.511,
+      "latency_stdev_ms": 0.077,
+      "latency_median_cycles": 37558950,
+      "latency_min_cycles": 37525650,
+      "latency_max_cycles": 37576650,
       "sram_peak_bytes": 16235,
       "sram_act_peak_bytes": 16000,
       "sram_fast_peak_bytes": 16000,
@@ -121262,7 +121262,7 @@
       "sram_budget_kb": 20,
       "sram_provisioned_kb": 15,
       "slow_peak_kb": 0,
-      "plan_flash_kb": 30,
+      "plan_flash_kb": 28,
       "runs": 30,
       "stages_normal": 1,
       "stages_tiled": 0,
@@ -121410,31 +121410,31 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 1829.722,
-      "latency_median_ms": 1829.724,
-      "latency_min_ms": 1829.528,
-      "latency_max_ms": 1829.95,
-      "latency_stdev_ms": 0.12,
-      "latency_median_cycles": 274458675,
-      "latency_min_cycles": 274429200,
-      "latency_max_cycles": 274492500,
-      "sram_peak_bytes": 307023,
-      "sram_act_peak_bytes": 305088,
-      "sram_fast_peak_bytes": 129472,
+      "latency_mean_ms": 1833.961,
+      "latency_median_ms": 1833.966,
+      "latency_min_ms": 1833.609,
+      "latency_max_ms": 1834.282,
+      "latency_stdev_ms": 0.154,
+      "latency_median_cycles": 275094900,
+      "latency_min_cycles": 275041350,
+      "latency_max_cycles": 275142300,
+      "sram_peak_bytes": 302979,
+      "sram_act_peak_bytes": 301056,
+      "sram_fast_peak_bytes": 125440,
       "sram_slow_peak_bytes": 175616,
       "sram_scratch_bytes": 112,
-      "sram_meta_bytes": 1823,
-      "sram_executor_workspace_bytes": 1559,
+      "sram_meta_bytes": 1811,
+      "sram_executor_workspace_bytes": 1547,
       "plan_act_peak_bytes": 752640,
-      "plan_scheduled_peak_bytes": 129472,
+      "plan_scheduled_peak_bytes": 125440,
       "sram_budget_kb": 128,
-      "sram_provisioned_kb": 126,
+      "sram_provisioned_kb": 122,
       "slow_peak_kb": 171,
       "plan_flash_kb": 476,
       "runs": 30,
       "stages_normal": 2,
-      "stages_tiled": 2,
-      "stages_chain": 13,
+      "stages_tiled": 0,
+      "stages_chain": 19,
       "total_tiles": 24,
       "output_values": {
         "i8": [
@@ -121571,11 +121571,11 @@
       "cpu_mhz": 150,
       "status": "ok",
       "latency_mean_ms": 1895.872,
-      "latency_median_ms": 1895.865,
-      "latency_min_ms": 1895.667,
-      "latency_max_ms": 1896.121,
-      "latency_stdev_ms": 0.111,
-      "latency_median_cycles": 284379675,
+      "latency_median_ms": 1895.871,
+      "latency_min_ms": 1895.735,
+      "latency_max_ms": 1896.013,
+      "latency_stdev_ms": 0.082,
+      "latency_median_cycles": 284380725,
       "sram_peak_bytes": 423684,
       "arena_kb": 413,
       "plan_flash_kb": 626,
@@ -121703,32 +121703,32 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 2142.382,
-      "latency_median_ms": 2142.378,
-      "latency_min_ms": 2142.101,
-      "latency_max_ms": 2142.733,
-      "latency_stdev_ms": 0.175,
-      "latency_median_cycles": 321356700,
-      "latency_min_cycles": 321315150,
-      "latency_max_cycles": 321409950,
-      "sram_peak_bytes": 224671,
+      "latency_mean_ms": 2125.207,
+      "latency_median_ms": 2125.231,
+      "latency_min_ms": 2124.901,
+      "latency_max_ms": 2125.533,
+      "latency_stdev_ms": 0.144,
+      "latency_median_cycles": 318784650,
+      "latency_min_cycles": 318735150,
+      "latency_max_cycles": 318829950,
+      "sram_peak_bytes": 224659,
       "sram_act_peak_bytes": 222656,
       "sram_fast_peak_bytes": 47040,
       "sram_slow_peak_bytes": 175616,
       "sram_scratch_bytes": 112,
-      "sram_meta_bytes": 1903,
-      "sram_executor_workspace_bytes": 1619,
+      "sram_meta_bytes": 1891,
+      "sram_executor_workspace_bytes": 1607,
       "plan_act_peak_bytes": 752640,
-      "plan_scheduled_peak_bytes": 47040,
+      "plan_scheduled_peak_bytes": 47072,
       "sram_budget_kb": 48,
       "sram_provisioned_kb": 46,
       "slow_peak_kb": 171,
       "plan_flash_kb": 1719,
       "runs": 30,
       "stages_normal": 6,
-      "stages_tiled": 5,
-      "stages_chain": 30,
-      "total_tiles": 107,
+      "stages_tiled": 2,
+      "stages_chain": 42,
+      "total_tiles": 105,
       "output_values": {
         "i8": [
           0,
@@ -157773,15 +157773,15 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 2057.448,
-      "latency_median_ms": 2057.45,
-      "latency_min_ms": 2057.274,
-      "latency_max_ms": 2057.578,
-      "latency_stdev_ms": 0.084,
-      "latency_median_cycles": 308617500,
+      "latency_mean_ms": 2057.482,
+      "latency_median_ms": 2057.48,
+      "latency_min_ms": 2057.362,
+      "latency_max_ms": 2057.643,
+      "latency_stdev_ms": 0.079,
+      "latency_median_cycles": 308622000,
       "sram_peak_bytes": 423856,
       "arena_kb": 413,
-      "plan_flash_kb": 1874,
+      "plan_flash_kb": 1875,
       "runs": 30,
       "output_values": {
         "i8": [
@@ -193816,14 +193816,14 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 2.831,
-      "latency_median_ms": 2.836,
-      "latency_min_ms": 2.728,
-      "latency_max_ms": 2.943,
-      "latency_stdev_ms": 0.06,
-      "latency_median_cycles": 425325,
-      "latency_min_cycles": 409200,
-      "latency_max_cycles": 441450,
+      "latency_mean_ms": 2.798,
+      "latency_median_ms": 2.796,
+      "latency_min_ms": 2.688,
+      "latency_max_ms": 2.887,
+      "latency_stdev_ms": 0.051,
+      "latency_median_cycles": 419400,
+      "latency_min_cycles": 403200,
+      "latency_max_cycles": 433050,
       "sram_peak_bytes": 1547,
       "sram_act_peak_bytes": 1024,
       "sram_fast_peak_bytes": 1024,
@@ -193966,14 +193966,14 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 6.04,
-      "latency_median_ms": 6.037,
-      "latency_min_ms": 5.942,
-      "latency_max_ms": 6.104,
-      "latency_stdev_ms": 0.029,
-      "latency_median_cycles": 905625,
-      "latency_min_cycles": 891300,
-      "latency_max_cycles": 915600,
+      "latency_mean_ms": 6.121,
+      "latency_median_ms": 6.119,
+      "latency_min_ms": 6.096,
+      "latency_max_ms": 6.18,
+      "latency_stdev_ms": 0.018,
+      "latency_median_cycles": 917775,
+      "latency_min_cycles": 914400,
+      "latency_max_cycles": 927000,
       "sram_peak_bytes": 1163,
       "sram_act_peak_bytes": 1024,
       "sram_fast_peak_bytes": 1024,
@@ -194116,32 +194116,32 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 1526.759,
-      "latency_median_ms": 1526.751,
-      "latency_min_ms": 1526.52,
-      "latency_max_ms": 1526.999,
-      "latency_stdev_ms": 0.125,
-      "latency_median_cycles": 229012650,
-      "latency_min_cycles": 228978000,
-      "latency_max_cycles": 229049850,
-      "sram_peak_bytes": 285423,
-      "sram_act_peak_bytes": 283632,
-      "sram_fast_peak_bytes": 32752,
-      "sram_slow_peak_bytes": 250880,
+      "latency_mean_ms": 1509.921,
+      "latency_median_ms": 1509.921,
+      "latency_min_ms": 1509.582,
+      "latency_max_ms": 1510.295,
+      "latency_stdev_ms": 0.176,
+      "latency_median_cycles": 226488150,
+      "latency_min_cycles": 226437300,
+      "latency_max_cycles": 226544250,
+      "sram_peak_bytes": 224607,
+      "sram_act_peak_bytes": 222656,
+      "sram_fast_peak_bytes": 47040,
+      "sram_slow_peak_bytes": 175616,
       "sram_scratch_bytes": 112,
-      "sram_meta_bytes": 1679,
-      "sram_executor_workspace_bytes": 1391,
+      "sram_meta_bytes": 1839,
+      "sram_executor_workspace_bytes": 1551,
       "plan_act_peak_bytes": 752640,
-      "plan_scheduled_peak_bytes": 32768,
-      "sram_budget_kb": 32,
-      "sram_provisioned_kb": 32,
-      "slow_peak_kb": 245,
-      "plan_flash_kb": 297,
+      "plan_scheduled_peak_bytes": 47072,
+      "sram_budget_kb": 48,
+      "sram_provisioned_kb": 46,
+      "slow_peak_kb": 171,
+      "plan_flash_kb": 296,
       "runs": 30,
-      "stages_normal": 6,
-      "stages_tiled": 6,
-      "stages_chain": 35,
-      "total_tiles": 143,
+      "stages_normal": 5,
+      "stages_tiled": 2,
+      "stages_chain": 24,
+      "total_tiles": 85,
       "output_values": {
         "i8": [
           -34,
@@ -194204,12 +194204,12 @@
       "board": "pico2_rp2350",
       "cpu_mhz": 150,
       "status": "ok",
-      "latency_mean_ms": 1544.348,
-      "latency_median_ms": 1544.342,
-      "latency_min_ms": 1544.228,
-      "latency_max_ms": 1544.492,
-      "latency_stdev_ms": 0.071,
-      "latency_median_cycles": 231651300,
+      "latency_mean_ms": 1544.443,
+      "latency_median_ms": 1544.443,
+      "latency_min_ms": 1544.281,
+      "latency_max_ms": 1544.62,
+      "latency_stdev_ms": 0.074,
+      "latency_median_cycles": 231666525,
       "sram_peak_bytes": 381124,
       "arena_kb": 372,
       "plan_flash_kb": 425,
@@ -194279,7 +194279,7 @@
       "repositories": {
         "benchmark": {
           "dirty": false,
-          "revision": "5e88acdfd7c961a8ab29377c0d69ffacfe0dc285"
+          "revision": "e6baf47337ab0c84dee09f3a4a3a37b1d5953551"
         },
         "tflite_micro": {
           "dirty": false,
@@ -194287,21 +194287,21 @@
         },
         "tigris_compiler": {
           "dirty": false,
-          "revision": "df380fdc56e54cdac44416523e89e55f8eb945b8",
-          "tag": "v0.15.0"
+          "revision": "3ff32e479b41e137a23ab8f25e5619c6e9aba14b",
+          "tag": "v0.16.0"
         },
         "tigris_cortex_m": {
           "dirty": false,
-          "revision": "659e2cf81a67e7f3cf47a3572aa2f7bec53a1377",
-          "tag": "v0.5.0"
+          "revision": "b6c87689b60faee5e370a9e102a1afb51d463410",
+          "tag": "v0.6.0"
         },
         "tigris_runtime": {
           "dirty": false,
-          "revision": "65c4d6290a1959c7f956e0b492a8997dd20fda06",
-          "tag": "v0.15.0"
+          "revision": "2cc38a5a129d9f23e3eaa5ab26957db3153e8ff1",
+          "tag": "v0.16.0"
         }
       },
-      "siliconrig_sdk_version": "0.2.1.dev1+g75a6dc0f3",
+      "siliconrig_sdk_version": "0.2.5",
       "tools": {
         "arm_none_eabi_gcc": "arm-none-eabi-gcc (15:13.2.rel1-2) 13.2.1 20231009",
         "cmake": "cmake version 3.28.3",
@@ -194313,13 +194313,13 @@
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "0fc6360e2d5636ab298243bf6b01dac2b61715dbf7303b1a013bd3438af50311",
-            "size_bytes": 403500
+            "sha256": "b97f9b482bfee8e97dce8b427efa2f663eff14b428e842894c46d3fd32adbb6f",
+            "size_bytes": 404384
           },
           "model": {
             "name": "ad.tgrs",
-            "sha256": "d9d6bb17468bb853a5311ba139f6ee540fce61cf9d9c04e25e2278f6779acc9c",
-            "size_bytes": 285668
+            "sha256": "254688231638ff320bba03a0365916338e7029833b68c7e528ac0797c2ff09c9",
+            "size_bytes": 282084
           }
         },
         "board": {
@@ -194328,21 +194328,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ad_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ad_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:48:24.441274Z"
+        "captured_at_utc": "2026-12-24T16:49:23.211894Z"
       },
       "f446_ad_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "7c881889f4e9567e12e8060d14074912b725f70289b0dfd15549bae1f809a6c2",
-            "size_bytes": 391660
+            "sha256": "5bfb73aa9420d448f909db385d627a11c574a916c0a897364bca132fe7615def",
+            "size_bytes": 389932
           },
           "model": {
             "name": "ad.tgrs",
-            "sha256": "d9d6bb17468bb853a5311ba139f6ee540fce61cf9d9c04e25e2278f6779acc9c",
-            "size_bytes": 285668
+            "sha256": "254688231638ff320bba03a0365916338e7029833b68c7e528ac0797c2ff09c9",
+            "size_bytes": 282084
           }
         },
         "board": {
@@ -194351,9 +194351,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ad_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ad_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:48:48.957022Z"
+        "captured_at_utc": "2026-12-24T16:49:47.814023Z"
       },
       "f446_ad_tflm.log": {
         "artifacts": {
@@ -194382,21 +194382,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ad_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ad -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ad_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ad -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
         },
-        "captured_at_utc": "2026-12-01T05:49:16.615721Z"
+        "captured_at_utc": "2026-12-24T16:50:15.614067Z"
       },
       "f446_ds_cnn_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "a2f08465d96ab9973547a6715ade25bc4966192480a04cb485254edd555d793a",
-            "size_bytes": 168812
+            "sha256": "e8b1a7bf1ffaf19914573c7c9ddd9b6c58903757f9d0642fc3d2cb8095569ffa",
+            "size_bytes": 171232
           },
           "model": {
             "name": "ds_cnn.tgrs",
-            "sha256": "ab6adc94d57d80b57bd33815e21fdc8053ea5d59fdc6d33d2fddbe75680ab4a5",
-            "size_bytes": 30740
+            "sha256": "65201a5bb369a442b41cdcbb9329800e5ce9db6de737b06973077014cf9e0606",
+            "size_bytes": 28692
           }
         },
         "board": {
@@ -194405,21 +194405,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ds_cnn_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ds_cnn_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:47:19.251427Z"
+        "captured_at_utc": "2026-12-24T16:48:18.012444Z"
       },
       "f446_ds_cnn_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "33e86d2a7c8a0163099cc3eb7468b03b4c7302cfa9646785cd5d523385ed907d",
-            "size_bytes": 142284
+            "sha256": "939e9c6cbaed15f0244ef08790283e7e262e4a185dc6861356f3025d63cfe7a4",
+            "size_bytes": 142092
           },
           "model": {
             "name": "ds_cnn.tgrs",
-            "sha256": "ab6adc94d57d80b57bd33815e21fdc8053ea5d59fdc6d33d2fddbe75680ab4a5",
-            "size_bytes": 30740
+            "sha256": "65201a5bb369a442b41cdcbb9329800e5ce9db6de737b06973077014cf9e0606",
+            "size_bytes": 28692
           }
         },
         "board": {
@@ -194428,9 +194428,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ds_cnn_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ds_cnn_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:47:41.756576Z"
+        "captured_at_utc": "2026-12-24T16:48:40.462206Z"
       },
       "f446_ds_cnn_tflm.log": {
         "artifacts": {
@@ -194459,21 +194459,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ds_cnn_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ds_cnn -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ds_cnn_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ds_cnn -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
         },
-        "captured_at_utc": "2026-12-01T05:47:57.941068Z"
+        "captured_at_utc": "2026-12-24T16:48:56.713039Z"
       },
       "f446_ts_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "2f6b31c97b196a74753759a3eb231520f56312c241251ef70965e3c50421bb55",
-            "size_bytes": 137916
+            "sha256": "fd555eccc293d412e4ead520fe1acce0ab39d6af10e0a4fbb93301f9720dae81",
+            "size_bytes": 142256
           },
           "model": {
             "name": "ts.tgrs",
-            "sha256": "24646330571b47a8c3a68bf4b635d31b197527d64405a283a83ac84d77b244e2",
-            "size_bytes": 7380
+            "sha256": "a8538148f69fb6d119851fbdbbfeacbae48d4144b0f3c4cff45d5ff1eee55140",
+            "size_bytes": 7252
           }
         },
         "board": {
@@ -194482,21 +194482,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ts_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ts_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:49:28.016818Z"
+        "captured_at_utc": "2026-12-24T16:50:27.296125Z"
       },
       "f446_ts_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "11c35f2b2088c94c98b1afbf1787ff398c0964635b35040b43604bcc17523629",
-            "size_bytes": 117452
+            "sha256": "ffbfc651e108e701657a3440816e1fd163df42fdc9972d0b923ac8aaaa15cbc8",
+            "size_bytes": 119196
           },
           "model": {
             "name": "ts.tgrs",
-            "sha256": "24646330571b47a8c3a68bf4b635d31b197527d64405a283a83ac84d77b244e2",
-            "size_bytes": 7380
+            "sha256": "a8538148f69fb6d119851fbdbbfeacbae48d4144b0f3c4cff45d5ff1eee55140",
+            "size_bytes": 7252
           }
         },
         "board": {
@@ -194505,9 +194505,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ts_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ts_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:49:36.973091Z"
+        "captured_at_utc": "2026-12-24T16:50:36.288474Z"
       },
       "f446_ts_tflm.log": {
         "artifacts": {
@@ -194536,21 +194536,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ts_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ts -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/f446_ts_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_f446re -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ts -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
         },
-        "captured_at_utc": "2026-12-01T05:49:49.264091Z"
+        "captured_at_utc": "2026-12-24T16:50:48.613316Z"
       },
       "h753_ad_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "2cfc7d3c3cb0dabc17e2562d3bb5735bb887b94fa3ad78eda2b9ea50cc0d8e8d",
-            "size_bytes": 399548
+            "sha256": "ee7a8acdd3c410492c64ff079ed502bfdd4e04f6cbe604a5aa6432b14aab02df",
+            "size_bytes": 400368
           },
           "model": {
             "name": "ad.tgrs",
-            "sha256": "d9d6bb17468bb853a5311ba139f6ee540fce61cf9d9c04e25e2278f6779acc9c",
-            "size_bytes": 285668
+            "sha256": "254688231638ff320bba03a0365916338e7029833b68c7e528ac0797c2ff09c9",
+            "size_bytes": 282084
           }
         },
         "board": {
@@ -194559,21 +194559,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ad_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ad_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:34:13.912368Z"
+        "captured_at_utc": "2026-12-24T16:35:10.422777Z"
       },
       "h753_ad_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "6b20d726652204e06d7ef2d80396f80bc678fb43f04aab92f216a83c29d6ecff",
-            "size_bytes": 387308
+            "sha256": "c0020b58b1c8e144a912c40f3b075aa7cd20815d079bee7cf9b384b2794f1bd8",
+            "size_bytes": 385676
           },
           "model": {
             "name": "ad.tgrs",
-            "sha256": "d9d6bb17468bb853a5311ba139f6ee540fce61cf9d9c04e25e2278f6779acc9c",
-            "size_bytes": 285668
+            "sha256": "254688231638ff320bba03a0365916338e7029833b68c7e528ac0797c2ff09c9",
+            "size_bytes": 282084
           }
         },
         "board": {
@@ -194582,9 +194582,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ad_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ad_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ad -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:34:38.053569Z"
+        "captured_at_utc": "2026-12-24T16:35:34.400803Z"
       },
       "h753_ad_tflm.log": {
         "artifacts": {
@@ -194613,21 +194613,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ad_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ad -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ad_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ad -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
         },
-        "captured_at_utc": "2026-12-01T05:35:05.180744Z"
+        "captured_at_utc": "2026-12-24T16:36:01.553262Z"
       },
       "h753_ds_cnn_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "b21070edb1d9073ebd88abf539bb969705236dca639e178dc826f306cdfeefa1",
-            "size_bytes": 164220
+            "sha256": "67f06e7b984fbd6dc92f54c4c0f8b2cad9f2a0f3a613a715ac088fac36798c8a",
+            "size_bytes": 166576
           },
           "model": {
             "name": "ds_cnn.tgrs",
-            "sha256": "ab6adc94d57d80b57bd33815e21fdc8053ea5d59fdc6d33d2fddbe75680ab4a5",
-            "size_bytes": 30740
+            "sha256": "65201a5bb369a442b41cdcbb9329800e5ce9db6de737b06973077014cf9e0606",
+            "size_bytes": 28692
           }
         },
         "board": {
@@ -194636,21 +194636,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ds_cnn_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ds_cnn_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:33:23.452882Z"
+        "captured_at_utc": "2026-12-24T16:34:19.507302Z"
       },
       "h753_ds_cnn_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "fa945473966b5f7b49d20fcb9a0493752f4e92a9e9bc1adc766fb9027bab45ba",
-            "size_bytes": 137308
+            "sha256": "6c442fe5295d5e1d73ff2c46f2372bded5f8a9d80645355f872820a072c5678e",
+            "size_bytes": 137212
           },
           "model": {
             "name": "ds_cnn.tgrs",
-            "sha256": "ab6adc94d57d80b57bd33815e21fdc8053ea5d59fdc6d33d2fddbe75680ab4a5",
-            "size_bytes": 30740
+            "sha256": "65201a5bb369a442b41cdcbb9329800e5ce9db6de737b06973077014cf9e0606",
+            "size_bytes": 28692
           }
         },
         "board": {
@@ -194659,9 +194659,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ds_cnn_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ds_cnn_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ds_cnn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:33:35.326408Z"
+        "captured_at_utc": "2026-12-24T16:34:31.530539Z"
       },
       "h753_ds_cnn_tflm.log": {
         "artifacts": {
@@ -194690,21 +194690,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ds_cnn_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ds_cnn -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ds_cnn_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ds_cnn -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
         },
-        "captured_at_utc": "2026-12-01T05:33:48.437795Z"
+        "captured_at_utc": "2026-12-24T16:34:44.881497Z"
       },
       "h753_mbv2_48k_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "6f9722f65cfe4c7102a53249222c7b6f9f8e2765cf70aca5593744dad819e458",
-            "size_bytes": 626160
+            "sha256": "e0ad75da252aff28ea1526dddd7fa77f2be1721f9c21a4d70cdd936c49aa5958",
+            "size_bytes": 628688
           },
           "model": {
             "name": "mbv2_48k.tgrs",
-            "sha256": "a3ab7c7acf10a926e5bf6d52b0a3b11e1db1320567f30701595fd41f447ee0d0",
-            "size_bytes": 489044
+            "sha256": "b33eb1e6b451c0b4583699f20dd87a904424b219c4e011b0cdd3f707615bc8b9",
+            "size_bytes": 489188
           }
         },
         "board": {
@@ -194713,21 +194713,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_48k_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=mbv2_48k -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/mbv2_48k.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_48k_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=mbv2_48k -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/mbv2_48k.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
         },
-        "captured_at_utc": "2026-12-01T05:38:58.600661Z"
+        "captured_at_utc": "2026-12-24T16:39:56.030210Z"
       },
       "h753_mbv2_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "401625e057290a7df13d32f88987edc70a1dcb7d6bc975837ff13f460c27be10",
-            "size_bytes": 625216
+            "sha256": "0b6d9e06a64dfa9ce3d7ccc1723cc23f28390040a8fa4ac18f26bdf576c0708e",
+            "size_bytes": 627632
           },
           "model": {
             "name": "mbv2.tgrs",
-            "sha256": "6323726cce64078d5e24ff07a8bc57a98411fc880cd66f902eb0589dcfb69cd0",
-            "size_bytes": 488116
+            "sha256": "e1fbe349a149ef2d1167912650fa00a0b7d7d1150605eaf5ca374ab65262bc70",
+            "size_bytes": 488148
           }
         },
         "board": {
@@ -194736,9 +194736,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=mbv2 -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/mbv2.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=mbv2 -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/mbv2.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
         },
-        "captured_at_utc": "2026-12-01T05:36:24.692241Z"
+        "captured_at_utc": "2026-12-24T16:37:21.912882Z"
       },
       "h753_mbv2_tflm.log": {
         "artifacts": {
@@ -194767,21 +194767,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2 -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2 -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:37:07.518490Z"
+        "captured_at_utc": "2026-12-24T16:38:04.573642Z"
       },
       "h753_mbv2_tflm_export.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_bench.bin",
-            "sha256": "427add668606e76ff79ec2786935f48511cccda911d407441335819152cfef9c",
-            "size_bytes": 791360
+            "sha256": "339cd0ffdeca7867f0b931c3845f9674b6d43a8f6e9f7b7734c3209701b68f2d",
+            "size_bytes": 791424
           },
           "model": {
             "name": "mbv2_export_tflite_i8.h",
-            "sha256": "9c0b3e355c06f3833d429e2ff7089d8c9f68b5e1094b102711a1d5899dd30ec6",
-            "size_bytes": 3957497
+            "sha256": "733f4c747536a585b724a11a4afe2ba124d5b89c11837bee35388fb95ed2dc56",
+            "size_bytes": 3957891
           },
           "tflm_library": {
             "compilers": [
@@ -194798,21 +194798,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_tflm_export -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_mbv2_tflm_export -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:38:08.103158Z"
+        "captured_at_utc": "2026-12-24T16:39:05.455597Z"
       },
       "h753_st_mbv2_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "d70fa2885cfe3293957b48ddc4d20a57a5423a39820e172d297a139006f5bb4c",
-            "size_bytes": 1900924
+            "sha256": "13a8dd0987f42085db2f21e5e6b1be3808ec2496155874809e7389e27c59f63c",
+            "size_bytes": 1903436
           },
           "model": {
             "name": "st_mbv2.tgrs",
-            "sha256": "76dda0e9d6925099798d55703543410c5ed6cac0b011c8df4151d538b13055d4",
-            "size_bytes": 1760452
+            "sha256": "7260f6da0c4d5b826dba13b53b9d754ddec3c3afc34959303d0be7a3db84e23e",
+            "size_bytes": 1760580
           }
         },
         "board": {
@@ -194821,9 +194821,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_st_mbv2_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=st_mbv2 -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/st_mbv2.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_st_mbv2_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=st_mbv2 -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/st_mbv2.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
         },
-        "captured_at_utc": "2026-12-01T05:41:02.836211Z"
+        "captured_at_utc": "2026-12-24T16:42:00.969179Z"
       },
       "h753_st_mbv2_tflm.log": {
         "artifacts": {
@@ -194852,21 +194852,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_st_mbv2_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2 -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_st_mbv2_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2 -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:42:52.982705Z"
+        "captured_at_utc": "2026-12-24T16:43:51.367743Z"
       },
       "h753_st_mbv2_tflm_export.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_bench.bin",
-            "sha256": "0f191140e5e9c61a39aa53eb6c8d731f9ed8ad080ffe8df227d932a9705f1786",
-            "size_bytes": 2069584
+            "sha256": "34c48c95697948aada481fb8664ff3020a855bb3d9e1dfe7dc48769447daf9ba",
+            "size_bytes": 2069648
           },
           "model": {
             "name": "st_mbv2_export_tflite_i8.h",
-            "sha256": "988b649778dfe74860b85a9f8ebb7914451c4dee3a87b172fcbf0319018832e0",
-            "size_bytes": 11839789
+            "sha256": "34ed008b60a0040b9372999bc3b985666f902ab3183ecb3aa5ecf6bbe1bbf172",
+            "size_bytes": 11840183
           },
           "tflm_library": {
             "compilers": [
@@ -194883,21 +194883,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_st_mbv2_tflm_export -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_st_mbv2_tflm_export -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:45:06.937696Z"
+        "captured_at_utc": "2026-12-24T16:46:05.208847Z"
       },
       "h753_ts_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "52e1f85447813971fb2f42d0d4a4955a9c1d5bfb5469b65777a3280cc5fd768b",
-            "size_bytes": 133468
+            "sha256": "b2d74bdb4ef5d4d541f05e848b2edd82e1413a5296dbc9a6ede88694d78a59d4",
+            "size_bytes": 137760
           },
           "model": {
             "name": "ts.tgrs",
-            "sha256": "24646330571b47a8c3a68bf4b635d31b197527d64405a283a83ac84d77b244e2",
-            "size_bytes": 7380
+            "sha256": "a8538148f69fb6d119851fbdbbfeacbae48d4144b0f3c4cff45d5ff1eee55140",
+            "size_bytes": 7252
           }
         },
         "board": {
@@ -194906,21 +194906,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ts_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ts_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:35:15.079363Z"
+        "captured_at_utc": "2026-12-24T16:36:11.728851Z"
       },
       "h753_ts_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "34f3d78ba31ee0d82223981b11ffcd2d280ffcba8a3cc0fb1953e6ed6da30398",
-            "size_bytes": 112572
+            "sha256": "4e805e02bcf2563cf429ff9a19d3f6eb4776e4ba511b690e3b0413e800c3520a",
+            "size_bytes": 114396
           },
           "model": {
             "name": "ts.tgrs",
-            "sha256": "24646330571b47a8c3a68bf4b635d31b197527d64405a283a83ac84d77b244e2",
-            "size_bytes": 7380
+            "sha256": "a8538148f69fb6d119851fbdbbfeacbae48d4144b0f3c4cff45d5ff1eee55140",
+            "size_bytes": 7252
           }
         },
         "board": {
@@ -194929,9 +194929,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ts_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ts_s8_ref -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=s8_ref -DBENCH_MODEL=ts -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:35:23.220839Z"
+        "captured_at_utc": "2026-12-24T16:36:19.962686Z"
       },
       "h753_ts_tflm.log": {
         "artifacts": {
@@ -194960,21 +194960,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ts_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ts -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_ts_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=ts -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=32768"
         },
-        "captured_at_utc": "2026-12-01T05:35:34.280351Z"
+        "captured_at_utc": "2026-12-24T16:36:31.079818Z"
       },
       "h753_wv_mbv2_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_bench.bin",
-            "sha256": "775f00480685e9249baad092a3f917735b646dfdbb3743b77568f535e4a897a7",
-            "size_bytes": 444764
+            "sha256": "56233f18ce6174e1d947a0380577af229ef4767501dcb8a88a9f1a427ff0413c",
+            "size_bytes": 446444
           },
           "model": {
             "name": "wv_mbv2.tgrs",
-            "sha256": "5fd3b5e3adf003e89e2654aa5acb9ef8df49f375d629a0a947cac22b34eb23b7",
-            "size_bytes": 304292
+            "sha256": "1a958e5abcb49e4122cfd3cdf04e521d51c39947b1864dd16e6e28c22836924b",
+            "size_bytes": 303588
           }
         },
         "board": {
@@ -194983,9 +194983,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_wv_mbv2_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=wv_mbv2 -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/wv_mbv2.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_wv_mbv2_cmsis_nn -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_KERNEL=cmsis_nn -DBENCH_MODEL=wv_mbv2 -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/wv_mbv2.tgrs -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
         },
-        "captured_at_utc": "2026-12-01T05:45:45.159537Z"
+        "captured_at_utc": "2026-12-24T16:46:43.515979Z"
       },
       "h753_wv_mbv2_tflm.log": {
         "artifacts": {
@@ -195014,21 +195014,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_wv_mbv2_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2 -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_wv_mbv2_tflm -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2 -DTFLM_MODEL_DIR=./models/output -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:46:17.566449Z"
+        "captured_at_utc": "2026-12-24T16:47:15.866904Z"
       },
       "h753_wv_mbv2_tflm_export.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_bench.bin",
-            "sha256": "e994da6a48f7a869d4bd7e102c426e52240172cb5cba7b515c722c05b0adc3f4",
-            "size_bytes": 584896
+            "sha256": "3d9414bb7c9b6f23fb80bca8c7dd8376711866d2ad21123baba158f3af6259c1",
+            "size_bytes": 584960
           },
           "model": {
             "name": "wv_mbv2_export_tflite_i8.h",
-            "sha256": "2bddbbfb6ce6e86a66f25a3b499ff301eb4fc7dd109cc9e21f3ae439d92fc73f",
-            "size_bytes": 2684212
+            "sha256": "0c71f8512a3003ace615919c5ceaf545d364dafde4d3e156ca0ce613bbe64ecc",
+            "size_bytes": 2684606
           },
           "tflm_library": {
             "compilers": [
@@ -195045,21 +195045,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_wv_mbv2_tflm_export -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.15.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil -B ./cortex-m/deployability-hil/build/h753_wv_mbv2_tflm_export -DCMAKE_TOOLCHAIN_FILE=./build/core/tigris_runtime-v0.16.0/cmake/arm-none-eabi.cmake -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_BOARD=nucleo_h753zi -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:47:03.932424Z"
+        "captured_at_utc": "2026-12-24T16:48:02.466131Z"
       },
       "rp2350_ad_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "25757dda66ef60ffdc2ec6d5e2611e76285ad991a2e420e963ffb1d76ea59d36",
-            "size_bytes": 817664
+            "sha256": "02863e0fdebfd3315f1241e555ff670969c04d16c0e8ba83b7d8c936471b0997",
+            "size_bytes": 819712
           },
           "model": {
             "name": "ad.tgrs",
-            "sha256": "d9d6bb17468bb853a5311ba139f6ee540fce61cf9d9c04e25e2278f6779acc9c",
-            "size_bytes": 285668
+            "sha256": "254688231638ff320bba03a0365916338e7029833b68c7e528ac0797c2ff09c9",
+            "size_bytes": 282084
           }
         },
         "board": {
@@ -195068,21 +195068,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ad_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DBENCH_MODEL=ad -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ad_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DBENCH_MODEL=ad -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:50:32.212406Z"
+        "captured_at_utc": "2026-12-24T16:51:31.416130Z"
       },
       "rp2350_ad_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "f8a73e528aa60891a10aebb08e49f17a2d0c8a62c3697708d819b57c6c86e200",
-            "size_bytes": 793088
+            "sha256": "0e9730368afe82e64cec851c1c650e88b6c5d81815f6142839b62940e4f85cf1",
+            "size_bytes": 789504
           },
           "model": {
             "name": "ad.tgrs",
-            "sha256": "d9d6bb17468bb853a5311ba139f6ee540fce61cf9d9c04e25e2278f6779acc9c",
-            "size_bytes": 285668
+            "sha256": "254688231638ff320bba03a0365916338e7029833b68c7e528ac0797c2ff09c9",
+            "size_bytes": 282084
           }
         },
         "board": {
@@ -195091,21 +195091,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ad_s8_ref -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=s8_ref -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DBENCH_MODEL=ad -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ad_s8_ref -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=s8_ref -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ad.tgrs -DBENCH_MODEL=ad -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:50:45.679663Z"
+        "captured_at_utc": "2026-12-24T16:51:44.517489Z"
       },
       "rp2350_ds_cnn_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "9cd66c7ae388dabfe6bd1f5650bd263f983c15c60c764e6dbb5fa60e9a01155a",
-            "size_bytes": 348160
+            "sha256": "936bf59bf7666d5e03724f279832a48c01eff69b72ef6a7901a5b46ce56731c7",
+            "size_bytes": 352768
           },
           "model": {
             "name": "ds_cnn.tgrs",
-            "sha256": "ab6adc94d57d80b57bd33815e21fdc8053ea5d59fdc6d33d2fddbe75680ab4a5",
-            "size_bytes": 30740
+            "sha256": "65201a5bb369a442b41cdcbb9329800e5ce9db6de737b06973077014cf9e0606",
+            "size_bytes": 28692
           }
         },
         "board": {
@@ -195114,21 +195114,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ds_cnn_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DBENCH_MODEL=ds_cnn -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ds_cnn_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DBENCH_MODEL=ds_cnn -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:50:00.412217Z"
+        "captured_at_utc": "2026-12-24T16:50:59.612671Z"
       },
       "rp2350_ds_cnn_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "3963c71bae4f798c43d7f00045c19463f5e2d70b584215b208907c4fc5a54e49",
+            "sha256": "edb98a23fb4a4a977beee2be5ac42cdf9615f310f5172a3fa6f358091474d33a",
             "size_bytes": 293888
           },
           "model": {
             "name": "ds_cnn.tgrs",
-            "sha256": "ab6adc94d57d80b57bd33815e21fdc8053ea5d59fdc6d33d2fddbe75680ab4a5",
-            "size_bytes": 30740
+            "sha256": "65201a5bb369a442b41cdcbb9329800e5ce9db6de737b06973077014cf9e0606",
+            "size_bytes": 28692
           }
         },
         "board": {
@@ -195137,21 +195137,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ds_cnn_s8_ref -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=s8_ref -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DBENCH_MODEL=ds_cnn -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ds_cnn_s8_ref -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=s8_ref -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ds_cnn.tgrs -DBENCH_MODEL=ds_cnn -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:50:18.308723Z"
+        "captured_at_utc": "2026-12-24T16:51:17.614203Z"
       },
       "rp2350_mbv2_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "b379f6ae75646ff2452560429cda3d76215d726929d1a5b0dc696608da9beed0",
-            "size_bytes": 1270272
+            "sha256": "63681411a1fe60b436578276cddec6ebf718503a6b22761d9089d3b0c930d103",
+            "size_bytes": 1275392
           },
           "model": {
             "name": "mbv2.tgrs",
-            "sha256": "6323726cce64078d5e24ff07a8bc57a98411fc880cd66f902eb0589dcfb69cd0",
-            "size_bytes": 488116
+            "sha256": "e1fbe349a149ef2d1167912650fa00a0b7d7d1150605eaf5ca374ab65262bc70",
+            "size_bytes": 488148
           }
         },
         "board": {
@@ -195160,15 +195160,15 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_mbv2_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/mbv2.tgrs -DBENCH_MODEL=mbv2 -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_mbv2_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/mbv2.tgrs -DBENCH_MODEL=mbv2 -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
         },
-        "captured_at_utc": "2026-12-01T05:52:32.463319Z"
+        "captured_at_utc": "2026-12-24T16:53:30.963275Z"
       },
       "rp2350_mbv2_tflm.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_pico_bench.uf2",
-            "sha256": "21a895c55ba5f5677ecbb05d83314b3e3fc9e7c03295e263ba256a5c8468f8b1",
+            "sha256": "9e512afa1817eea76a73ae9ecb61cbb8f3beb071c30d0b742419f231a440473c",
             "size_bytes": 1567744
           },
           "model": {
@@ -195181,7 +195181,7 @@
               "GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
             ],
             "name": "libtensorflow-microlite.a",
-            "sha256": "442f104afa355be826ea8c5c547130cacfb04cc51b3e4c253bd49dab73d40b7c",
+            "sha256": "18b78ca2f80817d641c86ef8abb7e134afc22a2fc699d262df8e4259d6bef270",
             "size_bytes": 1656154
           }
         },
@@ -195191,28 +195191,28 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_mbv2_tflm -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2 -DTFLM_MODEL_DIR=./models/output -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_mbv2_tflm -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2 -DTFLM_MODEL_DIR=./models/output -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:52:51.155468Z"
+        "captured_at_utc": "2026-12-24T16:53:49.363981Z"
       },
       "rp2350_mbv2_tflm_export.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_pico_bench.uf2",
-            "sha256": "3e00e3ccbf845c9859472bac26b6657142b8e5f0b00be4034640fc33b30edf29",
+            "sha256": "9892332159151db6268fe2919e902520342493a11b30606fe8e53417da141939",
             "size_bytes": 1595904
           },
           "model": {
             "name": "mbv2_export_tflite_i8.h",
-            "sha256": "9c0b3e355c06f3833d429e2ff7089d8c9f68b5e1094b102711a1d5899dd30ec6",
-            "size_bytes": 3957497
+            "sha256": "733f4c747536a585b724a11a4afe2ba124d5b89c11837bee35388fb95ed2dc56",
+            "size_bytes": 3957891
           },
           "tflm_library": {
             "compilers": [
               "GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
             ],
             "name": "libtensorflow-microlite.a",
-            "sha256": "442f104afa355be826ea8c5c547130cacfb04cc51b3e4c253bd49dab73d40b7c",
+            "sha256": "18b78ca2f80817d641c86ef8abb7e134afc22a2fc699d262df8e4259d6bef270",
             "size_bytes": 1656154
           }
         },
@@ -195222,21 +195222,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_mbv2_tflm_export -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_mbv2_tflm_export -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:54:27.964507Z"
+        "captured_at_utc": "2026-12-24T16:55:25.965242Z"
       },
       "rp2350_st_mbv2_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "6003d2a1d08373dbd1f27ebcc4a21f990a9c85c093a25dadcd435758075000b0",
-            "size_bytes": 3821056
+            "sha256": "40b8f126a39d090bca620407c0af9fa9d300a3f8711b682242f7954737fb3643",
+            "size_bytes": 3826176
           },
           "model": {
             "name": "st_mbv2.tgrs",
-            "sha256": "76dda0e9d6925099798d55703543410c5ed6cac0b011c8df4151d538b13055d4",
-            "size_bytes": 1760452
+            "sha256": "7260f6da0c4d5b826dba13b53b9d754ddec3c3afc34959303d0be7a3db84e23e",
+            "size_bytes": 1760580
           }
         },
         "board": {
@@ -195245,15 +195245,15 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_st_mbv2_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/st_mbv2.tgrs -DBENCH_MODEL=st_mbv2 -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_st_mbv2_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/st_mbv2.tgrs -DBENCH_MODEL=st_mbv2 -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
         },
-        "captured_at_utc": "2026-12-01T05:56:34.761733Z"
+        "captured_at_utc": "2026-12-24T16:57:32.115843Z"
       },
       "rp2350_st_mbv2_tflm.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_pico_bench.uf2",
-            "sha256": "69bd84b2a0c89e377e8ed917b9de5ab4b4b1229ecd8c62be4a26de852b7c7d85",
+            "sha256": "6433458b9e8ea5ab3cb450866078667e8e3b9d0a3d2f57320f078bfbf8bc24ac",
             "size_bytes": 4124160
           },
           "model": {
@@ -195266,7 +195266,7 @@
               "GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
             ],
             "name": "libtensorflow-microlite.a",
-            "sha256": "442f104afa355be826ea8c5c547130cacfb04cc51b3e4c253bd49dab73d40b7c",
+            "sha256": "18b78ca2f80817d641c86ef8abb7e134afc22a2fc699d262df8e4259d6bef270",
             "size_bytes": 1656154
           }
         },
@@ -195276,28 +195276,28 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_st_mbv2_tflm -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2 -DTFLM_MODEL_DIR=./models/output -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_st_mbv2_tflm -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2 -DTFLM_MODEL_DIR=./models/output -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:57:15.021723Z"
+        "captured_at_utc": "2026-12-24T16:58:12.045573Z"
       },
       "rp2350_st_mbv2_tflm_export.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_pico_bench.uf2",
-            "sha256": "9afb60e241659fd87224c72cf34a9e593af16b19868b9fc9fe54116a205d3e02",
+            "sha256": "17e40899b536463d7d90ba5ccc7beb839f6ee79cbad7a9d94d16f8bcad29221e",
             "size_bytes": 4152320
           },
           "model": {
             "name": "st_mbv2_export_tflite_i8.h",
-            "sha256": "988b649778dfe74860b85a9f8ebb7914451c4dee3a87b172fcbf0319018832e0",
-            "size_bytes": 11839789
+            "sha256": "34ed008b60a0040b9372999bc3b985666f902ab3183ecb3aa5ecf6bbe1bbf172",
+            "size_bytes": 11840183
           },
           "tflm_library": {
             "compilers": [
               "GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
             ],
             "name": "libtensorflow-microlite.a",
-            "sha256": "442f104afa355be826ea8c5c547130cacfb04cc51b3e4c253bd49dab73d40b7c",
+            "sha256": "18b78ca2f80817d641c86ef8abb7e134afc22a2fc699d262df8e4259d6bef270",
             "size_bytes": 1656154
           }
         },
@@ -195307,21 +195307,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_st_mbv2_tflm_export -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_st_mbv2_tflm_export -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=st_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T05:59:21.023784Z"
+        "captured_at_utc": "2026-12-24T17:00:17.815771Z"
       },
       "rp2350_ts_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "fab104b23d358ef4bc0f5a6be114f6e46197bfae1ca85af80f8cf77234691beb",
-            "size_bytes": 286208
+            "sha256": "a834982ba8fb0b7e8844d18932accc9658b640a3cfcb3a31b3f00fe815cdfe60",
+            "size_bytes": 294912
           },
           "model": {
             "name": "ts.tgrs",
-            "sha256": "24646330571b47a8c3a68bf4b635d31b197527d64405a283a83ac84d77b244e2",
-            "size_bytes": 7380
+            "sha256": "a8538148f69fb6d119851fbdbbfeacbae48d4144b0f3c4cff45d5ff1eee55140",
+            "size_bytes": 7252
           }
         },
         "board": {
@@ -195330,21 +195330,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ts_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DBENCH_MODEL=ts -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ts_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DBENCH_MODEL=ts -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:50:53.537914Z"
+        "captured_at_utc": "2026-12-24T16:51:52.163354Z"
       },
       "rp2350_ts_s8_ref.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "fa8617050d8bbafe351e58797d2006d12f076762028af8ee0826d6f2c4c1e5b6",
-            "size_bytes": 244224
+            "sha256": "8aed3986cba04238ed93fc0a78ea591ec8966fc12b0f68da05955c72deeaa2f0",
+            "size_bytes": 247808
           },
           "model": {
             "name": "ts.tgrs",
-            "sha256": "24646330571b47a8c3a68bf4b635d31b197527d64405a283a83ac84d77b244e2",
-            "size_bytes": 7380
+            "sha256": "a8538148f69fb6d119851fbdbbfeacbae48d4144b0f3c4cff45d5ff1eee55140",
+            "size_bytes": 7252
           }
         },
         "board": {
@@ -195353,21 +195353,21 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ts_s8_ref -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=s8_ref -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DBENCH_MODEL=ts -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_ts_s8_ref -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=s8_ref -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/ts.tgrs -DBENCH_MODEL=ts -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=65536 -DTIGRIS_SLOW_ARENA_BYTES=8192"
         },
-        "captured_at_utc": "2026-12-01T05:51:01.165138Z"
+        "captured_at_utc": "2026-12-24T16:51:59.517918Z"
       },
       "rp2350_wv_mbv2_cmsis_nn.log": {
         "artifacts": {
           "firmware": {
             "name": "tigris_pico_bench.uf2",
-            "sha256": "bd49bfa36186cec554923ec5e2a0c579bc16762ea4207efb5ca1e5b64d509ef7",
-            "size_bytes": 908800
+            "sha256": "b0a20a2bb4f8054843cd776126730871ec812710448071c4040969ab2b5d053e",
+            "size_bytes": 912384
           },
           "model": {
             "name": "wv_mbv2.tgrs",
-            "sha256": "5fd3b5e3adf003e89e2654aa5acb9ef8df49f375d629a0a947cac22b34eb23b7",
-            "size_bytes": 304292
+            "sha256": "1a958e5abcb49e4122cfd3cdf04e521d51c39947b1864dd16e6e28c22836924b",
+            "size_bytes": 303588
           }
         },
         "board": {
@@ -195376,15 +195376,15 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_wv_mbv2_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/wv_mbv2.tgrs -DBENCH_MODEL=wv_mbv2 -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.15.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.15.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_wv_mbv2_cmsis_nn -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_KERNEL=cmsis_nn -DTIGRIS_PLAN=./cortex-m/deployability-hil/build/plans/wv_mbv2.tgrs -DBENCH_MODEL=wv_mbv2 -DTIGRIS_CODEGEN=./build/core/tigris-ml-0.16.0/bin/tigris -DTIGRIS_RUNTIME_ROOT=./build/core/tigris_runtime-v0.16.0 -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTIGRIS_FAST_ARENA_BYTES=163840 -DTIGRIS_SLOW_ARENA_BYTES=327680"
         },
-        "captured_at_utc": "2026-12-01T06:00:37.103280Z"
+        "captured_at_utc": "2026-12-24T17:01:33.112928Z"
       },
       "rp2350_wv_mbv2_tflm.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_pico_bench.uf2",
-            "sha256": "35fbd34c194f18d394e9952af8dc12d1d5f9dcce669edb0b2c78e3f2a384bf5d",
+            "sha256": "edb42e22904262bdb077535e048ca07e3dd1d16a242df62a550df67d2ed01d20",
             "size_bytes": 1153024
           },
           "model": {
@@ -195397,7 +195397,7 @@
               "GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
             ],
             "name": "libtensorflow-microlite.a",
-            "sha256": "442f104afa355be826ea8c5c547130cacfb04cc51b3e4c253bd49dab73d40b7c",
+            "sha256": "18b78ca2f80817d641c86ef8abb7e134afc22a2fc699d262df8e4259d6bef270",
             "size_bytes": 1656154
           }
         },
@@ -195407,28 +195407,28 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_wv_mbv2_tflm -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2 -DTFLM_MODEL_DIR=./models/output -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_wv_mbv2_tflm -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2 -DTFLM_MODEL_DIR=./models/output -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T06:00:52.312777Z"
+        "captured_at_utc": "2026-12-24T17:01:47.862339Z"
       },
       "rp2350_wv_mbv2_tflm_export.log": {
         "artifacts": {
           "firmware": {
             "name": "tflm_pico_bench.uf2",
-            "sha256": "a2e464839c7d1079e68328da40effae4efb7490f10cdd0ab0dbb1b20b526311e",
+            "sha256": "6a0f8843108e5d0e6609a651c49ba2463ca2bd1dc0d2a2deab91712e468a4543",
             "size_bytes": 1182720
           },
           "model": {
             "name": "wv_mbv2_export_tflite_i8.h",
-            "sha256": "2bddbbfb6ce6e86a66f25a3b499ff301eb4fc7dd109cc9e21f3ae439d92fc73f",
-            "size_bytes": 2684212
+            "sha256": "0c71f8512a3003ace615919c5ceaf545d364dafde4d3e156ca0ce613bbe64ecc",
+            "size_bytes": 2684606
           },
           "tflm_library": {
             "compilers": [
               "GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
             ],
             "name": "libtensorflow-microlite.a",
-            "sha256": "442f104afa355be826ea8c5c547130cacfb04cc51b3e4c253bd49dab73d40b7c",
+            "sha256": "18b78ca2f80817d641c86ef8abb7e134afc22a2fc699d262df8e4259d6bef270",
             "size_bytes": 1656154
           }
         },
@@ -195438,9 +195438,9 @@
           "specs": null
         },
         "build": {
-          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_wv_mbv2_tflm_export -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.5.0 -DTFLM_ARENA_BYTES=491520"
+          "configure_command": "cmake -S ./cortex-m/deployability-hil/boards/pico2_rp2350 -B ./cortex-m/deployability-hil/build/rp2350_wv_mbv2_tflm_export -Dpicotool_DIR=~/pico/picotool/install/lib/cmake/picotool -DBENCH_FRAMEWORK=tflm -DTFLM_MODEL=wv_mbv2_export -DTFLM_MODEL_DIR=./cortex-m/deployability-hil/build/plans -DTIGRIS_CORTEX_M_ROOT=./build/core/tigris_cortex_m-v0.6.0 -DTFLM_ARENA_BYTES=491520"
         },
-        "captured_at_utc": "2026-12-01T06:02:11.304474Z"
+        "captured_at_utc": "2026-12-24T17:03:06.566777Z"
       }
     }
   }

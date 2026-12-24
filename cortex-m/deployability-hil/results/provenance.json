@@ -5,7 +5,7 @@
     {
       "path": "cortex-m/deployability-hil/results/summary.json",
       "kind": "device_result_summary",
-      "sha256": "a375050534c5711f4ddb20477c939ad0724892791254f167ddccea6f73686873",
+      "sha256": "c2e6d19801d0e613f8d3ca449da222fb07858c6c96325e2dc376c0a9d27be315",
       "collector": {
         "path": "cortex-m/deployability-hil/scripts/results.py",
         "sha256": "850de551fd19fa06fae04b5ef71d4a0628ffded5f2dd2095d7834dc70533ed5b"
@@ -20,182 +20,182 @@
       "source_captures": [
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ad_cmsis_nn.log",
-          "sha256": "707d5fe30366c42686d50cb1c55ecab2894a105931a9932b53baba43c1863459"
+          "sha256": "919202e7e4c7bd09a1c97d6bcb9fc319b754cec8483c507ade944c7f3db0de50"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ad_s8_ref.log",
-          "sha256": "deada515ee3463931bf598847c8df74d3c2fb613e4b3319d4ad2d9237b837003"
+          "sha256": "ed3d054a2c2f4c4a5d43ee1bba2b53f184f09bd6df3cb67b7f3207689f0dcac3"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ad_tflm.log",
-          "sha256": "be1bc1fb75c1e7e6a7ed30895c739cbf427ecc673eda0cd9dee3be01d9f976c6"
+          "sha256": "ae27091abef0385520170a2e9737c1a18efb8c64c9eb71b683ed8fbee276613e"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ds_cnn_cmsis_nn.log",
-          "sha256": "6afa00f57d841d12342661b545f895e994c89c738eeaa9d4f304364b22546e95"
+          "sha256": "342474c449d735509697da00043205d9a30dee942dea3b180b4d378de9a83f1d"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ds_cnn_s8_ref.log",
-          "sha256": "3a17a05df370670b471b5ff679633e25df5efcae6b0e3b4b3778539a03283411"
+          "sha256": "bf85e60c996b4fa963281deafdbd54a0d3a2f8e95332e78571d5ae48d36a8918"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ds_cnn_tflm.log",
-          "sha256": "ebbdfb20dd8389d2ff0cf95724da3c6c83acb942429a98b328401ff1f42d7a4c"
+          "sha256": "c11dd588b8ce7e903b6a693fa52048ccf9b849ba29294d4d39bec443e67729a2"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ts_cmsis_nn.log",
-          "sha256": "28b6336847d3a949f703a29d29602bee96cfe167fb8a969d99dff808117bd3f9"
+          "sha256": "8de1f6420ab14e016137664431ed2917ba93c3560d5f6db8fa949898ebb59f22"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ts_s8_ref.log",
-          "sha256": "99942d9b09b9ac902e5e0d6df42811379d303df312e46f8e9b12908ee1dc9292"
+          "sha256": "e4f95895b32090ce0ad3e13bf53109dab0437a33e2df05bb002583b3d8b7a5a1"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/f446_ts_tflm.log",
-          "sha256": "94a451605d1408292904c1d64299cdb855211ffb3b7c4be7b8e4bab1f123319b"
+          "sha256": "8d6e08494c47dfb217a6b57f4dc1ab6f8345f85d174b7e980f25e8e31b43c4e6"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ad_cmsis_nn.log",
-          "sha256": "ee0a7c0c86f621adee3c37d3d044b8fb3a8b07782e0d5355da2d859d44662bc1"
+          "sha256": "931d28bb669e39480d27bbb0c34115c8bd8ee093861ffb13abb4b8fb7d819e04"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ad_s8_ref.log",
-          "sha256": "d9a0bbe6aa87ce467915817e8d50c79d42136244eb91b45c17ee3f785dc489f5"
+          "sha256": "8093a3a85d96e67a5387cc2e856f0a7945e6ed61f02e97b71b1dccd4d7e772d8"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ad_tflm.log",
-          "sha256": "a33f2322939d66f19b4a711b77327fb5622782c633f75cfde569be6690a4140b"
+          "sha256": "edfa57d28a84999154e81a5846b3443d44a18154441872a97bd562b98b161e9a"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ds_cnn_cmsis_nn.log",
-          "sha256": "c486aac2bc0eabc22689126a7fe06f6c67edb7eaca1d237451d096628c68b836"
+          "sha256": "91d71f7950cffe9ef65e6640c973a9d1934931b41f8fa36905699bfb1754047e"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ds_cnn_s8_ref.log",
-          "sha256": "701cb2eccb00c51311856f4f4660c241545cf775586e29ff1a6bf3c87ab579ba"
+          "sha256": "73a49ef0edd187dfd2e45ac1bdd846cfa84422d93c26f0be3e1a46db1e0f7521"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ds_cnn_tflm.log",
-          "sha256": "8c5b4ab4bae5d85b5eb02fc12cf69f5d19e82a63c96bf1979fcdaa95a5227a93"
+          "sha256": "ffc67443782d1c052a8b734e83eb70526010963b7a28a0485995964ec563cd8f"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_48k_cmsis_nn.log",
-          "sha256": "55c5d3cfa1238eb449c11da3787058c4cc9cd54cee3f5076006919b248c6f78f"
+          "sha256": "41d35f9c940982a62da9de1d6705d52b218aa43ee2411aa7a6bf550780f982ed"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_cmsis_nn.log",
-          "sha256": "51839c5ec0d7feb51750ed5089af75c70269ea68803a5a115a875bf7a98b05ea"
+          "sha256": "9bc1aca78f0bdcd9f191391d53d44fc58c2f7bf77d0443571a3b21ba2d38cdbb"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_tflm.log",
-          "sha256": "39544637ce12c2c02f50e91f21e32cd36b946cd652f479a530c090ac60c112ce"
+          "sha256": "ab80dedcb6491c1516aafad16158b8f4f2ab2340cb3e35b010ca86579198dc59"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_mbv2_tflm_export.log",
-          "sha256": "6cd45db0e6e80a3519e1e4a221527ae6998d835950624678f745f664de180eca"
+          "sha256": "a71f536bf793ad90cf67b81c34cee8d5a8dda212dae8a2a88c83140459b0600a"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_st_mbv2_cmsis_nn.log",
-          "sha256": "dee4989754a40a98b4f726e874dc36c90520052fd07c19e9fd282248c4630257"
+          "sha256": "ac21adc2aefbfb450e23ae6e35a03615dd78fb1ac778672ba827b72f1e297010"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_st_mbv2_tflm.log",
-          "sha256": "2aaf640a9e02280ffa0b5c5e50b3eb7d54bdf5b5907982adfc88b68563049dbc"
+          "sha256": "5ab886e95cbdadf7d8b650ba904f4d51c4d3e55c52290e130e180985404c8e2f"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_st_mbv2_tflm_export.log",
-          "sha256": "d3d4908b8f5c7010e27ee9be7879586a026cfd8c36f46a2ceb31cf6ba60e9452"
+          "sha256": "34835d77bfa5a679ae057c967ab756818f93fd4237f68e2146dcdfd86d80d9cd"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ts_cmsis_nn.log",
-          "sha256": "83d1b9c64ed7ccb48f21e0e24c1d1e3b50cc731a23aa2a7732578c48394a8a44"
+          "sha256": "3ac6c50ea35b024cb4822023a47276643506a92232df967e6a1aedc7f9997752"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ts_s8_ref.log",
-          "sha256": "3399d15c6fa1b1dc253f0c603e4c245472067b6a8c19e4d65bf34c5d6d0cbadf"
+          "sha256": "74f6620c2cc5d82e914249e17d7997a7ff19d062136d0b5e64a2537c73260652"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_ts_tflm.log",
-          "sha256": "7c3f879c216c4eb1657844e74d785a06d0964220eddd814ae75f781739881cb5"
+          "sha256": "e91b4359ab01d48157b91b83e20b19f5b5db922e56d4d9b2228054655219a394"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_wv_mbv2_cmsis_nn.log",
-          "sha256": "d74b3f3807a380e7d8c771324867ae24ed8744e6bdccd1cf38bdb30ec67ca608"
+          "sha256": "f1427842283cceb39c4e6c6e6182a2cd98e5c18c960729c5c9205dd87b9e9681"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_wv_mbv2_tflm.log",
-          "sha256": "9b9d932d4acb00c098d3e24279a1c43987e8e2a95cd275295f5071ab347d0308"
+          "sha256": "8c2db6038b028edc9bb12140b0bb97905db6fbf4cdda1e26f601050a36932347"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/h753_wv_mbv2_tflm_export.log",
-          "sha256": "8c0a2608de02c981e36fdc981cd4ec360e0873d2305c32e39f14d6d3112cb501"
+          "sha256": "f42d0e609b9ec08ad4cd4cbe4f9926fdc87ecc64ea270ac60f6d3448a4352b85"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ad_cmsis_nn.log",
-          "sha256": "97756aae018592973419996b25960b073ecee558fa5aa577dd8d810e61856001"
+          "sha256": "b1bcde8d04514ab73c8598bccfbbb88e07d3f27631eb7507032420794740c9f2"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ad_s8_ref.log",
-          "sha256": "fe9329ca29caf22563ee2c4d61f6143c13f31d820e13b44660db354ab3ea2760"
+          "sha256": "75a9f20822206ab600b88d17393663f345537825569811ffa9c0645b72e40279"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ds_cnn_cmsis_nn.log",
-          "sha256": "7b05fbb9b497eb36969ed9ce4a998851ca457dd5e492141de78398f399365e60"
+          "sha256": "4bf83d22e940a61614681c851e7020e381d291536705aa336f7b20d33bc0ec05"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ds_cnn_s8_ref.log",
-          "sha256": "192fdd7d5c66e734b65d41528559e45995ac341ecce0dbdb817a0665d0623673"
+          "sha256": "c6ba820c6f4f87284e00174491d677af5ac71546d6d33165ed244d3bdf15d527"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_mbv2_cmsis_nn.log",
-          "sha256": "7c0b2dae285fd3f5bdc2e42e0d0d15c80ad4dfa894ff28a391d8380379beecf3"
+          "sha256": "d5593be66e9d62bbe64b4462e81d6a92cbd8ea84ef35e7726ec3efa854054d9a"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_mbv2_tflm.log",
-          "sha256": "2c27e0e688b723283a64d9f55ea1cfd5f68080e501fc6818b11935b80968cbd5"
+          "sha256": "3af4b2968a18df824614e364f2f7aaadcaaba77dd65d38fead50b841adf612bf"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_mbv2_tflm_export.log",
-          "sha256": "d6e01842abdf204362d9788025f6b7d96856d7137b7cefabca28d55613c7730f"
+          "sha256": "549bca061df60cdb04c67e4814f7647be22ac20b3d38defeb012f78972e2d966"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_st_mbv2_cmsis_nn.log",
-          "sha256": "67e77461b82604d062c37dfbfbdbba39aebd05ef6172eb2fce7e8e4831c8fdba"
+          "sha256": "30d1c46d2a66b24964b4c19292e55b6851755630da52099c96f64a9b9f6852e0"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_st_mbv2_tflm.log",
-          "sha256": "33933ea6c18fce8f911fa0e71035fb1f78d4f8b31e4eca3760916226992352e6"
+          "sha256": "fce6412722d3ef2922b4e807fd13758fc475df645b7dd79710bd3883c64330d0"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_st_mbv2_tflm_export.log",
-          "sha256": "b7f01fafe4b6eca24ae815f0f54ef2c419d1f957c47ab273614869f7ffc0eb7f"
+          "sha256": "efc85d24e28e8327a2e06fe3cd53da2665eb4a5fefba5fdfda6f20fa49c76f12"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ts_cmsis_nn.log",
-          "sha256": "3d5a11dcf9239f5f88f991eff62123ac44f83ee71d00836783f30d73f58327b9"
+          "sha256": "81442c94e52f148f61f4f136804badb6bbfb72200be57e50c63f81688078930e"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_ts_s8_ref.log",
-          "sha256": "339a067b9ccf05c2c7104a14938db82ad32da51afd5ba47f3c7550be4a5907c0"
+          "sha256": "ec290be5d73898b36d31175ca7ddf276fc2b6d19408a0019ea3147a76960075c"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_wv_mbv2_cmsis_nn.log",
-          "sha256": "c3b5984c9b0b49680eb1d50bc9209011f721595679aa677025867f864ab97f51"
+          "sha256": "f412a34eb6e5a4709bc021ce412a03878c9ee02d93d56f7affd58d27fa0b0e9c"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_wv_mbv2_tflm.log",
-          "sha256": "738d0d8ca29ce20a74801affeeba3b2d292a900f1a3a80ec713ca341319421e3"
+          "sha256": "beacf7bed3998c8555532d5f51ba446aa20481d1590061a55a2c915a470704aa"
         },
         {
           "path": "cortex-m/deployability-hil/results/raw/rp2350_wv_mbv2_tflm_export.log",
-          "sha256": "e92260184c21addb12b99510ebe66440b4d03c50717a15a52d50764cfeed3fd2"
+          "sha256": "f0a31230a6ba82b085180f3b6b7b28ac44f4e08c953bf326c81403b60b0ac786"
         }
       ]
     },
     {
       "path": "esp32s3/latency-hil/results/summary.json",
       "kind": "device_result_summary",
-      "sha256": "3a3be42ca3b0d4eaf036cfb9991abb54d8a6a77991c9e1776fdc84fd29cec807",
+      "sha256": "ef77cc2aa078dcc171315db3dee229c101baf8bef80546a42fd4e78c8e8f9194",
       "collector": {
         "path": "esp32s3/latency-hil/scripts/results.py",
         "sha256": "4ae2e68d88d9f38b9cd86b991744d5722dbd2118d87f0135d332f2cd4e8ce724"
@@ -214,51 +214,51 @@
       "source_captures": [
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_f32.log",
-          "sha256": "839412801f2b62d3229372d31672cc660eaedc5428db18d2897a6949eab1ad1e"
+          "sha256": "7a45d199395972355d5c95b751b286dc1349b98dcf43bbfdebb9611584c57f82"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_i8.log",
-          "sha256": "ff82baa5bdc8ff1124a0dcb4bc0d7d7826954d829ea0a8160f036677a3258355"
+          "sha256": "890a3ab08efc6bc929fa1349e965f270c4a178f7235ac9979fc7a6237914bb2f"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_mbv1_i8.log",
-          "sha256": "d09fd1cdc3f3c75ab7ae9a897b2275d7ae679837219d0172d51bfed0eee57779"
+          "sha256": "22dc72429b197a4bf586ce5436b14797f782ab35a5003b0f5e74db4ef3344cc3"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tflm_unet_i8.log",
-          "sha256": "dd9dc653cf785609e448539aee7fa5a93b353831b1f41108ed1ca0b2a3d8ee6e"
+          "sha256": "deb6c9ba28fd8ab72d11134f6f954638f7e73619ed9b4a1a25b1af3a93cd03d5"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_f32_ref.log",
-          "sha256": "731e2cf47889e2e1d6fb7441a28f417f32226cf7eb7fcc2006f24ad8d0360367"
+          "sha256": "90f9e66db8ce2a07cf6f21be89db1c944f6dfb9b39563d9737a5b8fc5bb8b660"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_i8_espnn.log",
-          "sha256": "b891a1c173b31cdd5dd7e3cbc77c91bc29e8bf3c220d2f652ea851bea7e709c5"
+          "sha256": "1710e992670512af2763ba63a901b4994ece8030a71c2586bafd460531b28339"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_i8_ref.log",
-          "sha256": "7705546a37780ec8654c6f05496a643442116ed32a8883cc4fabb374e23dc418"
+          "sha256": "ca6bda0ddf8436df1074ef4c9b4affc55eadf9ec35940d65f49fea94f4f4263b"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn.log",
-          "sha256": "a412874db7811c090b2d4150770cb4c7dccd91736c2ee6007dc0df557c4524b5"
+          "sha256": "17c936b2c446babc9d0bcfe10c5095dd79cfba089063760139ae9f2c9930b093"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn_128k.log",
-          "sha256": "34c7a883cd67e6c58d76f47f1d27eaf05dc77b82a8b77be7ad9018134f16e663"
+          "sha256": "e53e67223412207f319c268fcb64035c806a1b8fc577895ba0fc7f36179aaeb7"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn_32k.log",
-          "sha256": "4fd80bbcb2cacd7d2edd6725f4d4c55e73eb8e6a891d01a08634e391ebbf8551"
+          "sha256": "8091d30ebd55b7c88b6e6a61545e1a1cb0e17b791aa4b8a45acea0d68ce6d438"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_mbv1_i8_espnn_64k.log",
-          "sha256": "663335b9b0142131845274ade06f43da403dc50eba02ba2ffa5ff58c31b8afef"
+          "sha256": "520c90ea7a0165d9e642eb48e45ff38835a4abd8265b0c8a750194011a6512ed"
         },
         {
           "path": "esp32s3/latency-hil/results/raw/tigris_unet_i8_espnn.log",
-          "sha256": "1299cf731df2f3be6853eecab7ac9082986e6bc7e47391b978905dc233a0683b"
+          "sha256": "023d0a5eb894137f770078ea68f2a894708bc7a38ad1fc7381c71f53268c862c"
         }
       ]
     }

@@ -17,10 +17,10 @@ Same weights in every column: TiGrIS compiles its plan from the TFLite file TFLM
 
 | Model | TFLite Micro | TFLite Micro after `tigris export` | TiGrIS runtime |
 |---|---|---|---|
-| **Wake Vision person detection** (MobileNetV2 alpha 0.25, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 0.32 s | **runs**, 285 KB SRAM, 0.30 s |
-| Same person detector on a Raspberry Pi Pico 2 W (Cortex-M33, 150 MHz) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 1.54 s | **runs**, 285 KB SRAM, 1.53 s |
+| **Wake Vision person detection** (MobileNetV2 alpha 0.25, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 0.32 s | **runs**, 225 KB SRAM, 0.30 s |
+| Same person detector on a Raspberry Pi Pico 2 W (Cortex-M33, 150 MHz) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 1.54 s | **runs**, 225 KB SRAM, 1.51 s |
 | **ImageNet MobileNetV2** (alpha 0.35, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 225 KB SRAM, 0.38 s |
-| **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 307 KB SRAM, 0.38 s |
+| **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 303 KB SRAM, 0.37 s |
 | DS-CNN (keyword spotting) | 22.7 KB SRAM, 12.8 ms | | 16.4 KB, 11.1 ms |
 | Anomaly detection | 15.8 KB SRAM, 1.2 ms | | 1.0 KB, 1.2 ms |
 | Time-series forecast | 3.0 KB SRAM, 0.3 ms | | 1.5 KB, 0.3 ms |
@@ -28,7 +28,7 @@ Same weights in every column: TiGrIS compiles its plan from the TFLite file TFLM
 TFLM's single contiguous arena cannot hold any of the three MobileNetV2 models, so stock TFLM
 fails `AllocateTensors`. `tigris export` rewrites the same TFLite file in row bands, and stock
 TFLM then runs each of them on the H753 with output identical to TiGrIS. The TiGrIS runtime
-tiles further, so the same models run in 25 to 47 percent less SRAM; that count includes the
+tiles further, so the same models run in 28 to 47 percent less SRAM; that count includes the
 slow-pool spill, which on the H753 sits in the same on-chip SRAM. For the three small models
 export finds no smaller arena and writes an unchanged copy, so they have no export cell.
 
@@ -47,9 +47,9 @@ ESP32-S3, INT8. TiGrIS dispatches to ESP-NN; TFLM uses its optimized kernels.
 
 | Model | TFLite Micro | TiGrIS (ESP-NN) | TiGrIS (portable ref) |
 |---|---|---|---|
-| DS-CNN | 23.3 ms | **20.1 ms** | 535 ms |
+| DS-CNN | 22.7 ms | **17.1 ms** | 188 ms |
 
-The ESP-NN path is **27x faster** than TiGrIS's own portable reference kernel, and 1.16x faster
+The ESP-NN path is **11x faster** than TiGrIS's own portable reference kernel, and 1.32x faster
 than TFLM on DS-CNN.
 
 The three DS-CNN cells, recorded on an ESP32-S3 with the images behind this table; each page
