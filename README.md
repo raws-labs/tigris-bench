@@ -11,13 +11,14 @@ pinned on-device run recorded in this repo.
 
 ### Cortex-M: deployability (does it fit and run?)
 
-NUCLEO-H753ZI (Cortex-M7, on-chip SRAM only), INT8, CMSIS-NN. Same weights in every column: TiGrIS
-compiles its plan from the TFLite file TFLM runs. SRAM is the measured peak from
+NUCLEO-H753ZI (Cortex-M7, on-chip SRAM only) unless the row names another board, INT8, CMSIS-NN.
+Same weights in every column: TiGrIS compiles its plan from the TFLite file TFLM runs. SRAM is the measured peak from
 `cortex-m/deployability-hil/results/summary.json`, in KB of 1000 bytes.
 
 | Model | TFLite Micro | TFLite Micro after `tigris export` | TiGrIS runtime |
 |---|---|---|---|
 | **Wake Vision person detection** (MobileNetV2 alpha 0.25, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 0.32 s | **runs**, 285 KB SRAM, 0.30 s |
+| Same person detector on a Raspberry Pi Pico 2 W (Cortex-M33, 150 MHz) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 1.54 s | **runs**, 285 KB SRAM, 1.53 s |
 | **ImageNet MobileNetV2** (alpha 0.35, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 225 KB SRAM, 0.38 s |
 | **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 307 KB SRAM, 0.38 s |
 | DS-CNN (keyword spotting) | 22.7 KB SRAM, 12.8 ms | | 16.4 KB, 11.1 ms |
