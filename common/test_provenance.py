@@ -244,6 +244,19 @@ class PerformanceRegressionContractTest(unittest.TestCase):
                 any("firmware artifact" in error for error in errors),
                 rejected, errors)
 
+    def test_a_new_producing_core_rebaselines_each_suite(self) -> None:
+        for suite, summary, log_file, metric in (
+                ("cortex-m", self.cortex, "h753_ds_cnn_cmsis_nn.log", "latency_median_cycles"),
+                ("esp32-s3", self.esp, "tigris_i8_espnn.log", "latency_mean_ms")):
+            current = copy.deepcopy(summary)
+            provenance = current["provenance"]
+            repos = (provenance["common"] if "common" in provenance else provenance)["repositories"]
+            repos["tigris_compiler"]["revision"] = "f" * 40
+            self.cell(current, log_file)[metric] *= 1.2
+            observations, errors = compare_performance_summaries(current, summary, suite)
+            self.assertEqual(errors, [], suite)
+            self.assertTrue(any("producing core changed" in item for item in observations), suite)
+
     def test_success_to_failure_is_rejected(self) -> None:
         current = copy.deepcopy(self.esp)
         self.cell(current, "tigris_i8_espnn.log")["status"] = "FAILED"

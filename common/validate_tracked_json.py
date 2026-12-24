@@ -379,7 +379,9 @@ def _cell_label(suite: str, cell: dict[str, object]) -> str:
 def _producing_core(summary: object) -> tuple[str, str] | None:
     """The (compiler, runtime) revisions that produced a summary's captures."""
     try:
-        repos = summary["provenance"]["common"]["repositories"]  # type: ignore[index]
+        provenance = summary["provenance"]  # type: ignore[index]
+        # Cortex-M summaries keep the repositories under "common", ESP32-S3 ones at the top.
+        repos = (provenance["common"] if "common" in provenance else provenance)["repositories"]
         return (repos["tigris_compiler"]["revision"],
                 repos["tigris_runtime"]["revision"])
     except (KeyError, TypeError):
