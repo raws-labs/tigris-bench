@@ -93,9 +93,9 @@ int8 weights plus biases, measured from the committed plans.
 
 | Model | TiGrIS cmsis | TFLM cmsis | TiGrIS s8 | RAM (TiGrIS / TFLM) |
 |---|---|---|---|---|
-| TS | 1.62 ms | 1.81 ms | 5.49 ms | 1.5 / 2.9 KB |
-| AD | 5.04 ms | 4.82 ms | 14.95 ms | 0.9 / 15.5 KB |
-| DS-CNN | 63.71 ms | 69.08 ms | 271.52 ms | 16.0 / 22.2 KB |
+| TS | 1.63 ms | 1.81 ms | 5.51 ms | 1.5 / 2.9 KB |
+| AD | 5.10 ms | 4.82 ms | 15.00 ms | 0.9 / 15.5 KB |
+| DS-CNN | 63.40 ms | 69.08 ms | 271.52 ms | 16.0 / 22.2 KB |
 
 Output is byte-identical to the H753 (same weights, two architectures). The
 128 KB SRAM holds every model.
@@ -109,11 +109,11 @@ and F446. Weights are read from QSPI flash via XIP.
 
 | Model | TiGrIS cmsis | TiGrIS s8 | RAM |
 |---|---|---|---|
-| TS | 2.82 ms | 6.06 ms | 1.5 KB |
-| AD | 35.53 ms | 28.79 ms | 0.9 KB |
+| TS | 2.80 ms | 6.12 ms | 1.5 KB |
+| AD | 35.72 ms | 28.85 ms | 0.9 KB |
 | DS-CNN | 63.63 ms | 250.37 ms | 16.0 KB |
 
-The FC-heavy AD is slower here (35.53 ms vs 5.04 ms on the F446): each of its
+The FC-heavy AD is slower here (35.72 ms vs 5.10 ms on the F446): each of its
 265 KB of weights is read once per inference from XIP flash with no reuse, so it
 is QSPI-bandwidth-bound. The conv models reuse weights across spatial positions
 and stay fast.
