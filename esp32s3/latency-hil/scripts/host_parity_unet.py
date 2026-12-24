@@ -6,7 +6,7 @@ end: U-Net -> matched QDQ ONNX -> TiGrIS compile -> runtime.
 
 What this checks, and why each check is the right one for a deep int8 model:
 
-1. Tiling transparency (STRICT, 0 LSB). The 232K+6M tiled plan and the same
+1. Tiling transparency (STRICT, 0 LSB). The 216K+6M tiled plan and the same
    model compiled untiled at a large single fast pool are both executed through
    the sibling runtime's host contract runner. Their int8 outputs must be
    byte-identical. This is the decisive gate: it proves the 2D (TILE_AXIS_HW)
@@ -54,7 +54,7 @@ DEFAULT_RUNTIME = BENCH_ROOT.parent / "tigris-runtime"
 MODELS_OUT = BENCH_ROOT / "models" / "output"
 DEFAULT_MODEL = MODELS_OUT / "unet_matched.onnx"
 DEFAULT_TFLITE = MODELS_OUT / "unet_i8.tflite"
-TILED_BUDGET = "232K+6M"
+TILED_BUDGET = "216K+6M"
 UNTILED_BUDGET = "4M"
 
 # Whole-model int8 oracle floor vs ONNX Runtime. 1 LSB is NOT the right
@@ -217,7 +217,7 @@ def main() -> int:
     tiled = _run_plan(cc, runner, tiled_plan, q_nhwc, work_dir, "tiled")
     untiled = _run_plan(cc, runner, untiled_plan, q_nhwc, work_dir, "untiled")
 
-    print("\nGate 1 - tiling transparency (232K+6M tiled vs 4M untiled):")
+    print("\nGate 1 - tiling transparency (216K+6M tiled vs 4M untiled):")
     tiling_worst, _ = _report(tiled, untiled, "tiled vs untiled")
     if tiling_worst != 0:
         print("FAIL: tiling changed the output; the tiled path is not transparent")
