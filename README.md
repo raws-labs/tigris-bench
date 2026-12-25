@@ -1,8 +1,8 @@
 # tigris-bench
 
 Reproducible benchmarks for **TiGrIS**, a tiling ahead-of-time compiler plus INT8 runtime for
-embedded devices, against **TFLite Micro**, across embedded targets. Every number below comes from a
-pinned on-device run recorded in this repo.
+embedded devices, against **TFLite Micro** and, for RAM on STM32, **ST Edge AI Core**. Unless a
+section says otherwise, every number below comes from a pinned on-device run recorded in this repo.
 
 > Looking for the *story* behind the numbers? Read the [TiGrIS blog and docs](https://tigris-ml.dev).
 > This repo is the reproducible evidence; the site is the narrative.
@@ -40,6 +40,59 @@ from the table; each page plays back the board's serial output and lists the fir
   TFLite Micro: `AllocateTensors` fails, `ARENA_TOO_SMALL`
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_b91a83d0da9b4080be23b379)
   TiGrIS: 374.62 ms median over 30 runs, 307023 B SRAM peak
+
+### STM32: RAM on ST's own models
+
+23 int8 networks from ST's model zoo, planned by ST Edge AI Core 4.1.0 with `--optimization ram` and
+by TiGrIS 0.16.1. TiGrIS needs less RAM on 22 of them, down to a fifth.
+
+| Model | ST Edge AI Core, KiB | TiGrIS, KiB | Change | TiGrIS, streamed input, KiB |
+|---|---|---|---|---|
+| MobileNetV2 1.0, 224x224 | 1192.8 | **225.6** | -81.1 % | 179.5 |
+| MobileNetV2 0.35, 224x224 | 686.5 | **169.0** | -75.4 % | 87.1 |
+| MobileNetV2 0.35, 128x128 | 224.5 | **60.6** | -73.0 % | 32.5 |
+| MobileNetV1 0.5, 224x224 | 397.7 | **196.5** | -50.6 % | 147.1 |
+| ST MNIST, 28x28 | 13.1 | **6.5** | -50.4 % | 6.5 |
+| MobileNetV1 0.25, 96x96, grayscale | 37.3 | **19.7** | -47.2 % | 19.5 |
+| SqueezeNet 1.1, 224x224 | 756.2 | **438.8** | -42.0 % | 429.4 |
+| SqueezeNet 1.1, 128x128 | 243.4 | **148.0** | -39.2 % | 148.0 |
+| ResNet-8, 32x32 | 55.3 | **34.6** | -37.4 % | 33.3 |
+| ResNet-32, 32x32 | 55.3 | **35.2** | -36.3 % | no gain |
+| ST EfficientNet LC, 224x224 | 298.2 | **223.2** | -25.2 % | 222.4 |
+| ST YOLO LC, 256x256 | 264.1 | **207.5** | -21.4 % | 101.5 |
+| MobileNetV1 0.25, 224x224 | 198.8 | **156.8** | -21.1 % | 73.6 |
+| ST YOLO LC, 224x224 | 203.8 | **160.9** | -21.1 % | 82.1 |
+| ST FdMobileNet, 224x224 | 199.8 | **158.5** | -20.7 % | 64.4 |
+| ST YOLO LC, 192x192 | 151.5 | **120.2** | -20.7 % | 64.7 |
+| ST FdMobileNet, 128x128 | 66.7 | **54.6** | -18.1 % | 24.9 |
+| MobileNetV1 0.25, 96x96 | 37.3 | **31.4** | -15.8 % | 19.6 |
+| ST EfficientNet LC, 128x128 | 98.5 | **84.9** | -13.8 % | 84.5 |
+| Tiny YOLOv2, 416x416 | 713.0 | **703.5** | -1.3 % | 532.4 |
+| FdMobileNet 0.25, 128x128 | 49.1 | **48.6** | -1.0 % | 12.5 |
+| FdMobileNet 0.25, 224x224 | 148.5 | **148.0** | -0.3 % | 32.3 |
+| Tiny YOLOv2, 224x224 | 217.8 | 255.0 | +17.1 % | 219.3 |
+
+MobileNetV2 0.35 at 224x224 shows what that buys. ST's plan holds one tensor of 588 KiB, and the
+largest SRAM block of a NUCLEO-H753ZI is 512 KiB. TiGrIS runs the same file there in 169 KiB, or in
+87 KiB when a camera or decoder hands over the image row by row.
+
+20 of the 23 ran on that board with outputs identical to TFLite's reference kernels. The other three
+need more flash than it has, so their figures are planned. ST's closed library is the faster one on
+this board. TiGrIS runs on open kernels and beyond ST's chips: 11 of these networks also ran on an
+ESP32-S3 from the same plan files.
+
+Every figure is activations, input and output buffers and kernel scratch (CMSIS-NN for TiGrIS).
+The TiGrIS column uses `--allow-input-overwrite`. The last column adds `--stream-input` and leaves out
+the buffer of the row source. Model files and budgets are in
+[`cortex-m/st-edge-ai-memory.csv`](cortex-m/st-edge-ai-memory.csv):
+
+```bash
+pip install tigris-ml==0.16.1
+tigris compile mobilenet_v2_0.35_224_fft_int8.tflite -m 21504 -m 153424 --allow-input-overwrite
+stedgeai analyze --model mobilenet_v2_0.35_224_fft_int8.tflite --target stm32h7 --optimization ram
+```
+
+`compile` prints the total without kernel scratch.
 
 ### ESP32-S3: latency (how fast, with acceleration?)
 
