@@ -80,7 +80,7 @@ largest SRAM block of a NUCLEO-H753ZI is 512 KiB. TiGrIS runs the same file ther
 20 of the 23 ran on that board with outputs identical to TFLite Micro's reference kernels. The other
 three need more flash than it has and ran as the same Cortex-M7 code in emulation, also with
 identical outputs. ST's closed library is the faster one on this board. TiGrIS runs on open kernels
-and beyond ST's chips: 11 of these networks also ran on an ESP32-S3 from the same plan files.
+and beyond ST's chips: the person detector above also runs on a Raspberry Pi Pico 2 W.
 
 Every figure is activations, input and output buffers and kernel scratch (CMSIS-NN for TiGrIS). It
 leaves out the bookkeeping of the two runtimes, at most 4 KiB for TiGrIS; with it counted on both
