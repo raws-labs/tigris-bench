@@ -60,7 +60,7 @@ int8 weights plus biases, measured from the committed plans.
 
 | Framework | Kernel | Latency | Cycles | RAM (work. set) | Flash (firmware) |
 |---|---|---|---|---|---|
-| TiGrIS | cmsis_nn | 11.15 ms | 5.35 M | 16.0 KB | 160 KB |
+| TiGrIS | cmsis_nn | 11.13 ms | 5.34 M | 16.0 KB | 163 KB |
 | TFLM | cmsis_nn | 12.84 ms | 6.16 M | 22.2 KB | 187 KB |
 | TiGrIS | s8_ref | 43.63 ms | 20.94 M | 15.9 KB | 134 KB |
 
@@ -68,17 +68,17 @@ int8 weights plus biases, measured from the committed plans.
 
 | Framework | Kernel | Latency | Cycles | RAM (work. set) | Flash (firmware) |
 |---|---|---|---|---|---|
-| TiGrIS | cmsis_nn | 1.22 ms | 585 K | 0.9 KB | 390 KB |
+| TiGrIS | cmsis_nn | 1.22 ms | 584 K | 0.9 KB | 391 KB |
 | TFLM | cmsis_nn | 1.16 ms | 559 K | 15.5 KB | 428 KB |
-| TiGrIS | s8_ref | 2.74 ms | 1.31 M | 0.9 KB | 378 KB |
+| TiGrIS | s8_ref | 2.73 ms | 1.31 M | 0.9 KB | 377 KB |
 
 **Timeseries:**
 
 | Framework | Kernel | Latency | Cycles | RAM (work. set) | Flash (firmware) |
 |---|---|---|---|---|---|
-| TiGrIS | cmsis_nn | 0.321 ms | 154 K | 1.5 KB | 130 KB |
+| TiGrIS | cmsis_nn | 0.322 ms | 155 K | 1.5 KB | 135 KB |
 | TFLM | cmsis_nn | 0.347 ms | 167 K | 2.9 KB | 156 KB |
-| TiGrIS | s8_ref | 0.927 ms | 445 K | 1.1 KB | 110 KB |
+| TiGrIS | s8_ref | 0.925 ms | 444 K | 1.1 KB | 112 KB |
 
 - Output is bit-exact device-to-device: every (model, framework, kernel) cell
   emits the identical INT8 vector (max abs diff 0) on the constant input and on
@@ -93,9 +93,9 @@ int8 weights plus biases, measured from the committed plans.
 
 | Model | TiGrIS cmsis | TFLM cmsis | TiGrIS s8 | RAM (TiGrIS / TFLM) |
 |---|---|---|---|---|
-| TS | 1.62 ms | 1.81 ms | 5.49 ms | 1.5 / 2.9 KB |
-| AD | 5.04 ms | 4.82 ms | 14.95 ms | 0.9 / 15.5 KB |
-| DS-CNN | 63.71 ms | 69.08 ms | 271.52 ms | 16.0 / 22.2 KB |
+| TS | 1.63 ms | 1.81 ms | 5.51 ms | 1.5 / 2.9 KB |
+| AD | 5.10 ms | 4.82 ms | 15.00 ms | 0.9 / 15.5 KB |
+| DS-CNN | 63.40 ms | 69.08 ms | 271.52 ms | 16.0 / 22.2 KB |
 
 Output is byte-identical to the H753 (same weights, two architectures). The
 128 KB SRAM holds every model.
@@ -109,11 +109,11 @@ and F446. Weights are read from QSPI flash via XIP.
 
 | Model | TiGrIS cmsis | TiGrIS s8 | RAM |
 |---|---|---|---|
-| TS | 2.82 ms | 6.06 ms | 1.5 KB |
-| AD | 35.53 ms | 28.79 ms | 0.9 KB |
-| DS-CNN | 64.05 ms | 238.72 ms | 16.0 KB |
+| TS | 2.80 ms | 6.12 ms | 1.5 KB |
+| AD | 35.72 ms | 28.85 ms | 0.9 KB |
+| DS-CNN | 63.63 ms | 250.37 ms | 16.0 KB |
 
-The FC-heavy AD is slower here (35.53 ms vs 5.04 ms on the F446): each of its
+The FC-heavy AD is slower here (35.72 ms vs 5.10 ms on the F446): each of its
 265 KB of weights is read once per inference from XIP flash with no reuse, so it
 is QSPI-bandwidth-bound. The conv models reuse weights across spatial positions
 and stay fast.
@@ -123,14 +123,14 @@ and stay fast.
 MobileNetV2 (alpha 0.35, 224x224, INT8, 413 KB weights, 52 convs with
 inverted-residual ADD skips) has a naive activation peak of 735 KB, larger than
 the largest contiguous SRAM of any of these boards. TiGrIS tiles it to a
-299.8 KB working set (126.4 KB fast + 171.5 KB slow-pool spill + 1.9 KB
-scratch/runtime metadata; 15 of its 17 stages tiled, 13 of them in chains), with
+295.9 KB working set (122.5 KB fast + 171.5 KB slow-pool spill + 1.9 KB
+scratch/runtime metadata; 19 of its 21 stages tiled, all of them in chains), with
 bit-exact output across boards.
 
 | Board (SRAM) | TiGrIS (tiled) | TFLM (no tiling) |
 |---|---|---|
-| H753ZI (512 KB) | runs, 0.38 s, 299.8 KB | OOM at AllocateTensors |
-| RP2350 (520 KB) | runs, 1.83 s, 299.8 KB | OOM at AllocateTensors |
+| H753ZI (512 KB) | runs, 0.37 s, 295.9 KB | OOM at AllocateTensors |
+| RP2350 (520 KB) | runs, 1.83 s, 295.9 KB | OOM at AllocateTensors |
 | F446RE (128 KB) | does not fit | does not fit |
 
 - On the H753, TFLM given a 480 KB arena (491,520 B of the 512 KB AXI SRAM)
@@ -147,11 +147,11 @@ bit-exact output across boards.
   to TiGrIS (`h753_mbv2_tflm_export`, `rp2350_mbv2_tflm_export`). Export finds
   no rewrite that lowers the arena of the other three models.
 - Compiled at a 48 KB fast budget (`h753_mbv2_48k_cmsis_nn`), the same model
-  runs on the H753 in 219.3 KB at 0.38 s, with output identical to the 128 KB
+  runs on the H753 in 219.3 KB at 0.37 s, with output identical to the 128 KB
   plan.
-- The F446 cannot hold MobileNetV2: the firmware with its 477 KB plan exceeds
-  the 512 KB flash, and the 300 KB tiled working set exceeds its 128 KB SRAM.
-- RP2350 is ~4.8x slower than the H753 on this model (XIP-bound: 413 KB of
+- The F446 cannot hold MobileNetV2: the firmware with its 476 KB plan exceeds
+  the 512 KB flash, and the 296 KB tiled working set exceeds its 128 KB SRAM.
+- RP2350 is ~4.9x slower than the H753 on this model (XIP-bound: 413 KB of
   weights streamed from QSPI flash each inference, plus the lower clock).
 
 ## Trained MobileNetV2 (ImageNet)
@@ -161,13 +161,13 @@ The same architecture with trained weights: the ImageNet MobileNetV2 (alpha
 with a uint8 input and a float32 softmax output. Its 1654 KB of weights and
 biases are mostly the 1000-class classifier; its naive activation peak is the
 same 735 KB. TiGrIS tiles it to a 219.4 KB working set (45.9 KB fast +
-171.5 KB slow-pool spill + 2.0 KB scratch/runtime metadata; 35 of its 41 stages
-tiled, 30 of them in chains).
+171.5 KB slow-pool spill + 2.0 KB scratch/runtime metadata; 44 of its 50 stages
+tiled, 42 of them in chains).
 
 | Board (SRAM) | TiGrIS (tiled) | TFLM (no tiling) |
 |---|---|---|
 | H753ZI (512 KB) | runs, 0.38 s, 219.4 KB | OOM at AllocateTensors |
-| RP2350 (520 KB) | runs, 2.14 s, 219.4 KB | OOM at AllocateTensors |
+| RP2350 (520 KB) | runs, 2.13 s, 219.4 KB | OOM at AllocateTensors |
 
 - Stock TFLM with the same 480 KB arena fails `AllocateTensors` with
   `ARENA_TOO_SMALL`.
@@ -175,22 +175,22 @@ tiled, 30 of them in chains).
   the RP2350: `arena_used` is 413.9 KB on both, and the 1000 float32 scores are
   byte-identical to TiGrIS for all 9 inputs (`h753_st_mbv2_tflm_export`,
   `rp2350_st_mbv2_tflm_export`).
-- The TiGrIS firmware fills 1856 KB of the H753's 2 MB flash.
+- The TiGrIS firmware fills 1859 KB of the H753's 2 MB flash.
 
 ## Trained person detection (Wake Vision)
 
 Wake Vision's reference person detector: a MobileNetV2 (alpha 0.25, 224x224,
 INT8) trained on the Wake Vision dataset, with a uint8 input and a two-class
 uint8 output. Its naive activation peak is the same 735 KB, with 245 KB of
-weights. TiGrIS tiles it at a 32 KB fast budget to a 278.7 KB working set
-(32.0 KB fast + 245.0 KB slow-pool spill + 1.7 KB scratch/runtime metadata; 41
-of its 47 stages tiled, 35 of them in chains), with bit-exact output across
+weights. TiGrIS tiles it at a 48 KB fast budget to a 219.3 KB working set
+(45.9 KB fast + 171.5 KB slow-pool spill + 1.9 KB scratch/runtime metadata; 26
+of its 31 stages tiled, 24 of them in chains), with bit-exact output across
 boards.
 
 | Board (SRAM) | TiGrIS (tiled) | TFLM (no tiling) |
 |---|---|---|
-| H753ZI (512 KB) | runs, 0.30 s, 278.7 KB | OOM at AllocateTensors |
-| RP2350 (520 KB) | runs, 1.53 s, 278.7 KB | OOM at AllocateTensors |
+| H753ZI (512 KB) | runs, 0.30 s, 219.3 KB | OOM at AllocateTensors |
+| RP2350 (520 KB) | runs, 1.51 s, 219.3 KB | OOM at AllocateTensors |
 
 - Stock TFLM with the same 480 KB arena fails `AllocateTensors` with
   `ARENA_TOO_SMALL`; `tigris export` estimates its arena at 1.16 MB.
@@ -198,7 +198,7 @@ boards.
   the RP2350: `arena_used` is 372.2 KB on both, and the output is identical to
   TiGrIS for all 9 inputs (`h753_wv_mbv2_tflm_export`,
   `rp2350_wv_mbv2_tflm_export`).
-- The F446 is not run: the 278.7 KB working set exceeds its 128 KB SRAM.
+- The F446 is not run: the 219.3 KB working set exceeds its 128 KB SRAM.
 
 ## Reproduce
 
