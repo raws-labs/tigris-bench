@@ -33,13 +33,13 @@ slow-pool spill, which on the H753 sits in the same on-chip SRAM. For the three 
 export finds no smaller arena and writes an unchanged copy, so they have no export cell.
 
 The untrained MobileNetV2 cells for stock TFLM and the TiGrIS runtime, recorded on a
-NUCLEO-H753ZI with TiGrIS 0.15.0, so the TiGrIS figures differ slightly from the table; each page
-plays back the board's serial output and lists the firmware hash:
+NUCLEO-H753ZI in runs separate from the table; each page plays back the board's serial output and
+lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_56ae7e9325b750ac2282d359)
   TFLite Micro: `AllocateTensors` fails, `ARENA_TOO_SMALL`
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_b91a83d0da9b4080be23b379)
-  TiGrIS: 374.62 ms median over 30 runs, 307023 B SRAM peak
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_efe35d8de8ac7aef268a4c55)
+  TiGrIS 0.16.0: 372.25 ms median over 30 runs, 302979 B SRAM peak
 
 ### STM32: RAM on ST's own models
 
@@ -108,16 +108,15 @@ ESP32-S3, INT8. TiGrIS dispatches to ESP-NN; TFLM uses its optimized kernels.
 The ESP-NN path is **11x faster** than TiGrIS's own portable reference kernel, and 1.32x faster
 than TFLM on DS-CNN.
 
-The three DS-CNN cells, recorded on an ESP32-S3 with TiGrIS 0.15.4 and the suite's earlier cache
-settings, so the times differ from the table; each page plays back the board's serial output and
-lists the firmware hash:
+The three DS-CNN cells, recorded on an ESP32-S3 in runs separate from the table; each page plays
+back the board's serial output and lists the firmware hash:
 
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_ed72e50dd34627e4a36b1d38)
-  TFLite Micro: 23.31 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_dbf29a63ee68721892daa2ae)
-  TiGrIS (ESP-NN): 20.08 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_7704da2896a5763650c9553d)
-  TiGrIS (portable reference): 535.08 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_24416a472f7a66819cf2cc59)
+  TFLite Micro: 22.65 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_df0f8429bdfc9fc1730ea3ee)
+  TiGrIS 0.16.0 (ESP-NN): 17.10 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_61a3f97dcdfd890d13649d40)
+  TiGrIS 0.16.0 (portable reference): 188.41 ms mean over 10 runs
 
 ### Emulated Cortex-M55: capability (functional)
 
