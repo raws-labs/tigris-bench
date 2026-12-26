@@ -33,8 +33,8 @@ slow-pool spill, which on the H753 sits in the same on-chip SRAM. For the three 
 export finds no smaller arena and writes an unchanged copy, so they have no export cell.
 
 The untrained MobileNetV2 cells for stock TFLM and the TiGrIS runtime, recorded on a
-NUCLEO-H753ZI with the binaries this suite builds at the pinned releases, in a run separate
-from the table; each page plays back the board's serial output and lists the firmware hash:
+NUCLEO-H753ZI with TiGrIS 0.15.0, so the TiGrIS figures differ slightly from the table; each page
+plays back the board's serial output and lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_56ae7e9325b750ac2282d359)
   TFLite Micro: `AllocateTensors` fails, `ARENA_TOO_SMALL`
@@ -108,8 +108,9 @@ ESP32-S3, INT8. TiGrIS dispatches to ESP-NN; TFLM uses its optimized kernels.
 The ESP-NN path is **11x faster** than TiGrIS's own portable reference kernel, and 1.32x faster
 than TFLM on DS-CNN.
 
-The three DS-CNN cells, recorded on an ESP32-S3 with the images behind this table; each page
-plays back the board's serial output and lists the firmware hash:
+The three DS-CNN cells, recorded on an ESP32-S3 with TiGrIS 0.15.4 and the suite's earlier cache
+settings, so the times differ from the table; each page plays back the board's serial output and
+lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_ed72e50dd34627e4a36b1d38)
   TFLite Micro: 23.31 ms mean over 10 runs
