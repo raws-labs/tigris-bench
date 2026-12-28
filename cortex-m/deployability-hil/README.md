@@ -1,4 +1,4 @@
-# Cortex-M Deployability Benchmark: TiGrIS vs TFLite Micro
+# Cortex-M Deployability Benchmark
 
 Measures inference latency, activation-memory working set, and bit-exact
 device-to-device output parity for the TiGrIS runtime against TFLite Micro on
