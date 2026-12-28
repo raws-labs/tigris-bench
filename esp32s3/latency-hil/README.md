@@ -1,6 +1,6 @@
 # esp32s3 / latency-hil
 
-Reproducible benchmarks: **TiGrIS vs TFLite Micro** on ESP32-S3. DS-CNN, MobileNetV1 and U-Net, 12 configurations, machine-parseable output.
+Reproducible benchmarks of TiGrIS and TFLite Micro on ESP32-S3. DS-CNN, MobileNetV1 and U-Net, 12 configurations, machine-parseable output.
 
 This is the suite that backs the numbers quoted in the [Introducing TiGrIS](https://tigris-ml.dev/blog/introducing-tigris) post.
 
