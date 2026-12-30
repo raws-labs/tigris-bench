@@ -18,9 +18,9 @@ Same weights in every column: TiGrIS compiles its plan from the TFLite file TFLM
 | Model | TFLite Micro | TFLite Micro after `tigris export` | TiGrIS runtime |
 |---|---|---|---|
 | **Wake Vision person detection** (MobileNetV2 alpha 0.25, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 0.32 s | **runs**, 225 KB SRAM, 0.30 s |
-| Same person detector on a Raspberry Pi Pico 2 W (Cortex-M33, 150 MHz) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 1.54 s | **runs**, 225 KB SRAM, 1.51 s |
+| Same person detector on a Raspberry Pi Pico 2 W (Cortex-M33, 150 MHz) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 1.54 s | **runs**, 225 KB SRAM, 1.52 s |
 | **ImageNet MobileNetV2** (alpha 0.35, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 225 KB SRAM, 0.38 s |
-| **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 303 KB SRAM, 0.37 s |
+| **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 423 KB SRAM, 0.40 s | **runs**, 303 KB SRAM, 0.37 s |
 | DS-CNN (keyword spotting) | 22.7 KB SRAM, 12.8 ms | | 16.4 KB, 11.1 ms |
 | Anomaly detection | 15.8 KB SRAM, 1.2 ms | | 1.0 KB, 1.2 ms |
 | Time-series forecast | 3.0 KB SRAM, 0.3 ms | | 1.5 KB, 0.3 ms |
@@ -38,8 +38,8 @@ lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_56ae7e9325b750ac2282d359)
   TFLite Micro: `AllocateTensors` fails, `ARENA_TOO_SMALL`
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_efe35d8de8ac7aef268a4c55)
-  TiGrIS 0.16.0: 372.25 ms median over 30 runs, 302979 B SRAM peak
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_2f13317d1aa1bad05f6f5250)
+  TiGrIS 0.17.0: 372.11 ms median over 30 runs, 302979 B SRAM peak
 
 ### ESP32-S3: latency (how fast, with acceleration?)
 
@@ -56,10 +56,10 @@ back the board's serial output and lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_24416a472f7a66819cf2cc59)
   TFLite Micro: 22.65 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_df0f8429bdfc9fc1730ea3ee)
-  TiGrIS 0.16.0 (ESP-NN): 17.10 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_61a3f97dcdfd890d13649d40)
-  TiGrIS 0.16.0 (portable reference): 188.41 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_6b4fbece6109bb108e8ac616)
+  TiGrIS 0.17.0 (ESP-NN): 17.11 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_41c0f9cf0bfc14fde9136ff3)
+  TiGrIS 0.17.0 (portable reference): 188.18 ms mean over 10 runs
 
 ### Emulated Cortex-M55: capability (functional)
 
