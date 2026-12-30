@@ -3,4 +3,4 @@
 dependencies:
   raws-labs/tigris-runtime: "==0.17.0"
   # The version tflm-esp locks, so both projects run the same ESP-NN kernels.
-  espressif/esp-nn: "==1.4.1"
+  espressif/esp-nn: "==1.6.0"
