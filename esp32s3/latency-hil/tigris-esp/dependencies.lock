@@ -1,6 +1,6 @@
 dependencies:
   espressif/esp-nn:
-    component_hash: 3b3411b0e4ad1717a72870fde9f9b67cef6f3f97491cc64fcfc1910a8fd8a246
+    component_hash: 8fbf80c68542745b9fe5b83f50f10c724b319fbb1e06becb78be7810ef54952a
     dependencies:
     - name: idf
       require: private
@@ -8,7 +8,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.4.1
+    version: 1.6.0
   idf:
     source:
       type: idf
@@ -34,6 +34,6 @@ dependencies:
 direct_dependencies:
 - espressif/esp-nn
 - raws-labs/tigris-runtime
-manifest_hash: 9bf506e5360c228e4ebeb42d9910f1802410fc4801e7abc45a2218c14cfb681b
+manifest_hash: 645fdd8a87ce96383ce20b6b62b4e79ea096f7105a2039ec463fadb7c4c20e8e
 target: esp32s3
 version: 2.0.0
