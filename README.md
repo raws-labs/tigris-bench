@@ -54,10 +54,10 @@ The ESP-NN path is **21x faster** than TiGrIS's own portable reference kernel.
 The three DS-CNN cells, recorded on an ESP32-S3 in runs separate from the table; each page plays
 back the board's serial output and lists the firmware hash:
 
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_24416a472f7a66819cf2cc59)
-  TFLite Micro (ESP-NN 1.4.1): 22.65 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_6b4fbece6109bb108e8ac616)
-  TiGrIS 0.17.0 (ESP-NN 1.4.1): 17.11 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_9eedf4e92627762abd4d9cf8)
+  TFLite Micro: 14.35 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_acfe4e7ee754bf5a1772716a)
+  TiGrIS 0.17.0 (ESP-NN): 8.62 ms mean over 10 runs
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_41c0f9cf0bfc14fde9136ff3)
   TiGrIS 0.17.0 (portable reference): 188.18 ms mean over 10 runs
 
