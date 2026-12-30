@@ -18,9 +18,9 @@ Same weights in every column: TiGrIS compiles its plan from the TFLite file TFLM
 | Model | TFLite Micro | TFLite Micro after `tigris export` | TiGrIS runtime |
 |---|---|---|---|
 | **Wake Vision person detection** (MobileNetV2 alpha 0.25, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 0.32 s | **runs**, 225 KB SRAM, 0.30 s |
-| Same person detector on a Raspberry Pi Pico 2 W (Cortex-M33, 150 MHz) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 1.54 s | **runs**, 225 KB SRAM, 1.51 s |
+| Same person detector on a Raspberry Pi Pico 2 W (Cortex-M33, 150 MHz) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 381 KB SRAM, 1.54 s | **runs**, 225 KB SRAM, 1.52 s |
 | **ImageNet MobileNetV2** (alpha 0.35, 224x224, trained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 225 KB SRAM, 0.38 s |
-| **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 424 KB SRAM, 0.40 s | **runs**, 303 KB SRAM, 0.37 s |
+| **MobileNetV2** (alpha 0.35, 224x224, untrained) | **OOM**, `ARENA_TOO_SMALL` | **runs**, 423 KB SRAM, 0.40 s | **runs**, 303 KB SRAM, 0.37 s |
 | DS-CNN (keyword spotting) | 22.7 KB SRAM, 12.8 ms | | 16.4 KB, 11.1 ms |
 | Anomaly detection | 15.8 KB SRAM, 1.2 ms | | 1.0 KB, 1.2 ms |
 | Time-series forecast | 3.0 KB SRAM, 0.3 ms | | 1.5 KB, 0.3 ms |
