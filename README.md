@@ -38,8 +38,8 @@ lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_56ae7e9325b750ac2282d359)
   TFLite Micro: `AllocateTensors` fails, `ARENA_TOO_SMALL`
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_efe35d8de8ac7aef268a4c55)
-  TiGrIS 0.16.0: 372.25 ms median over 30 runs, 302979 B SRAM peak
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_2f13317d1aa1bad05f6f5250)
+  TiGrIS 0.17.0: 372.11 ms median over 30 runs, 302979 B SRAM peak
 
 ### ESP32-S3: latency (how fast, with acceleration?)
 
@@ -56,10 +56,10 @@ back the board's serial output and lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_24416a472f7a66819cf2cc59)
   TFLite Micro: 22.65 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_df0f8429bdfc9fc1730ea3ee)
-  TiGrIS 0.16.0 (ESP-NN): 17.10 ms mean over 10 runs
-- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_61a3f97dcdfd890d13649d40)
-  TiGrIS 0.16.0 (portable reference): 188.41 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_6b4fbece6109bb108e8ac616)
+  TiGrIS 0.17.0 (ESP-NN): 17.11 ms mean over 10 runs
+- [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_41c0f9cf0bfc14fde9136ff3)
+  TiGrIS 0.17.0 (portable reference): 188.18 ms mean over 10 runs
 
 ### Emulated Cortex-M55: capability (functional)
 
