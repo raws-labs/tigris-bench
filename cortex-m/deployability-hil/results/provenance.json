@@ -264,7 +264,7 @@
     }
   ],
   "artifact_repository": {
-    "revision": "ee603041b7d79db0c0adf57a10689068f1bb0ade",
+    "revision": "37547d61a69ec8825739e88f64f91f40f71f4b7a",
     "basis": "commit_containing_byte_identical_artifact_and_tools"
   },
   "execution_provenance": {
