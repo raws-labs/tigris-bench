@@ -190,6 +190,6 @@ BENCH_VALIDATE_ONLY=1 ./scripts/run_all.sh
 ## Dependencies
 
 - Host: Python 3.10+, `onnx`, `onnxruntime`, `tensorflow`, `tigris-ml`, `pyserial`, `esptool`
-- Device: ESP-IDF 5.4.0, `esp-nn 1.4.1`, `esp-tflite-micro 1.3.8`
+- Device: ESP-IDF 5.4.0, `esp-nn 1.6.0`, `esp-tflite-micro 1.3.8`
 - Hardware: ESP32-S3 board with 16 MB flash and 8 MB PSRAM
 - Runtime: the `raws-labs/tigris-runtime` component from the ESP Component Registry, at the pinned release
