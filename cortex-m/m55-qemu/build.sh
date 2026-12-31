@@ -15,11 +15,7 @@ PLAN="$1"; NAME="$2"; shift 2 || { echo "usage: build.sh <plan.tgrs> <MODEL_NAME
 PLAN_LEN=$(stat -c%s "$PLAN")
 echo "plan: $PLAN  ($PLAN_LEN bytes)   model: $NAME"
 
-SRCS=(
-  "$RT/src/tigris_executor.c" "$RT/src/tigris_executor_compat.c"
-  "$RT/src/tigris_kernels.c"  "$RT/src/tigris_kernels_s8.c"
-  "$RT/src/tigris_loader.c"   "$RT/src/tigris_lz4.c" "$RT/src/tigris_mem.c"
-)
+SRCS=("$RT"/src/*.c)
 arm-none-eabi-gcc \
   -mcpu=cortex-m55+nomve -mthumb -mfloat-abi=hard \
   -O2 -ffunction-sections -fdata-sections -ffreestanding \
