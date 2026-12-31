@@ -31,7 +31,7 @@ option(TIGRIS_HOST_VALIDATION
 set(BENCH_OPT_LEVEL "-O2" CACHE STRING "optimization level for all benchmark code")
 
 project(cortexm_bench C CXX ASM)
-set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD 99)
 
 # ---- vendored CMSIS locations (populated by third_party/fetch.sh) ----
 set(CMSIS_NN_DIR "${CMAKE_CURRENT_SOURCE_DIR}/third_party/CMSIS-NN"

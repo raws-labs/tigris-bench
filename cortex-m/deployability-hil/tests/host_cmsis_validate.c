@@ -12,6 +12,7 @@
  * Otherwise every input byte is filled with 1.
  */
 
+#define _POSIX_C_SOURCE 200112L /* posix_memalign */
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -29,9 +30,10 @@
 #define HOST_SLOW_ARENA_BYTES (1u << 20)
 #define HOST_ALIGNMENT 32u
 
-static size_t align_up(size_t value)
+static void *alloc_aligned(size_t size)
 {
-    return (value + HOST_ALIGNMENT - 1u) & ~(HOST_ALIGNMENT - 1u);
+    void *data = NULL;
+    return posix_memalign(&data, HOST_ALIGNMENT, size) == 0 ? data : NULL;
 }
 
 static uint8_t *read_file(const char *path, long *len_out)
@@ -51,7 +53,7 @@ static uint8_t *read_file(const char *path, long *len_out)
         fclose(file);
         return NULL;
     }
-    buffer = aligned_alloc(HOST_ALIGNMENT, align_up((size_t)len));
+    buffer = alloc_aligned((size_t)len);
     if (buffer == NULL
             || fread(buffer, 1, (size_t)len, file) != (size_t)len) {
         fprintf(stderr, "cannot read %s\n", path);
@@ -86,9 +88,8 @@ static int run_backend(
     uint32_t fast_size = prepare_cmsis
         ? tigris_cmsis_nn_fast_arena_required(plan)
         : tigris_fast_arena_required(plan);
-    uint8_t *fast = aligned_alloc(HOST_ALIGNMENT, align_up(fast_size));
-    uint8_t *slow = aligned_alloc(
-        HOST_ALIGNMENT, align_up(HOST_SLOW_ARENA_BYTES));
+    uint8_t *fast = alloc_aligned(fast_size);
+    uint8_t *slow = alloc_aligned(HOST_SLOW_ARENA_BYTES);
     void **tensor_ptrs = calloc(plan->header->num_tensors, sizeof(void *));
     tigris_mem_t mem;
     tigris_exec_stats_t stats;
