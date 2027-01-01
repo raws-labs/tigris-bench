@@ -44,15 +44,16 @@ lists the firmware hash:
 ### ESP32-S3: latency (how fast, with acceleration?)
 
 ESP32-S3, INT8. TFLM and the TiGrIS (ESP-NN) column run the ESP-NN 1.6.0 kernels.
+Both firmwares read their weights from flash over four data lines (QIO).
 
 | Model | TFLite Micro | TiGrIS (ESP-NN) | TiGrIS (portable ref) |
 |---|---|---|---|
-| DS-CNN | 14.4 ms | 8.6 ms | 188 ms |
+| DS-CNN | 14.2 ms | 8.0 ms | 188 ms |
 
-The ESP-NN path is **21x faster** than TiGrIS's own portable reference kernel.
+The ESP-NN path is **23x faster** than TiGrIS's own portable reference kernel.
 
-The three DS-CNN cells, recorded on an ESP32-S3 in runs separate from the table; each page plays
-back the board's serial output and lists the firmware hash:
+The three DS-CNN cells, recorded on an ESP32-S3 in runs separate from the table and with two-line
+flash; each page plays back the board's serial output and lists the firmware hash:
 
 - [![Run on SiliconRig](https://siliconrig.dev/badge/run-on-siliconrig.svg)](https://siliconrig.dev/record/rec_9eedf4e92627762abd4d9cf8)
   TFLite Micro: 14.35 ms mean over 10 runs
