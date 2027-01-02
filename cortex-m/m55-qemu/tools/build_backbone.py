@@ -31,7 +31,7 @@ m = __import__("torchvision").models.get_model(ARCH, weights="DEFAULT").eval()
 f32 = OUT / f"{ARCH}_{RES}_f32.onnx"
 torch.onnx.export(m, torch.randn(1, 3, RES, RES), str(f32),
                   opset_version=17, input_names=["input"], output_names=["output"],
-                  do_constant_folding=True)
+                  do_constant_folding=True, dynamo=False)
 
 # 2. Preprocess + static int8 QDQ quantization (per-channel weights).
 prep = OUT / f"{ARCH}_{RES}_prep.onnx"
