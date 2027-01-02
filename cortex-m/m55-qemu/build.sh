@@ -18,7 +18,7 @@ echo "plan: $PLAN  ($PLAN_LEN bytes)   model: $NAME"
 SRCS=("$RT"/src/*.c)
 arm-none-eabi-gcc \
   -mcpu=cortex-m55+nomve -mthumb -mfloat-abi=hard \
-  -std=gnu99 -O2 -ffunction-sections -fdata-sections -ffreestanding \
+  -std=gnu99 -O2 -ffp-contract=off -ffunction-sections -fdata-sections -ffreestanding \
   -I"$RT/include" \
   -DPLAN_LEN="${PLAN_LEN}u" -DMODEL_NAME="\"$NAME\"" "$@" \
   "$HERE/firmware/main.c" "$HERE/firmware/startup.c" "${SRCS[@]}" \

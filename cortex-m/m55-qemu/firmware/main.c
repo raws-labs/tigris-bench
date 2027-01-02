@@ -22,6 +22,7 @@
 #include "tigris_loader.h"
 #include "tigris_mem.h"
 #include "tigris_executor.h"
+#include "tigris_iface.h"
 #include "tigris_kernels_s8.h"
 
 /* ---- ARM semihosting output ---- */
@@ -98,7 +99,7 @@ int main(void)
     uint32_t nt = plan.header->num_tensors;
     if (nt > (sizeof(s_ptrs) / sizeof(s_ptrs[0]))) { P("TOO_MANY_TENSORS\n"); sh_exit(); return 1; }
 
-    uint32_t fast_size = plan.header->budget + tigris_weight_decompression_overhead(&plan);
+    uint32_t fast_size = tigris_fast_arena_required(&plan);
     if (fast_size > FAST_BYTES) { P("FAST_ARENA_TOO_SMALL need "); PI(fast_size); P("\n"); sh_exit(); return 1; }
 #ifdef SLOW_DDR
     uint8_t *slow_buf = (uint8_t *)(uintptr_t)SLOW_ADDR;
@@ -117,7 +118,7 @@ int main(void)
     for (uint8_t i = 0; i < plan.header->num_model_inputs; i++) {
         uint16_t tidx = plan.model_inputs[i];
         uint32_t sz = plan.tensors[tidx].size_bytes;
-        tigris_mem_alloc_slow(&mem, tidx, sz);
+        if (tigris_input_alloc(&plan, &mem, tidx) != TIGRIS_OK) { P("INPUT_ALLOC_FAIL\n"); sh_exit(); return 1; }
         int8_t *d = (int8_t *)s_ptrs[tidx];
         for (uint32_t j = 0; j < sz; j++)
             d[j] = (int8_t)(((j * 73u + 17u) % 201u) - 100u);
@@ -132,11 +133,8 @@ int main(void)
         &plan, &mem, tigris_dispatch_kernel_s8, NULL, &stats, s_ws, wss);
     if (eerr != TIGRIS_EXEC_OK) { P("EXEC_FAIL "); PI(eerr); P("\n"); sh_exit(); return 1; }
 
-    /* Output = last op's first output tensor (matches host tools/host_probe). */
-    uint16_t last_op_idx = (uint16_t)(plan.header->num_ops - 1);
-    const tigris_op_t *last_op = &plan.ops[last_op_idx];
-    const uint16_t *last_outs = tigris_op_outputs(&plan, last_op);
-    uint16_t otidx = last_outs[0];
+    /* The first model output (matches host tools/host_probe). */
+    uint16_t otidx = plan.model_outputs[0];
     const int8_t *out = (const int8_t *)s_ptrs[otidx];
     uint32_t n = plan.tensors[otidx].size_bytes;
 
@@ -152,8 +150,8 @@ int main(void)
     P("OUTPUT n="); PI(n); P(" checksum="); PI((long)csum);
     P(" min="); PI(mn); P(" max="); PI(mx); P(" nonmin="); PI(nonmin); P("\n");
     P("ARENA fast_peak="); PI(mem.fast_peak);
-    P(" slow_used="); PI(mem.slow_used);
-    P(" total_sram="); PI((long)mem.fast_peak + (long)mem.slow_used);
+    P(" slow_peak="); PI(mem.slow_peak);
+    P(" total="); PI((long)mem.fast_peak + (long)mem.slow_peak);
     P(" bytes (fast_cap="); PI(fast_size); P(" slow_cap="); PI(slow_size); P(")\n");
     P("BENCH_DONE\n");
     sh_exit();

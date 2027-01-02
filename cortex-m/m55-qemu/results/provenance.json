@@ -7,36 +7,68 @@
     "machine": "mps3-an547",
     "cpu": "cortex-m55",
     "compiler": "arm-none-eabi-gcc 13.2.1",
-    "target_flags": "-mcpu=cortex-m55+nomve -mthumb -mfloat-abi=hard -O2",
+    "target_flags": "-mcpu=cortex-m55+nomve -mthumb -mfloat-abi=hard -O2 -ffp-contract=off",
     "kernels": "s8_ref"
   },
   "runtime": {
     "repository": "https://github.com/raws-labs/tigris-runtime.git",
-    "commit": "f21201851297e0aacb4d7ecb79750ff953097bb1",
-    "note": "verified to give identical output at tag v0.8.0's predecessor v0.7.0"
+    "tag": "v0.17.0",
+    "commit": "c33a5ec7b6b80ee8875eed1ea3c6d8a11f6b9d2d"
   },
   "harness": {
     "firmware": {
       "path": "cortex-m/m55-qemu/firmware/main.c",
-      "sha256": "093e2a40e3cd8f507e46043a9bbc8d3be76bcb05eeefe93505735665420d5701"
+      "sha256": "e5dee446da11e450a47bae2ff13e6922045ad0c0c4c0c65e0c1ea977d50336c8"
     },
     "build": {
       "path": "cortex-m/m55-qemu/build.sh",
-      "sha256": "146701a7f179514f1569d60402a3e30b107a4b5b858641b869933a7e02ec380a"
+      "sha256": "bf30d72120da9d56f9dcfb2986dc082b887345cd11f40454f774523bf9a22c8a"
     },
     "run": {
       "path": "cortex-m/m55-qemu/run.sh",
       "sha256": "9649b4761abdb6cd7cdca7d8d2397fb12974c48981e967284c14799a1d8a173d"
+    },
+    "host_probe": {
+      "path": "cortex-m/m55-qemu/tools/host_probe.c",
+      "sha256": "9b71b37cf4b9214f62cc9f066011836d9c7f7e52028c79dc7a317466808b4952"
     }
   },
   "runs": [
     {
-      "model": "MobileNetV2-0.35 @224",
+      "model": "ResNet-50 backbone @224",
+      "source": {
+        "name": "resnet50_bb_224.onnx",
+        "sha256": "dc49a6cba00e72485fbb9c7403f446f8a2c02c3ed3ae7553d2bdacd62dd1b00d"
+      },
       "plan": {
-        "path": "cortex-m/deployability-hil/build/plans/mbv2_a35.tgrs",
+        "path": "resnet50.tgrs",
         "tracking": "gitignored_build_artifact",
-        "sha256": "69f984b98449505e314e6ebe7f5ffa7bd0c4b8559c0e55b0ded582af5653cb4a",
-        "size_bytes": 606284
+        "budget": "512K+4M",
+        "sha256": "270b323a550fb6f8241a37b49a72d982ccd8b937f0c12db5b5981a35dcf85640",
+        "size_bytes": 23784260
+      },
+      "build_flags": [
+        "-DFAST_KB=640",
+        "-DSLOW_DDR"
+      ],
+      "observed": {
+        "output": "OUTPUT n=100352 checksum=-2073014577 min=-128 max=42 nonmin=2637",
+        "arena": "ARENA fast_peak=523264 slow_peak=2408448 total=2931712 bytes (fast_cap=523264 slow_cap=33554432)"
+      },
+      "host_probe": "same checksum and arena peaks"
+    },
+    {
+      "model": "MobileNetV2-0.35 @224",
+      "source": {
+        "name": "mbv2_a35_r224_i8.tflite",
+        "sha256": "1128bc97449d61b1e0bda555d021681a2ed2ee0f6292064f6cdebb937c90370c"
+      },
+      "plan": {
+        "path": "cortex-m/deployability-hil/build/plans/mbv2.tgrs",
+        "tracking": "gitignored_build_artifact",
+        "budget": "128K+172K",
+        "sha256": "7d67cdddd956879a92005ec4e167959a70e77a7aff5e320b1adeb507df818d2a",
+        "size_bytes": 488148
       },
       "build_flags": [
         "-DFAST_KB=192",
@@ -44,16 +76,22 @@
       ],
       "observed": {
         "output": "OUTPUT n=10 checksum=4869 min=-128 max=127 nonmin=6",
-        "arena": "ARENA fast_peak=130176 slow_used=16 total_sram=130192 bytes (fast_cap=131072 slow_cap=262144)"
-      }
+        "arena": "ARENA fast_peak=125440 slow_peak=175616 total=301056 bytes (fast_cap=125440 slow_cap=262144)"
+      },
+      "host_probe": "same checksum and arena peaks"
     },
     {
       "model": "DS-CNN",
+      "source": {
+        "name": "ds_cnn_i8.tflite",
+        "sha256": "218ea997a708dc3b25de9e94dd1cbd50980063037bae4354da1761175411c939"
+      },
       "plan": {
-        "path": "cortex-m/deployability-hil/build/plans/ds_cnn_matched.tgrs",
+        "path": "cortex-m/deployability-hil/build/plans/ds_cnn.tgrs",
         "tracking": "gitignored_build_artifact",
-        "sha256": "ccac6154bb4c5e64ffcf1b97a8170394750f70c6862a46696cd5e726494f747e",
-        "size_bytes": 40604
+        "budget": "20K",
+        "sha256": "65201a5bb369a442b41cdcbb9329800e5ce9db6de737b06973077014cf9e0606",
+        "size_bytes": 28692
       },
       "build_flags": [
         "-DFAST_KB=64",
@@ -61,8 +99,13 @@
       ],
       "observed": {
         "output": "OUTPUT n=12 checksum=10244 min=-128 max=127 nonmin=9",
-        "arena": "ARENA fast_peak=16496 slow_used=16 total_sram=16512 bytes (fast_cap=20480 slow_cap=65536)"
-      }
+        "arena": "ARENA fast_peak=16000 slow_peak=0 total=16000 bytes (fast_cap=16000 slow_cap=65536)"
+      },
+      "host_probe": "same checksum and arena peaks"
     }
-  ]
+  ],
+  "compiler": {
+    "package": "tigris-ml",
+    "version": "0.17.0"
+  }
 }
